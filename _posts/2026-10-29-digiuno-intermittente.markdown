@@ -24,7 +24,7 @@ faq:
     a: "Se hai il diabete e prendi farmaci che abbassano la glicemia, il rischio di ipoglicemia è reale. In gravidanza e allattamento non è indicato. E se hai avuto un rapporto difficile con il cibo, tra abbuffate e restrizione, il digiuno può riaccendere vecchi meccanismi. In tutti questi casi, prima parlane con il tuo medico di fiducia."
 ---
 
-Qui a Musile di Piave le sere si sono fatte fresche e dopo cena la tentazione di sgranocchiare davanti alla tv è forte. E infatti la domanda di oggi me la fate spessissimo: **"Dottoressa, il digiuno intermittente funziona davvero? Meglio il 16:8, il 5:2 o saltare la colazione?"**
+La domanda di oggi me la fate spessissimo: **"Dottoressa, il digiuno intermittente funziona davvero? Meglio il 16:8, il 5:2 o saltare la colazione?"**
 
 Se te lo sei chiesta anche tu, resta con me: oggi ti spiego cosa dice davvero la ricerca, quali sono i pro e i contro onesti, e da dove cominciare se vuoi provarlo senza stress.
 

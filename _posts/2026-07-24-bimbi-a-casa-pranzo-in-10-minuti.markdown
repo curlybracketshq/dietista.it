@@ -24,8 +24,6 @@ faq:
     a: "Una piadina ogni tanto non rovina nulla. Dieci piadine di fila senza proteine ti lasciano stanca e con fame alle 16. La differenza è la frequenza, non il singolo pasto. Tieni 2 piadine in freezer per emergenza vera."
 ---
 
-Oggi registriamo da Musile di Piave, con 29 gradi, afa in calo, temporali in arrivo e poi sole a 27–28 gradi. Estate veneta vera: pomodori dolcissimi, cetrioli croccanti, pesche profumate.
-
 **"Dottoressa, con i bimbi a casa da scuola sono sempre di corsa tra lavoro e piscina, a pranzo finiamo con piadine, gelato e panini al volo. Come organizzo qualcosa di fresco e veloce senza impazzire?"**
 
 Mamma, due bimbi, lavoro part-time, luglio pieno.

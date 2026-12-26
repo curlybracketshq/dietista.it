@@ -23,9 +23,7 @@ faq:
     a: "È una domanda da portare al tuo medico con esami e farmaci alla mano. La creatina non è un farmaco per il diabete e non sostituisce alimentazione e movimento. Il medico valuta funzione renale, pressione, farmaci e il tuo percorso. È informazione generale, non prescrizione."
 ---
 
-Oggi registriamo da Musile di Piave, fine agosto, 28 gradi, mattina fresca 17 gradi, umidità che finalmente ci lascia respirare, campi di mais maturo intorno al Piave, luce dorata. È quel momento dell'anno dove tante di voi mi scrivete di stanchezza che non passa, anche se l'estate finisce.
-
-La domanda di oggi mi è arrivata su Instagram ieri sera, e la sento girare molto anche sui social in queste settimane: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata, e te la racconto come la spiego in ambulatorio.
+Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata, e te la racconto come la spiego in ambulatorio.
 
 > Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html) e di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Caldo, insonnia e fame serale: non è forza di volontà"
 seo_title: "Fame serale con il caldo? Non è forza di volontà"
-description: "Notti tropicali a Musile di Piave: fame serale, insonnia e disidratazione estiva. Mara Micolucci spiega 3 meccanismi e la ciotola estiva in 2 minuti."
+description: "Notti calde e insonni: fame serale, insonnia e disidratazione estiva. Mara Micolucci spiega 3 meccanismi e la ciotola estiva in 2 minuti."
 image: /assets/images/posts/fame-serale-estate-2026.jpg
 image_alt: "Ciotola estiva – watercolor, no people"
 episode_id: 7dYt2y2dPuJaXRah3XwpAq
@@ -23,11 +23,11 @@ faq:
     a: "Luci calde basse dalle 21:30, camera a 24°, lenzuola di cotone, rituale di chiusura di 10 minuti. Evita alcol e bibite zero ghiacciate la sera."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Eccomi qui con una domanda arrivata ieri sera alle 22:40.
+Oggi fa molto caldo, come ieri: 31 gradi, e con l'umidità ne percepiamo di più. Proprio ieri sera mi è arrivato questo vocale.
 
 **"Dottoressa, con questo caldo non dormo, e la sera mi viene una fame che non riesco a controllare, è mancanza di forza di volontà?"**
 
-Fermiamoci un attimo. No. **Non è mancanza di forza di volontà.** Ti valido subito, perché so che arrivi a sera stanca, accaldata, magari hai lavorato, hai gestito la famiglia, e ti senti in colpa per quella ciotola di gelato alle 23. Non sei sola. Succede a tantissime in queste settimane a Musile di Piave, con 32-34 gradi e notti tropicali a 21-22 gradi.
+Fermiamoci un attimo. No. **Non è mancanza di forza di volontà.** Ti valido subito, perché so che arrivi a sera stanca, accaldata, magari hai lavorato, hai gestito la famiglia, e ti senti in colpa per quella ciotola di gelato alle 23. Non sei sola. Succede a tantissime in queste giornate così calde, tra spossatezza e notti insonni.
 
 Succedono tre cose, tutte insieme.
 
@@ -39,7 +39,7 @@ Succedono tre cose, tutte insieme.
 
 ## 2. Sonno spezzato: grelina su, leptina giù
 
-**Il sonno spezzato altera grelina e leptina.** Con minime a 22 gradi, camera che non scende sotto i 26, ti svegli, ti rigiri, dormi 5 ore spezzate. La grelina, che stimola la fame, sale del 15-20%, e la leptina, che dà sazietà, scende. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
+**Il sonno spezzato altera grelina e leptina.** Con le notti calde e la camera che non si rinfresca, ti svegli, ti rigiri, dormi 5 ore spezzate. La grelina, che stimola la fame, sale del 15-20%, e la leptina, che dà sazietà, scende. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
 
 ## 3. Cervello stanco: la corteccia prefrontale rallenta
 
@@ -71,7 +71,7 @@ Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davve
 
 ---
 
-Ti lascio con questo: **non sei senza volontà. Sei una persona che sta dormendo poco, con 34 gradi, disidratata, e con un cervello stanco che fa il meglio che può.** Possiamo aiutarlo, con acqua, con cibo fresco e intelligente, con un po' di struttura serale gentile.
+Ti lascio con questo: **non sei senza volontà. Sei una persona che sta dormendo poco, con 31 gradi, disidratata, e con un cervello stanco che fa il meglio che può.** Possiamo aiutarlo, con acqua, con cibo fresco e intelligente, con un po' di struttura serale gentile.
 
 *È informazione generale, ovviamente, per il tuo caso personale serve guardarti negli occhi.*
 
