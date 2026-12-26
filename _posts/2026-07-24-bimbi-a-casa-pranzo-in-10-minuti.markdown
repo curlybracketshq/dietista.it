@@ -6,7 +6,6 @@ description: "Bimbi a casa da scuola a Musile di Piave: come organizzare un pran
 image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
 image_alt: "Insalata ceci, pomodorini e cetriolo – salva-pranzo estivo"
 episode_id: 2jDfDfowYTEVYvTG81fkuP
-date: 2026-07-24
 author: Mara Micolucci
 keywords: "pranzo bimbi estate, meal prep famiglia, insalata ceci, pranzo veloce 10 minuti, dietista Musile di Piave, senso di colpa cibo"
 tags: [bambini, pranzo, estate, meal prep, legumi]
@@ -24,8 +23,6 @@ faq:
   - q: "Piadina tutti i giorni a pranzo è un problema?"
     a: "Una piadina ogni tanto non rovina nulla. Dieci piadine di fila senza proteine ti lasciano stanca e con fame alle 16. La differenza è la frequenza, non il singolo pasto. Tieni 2 piadine in freezer per emergenza vera."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Oggi registriamo da Musile di Piave, con 29 gradi, afa in calo, temporali in arrivo e poi sole a 27–28 gradi. Estate veneta vera: pomodori dolcissimi, cetrioli croccanti, pesche profumate.
 

@@ -5,7 +5,6 @@ seo_title: "Proteine dopo i 50 anni: fabbisogno, distribuzione e barrette protei
 description: "Perdi tono alle braccia dopo i 50? Quante proteine servono davvero, perché distribuirle nei tre pasti conta più di aumentarle, e cosa dice davvero l'etichetta delle barrette proteiche."
 image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
 image_alt: "Yogurt greco con pesche e mandorle – l'ancora proteica della colazione, alternativa vera alle barrette"
-date: 2026-09-27
 episode_id: 37Ne4hGjB45CsjbPCLl1Ci
 author: Mara Micolucci
 keywords: "proteine donne 50 anni, fabbisogno proteico, sarcopenia, tono muscolare, proteine a colazione, barrette proteiche, distribuire proteine, perdita muscolo menopausa"
@@ -23,8 +22,6 @@ faq:
   - q: "Ho problemi ai reni: posso aumentare le proteine?"
     a: "No, non da sola. Se hai problemi ai reni o prendi farmaci che li coinvolgono, qualsiasi aumento di proteine va concordato prima con il tuo medico. È informazione generale, ma questa è importante."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 La domanda di oggi me l'ha scritta una di voi: "Dottoressa, ho 52 anni e perdo tono alle braccia e alle gambe. Mi dicono di mangiare più proteine, ma quante me ne servono davvero? Devo comprare le barrette proteiche?"
 

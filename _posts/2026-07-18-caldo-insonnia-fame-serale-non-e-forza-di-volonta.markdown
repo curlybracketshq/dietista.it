@@ -6,7 +6,6 @@ description: "Notti tropicali a Musile di Piave: fame serale, insonnia e disidra
 image: /assets/images/posts/fame-serale-estate-2026.jpg
 image_alt: "Ciotola estiva – watercolor, no people"
 episode_id: 7dYt2y2dPuJaXRah3XwpAq
-date: 2026-07-18
 author: Mara Micolucci
 keywords: "fame serale, insonnia caldo, fame nervosa estate, dietista Musile di Piave, disidratazione estiva, grelina leptina"
 tags: [fame serale, insonnia, estate, idratazione, sonno]

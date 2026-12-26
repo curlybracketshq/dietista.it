@@ -6,7 +6,6 @@ description: "Creatina per donne in perimenopausa: cosa dice davvero la scienza 
 image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
 image_alt: "Yogurt greco con pesche e mandorle – proteine distribuite per supporto muscolo e sazietà in perimenopausa"
 episode_id: 2FVIaUNUMViTM7JUtAeqsJ
-date: 2026-08-29
 author: Mara Micolucci
 keywords: "creatina donne, perimenopausa, memoria, nebbia mentale, massa magra, sarcopenia femminile, integrazione consapevole, proteine distribuite, forza leggera, dietista Musile di Piave"
 tags: [creatina, perimenopausa, memoria, massa magra, integrazione, proteine]
@@ -23,8 +22,6 @@ faq:
   - q: "Posso prendere creatina se ho diabete di tipo 2?"
     a: "È una domanda da portare al tuo medico con esami e farmaci alla mano. La creatina non è un farmaco per il diabete e non sostituisce alimentazione e movimento. Il medico valuta funzione renale, pressione, farmaci e il tuo percorso. È informazione generale, non prescrizione."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Oggi registriamo da Musile di Piave, fine agosto, 28 gradi, mattina fresca 17 gradi, umidità che finalmente ci lascia respirare, campi di mais maturo intorno al Piave, luce dorata. È quel momento dell'anno dove tante di voi mi scrivete di stanchezza che non passa, anche se l'estate finisce.
 
@@ -83,4 +80,3 @@ Se anche tu in queste settimane ti sei sentita più annebbiata o meno tonica e h
 Ti ritrovi in questa descrizione? Quale ti pesa di più ora, lucidità o forza?
 
 Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
-

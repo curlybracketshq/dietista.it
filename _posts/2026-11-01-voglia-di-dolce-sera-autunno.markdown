@@ -5,7 +5,6 @@ seo_title: "Voglia di dolce la sera in autunno: perché succede e cosa fare"
 description: "Con l'ora solare la voglia di dolce arriva sul divano ogni sera: non è mancanza di volontà, sono luce, stanchezza e abitudine. Il piatto caldo e la pausa calda che cambiano la serata."
 image: /assets/images/recipes/insalata-lenticchie-carota-limone.jpg
 image_alt: "Insalata di lenticchie, carote e limone: i legumi del piatto caldo serale che sazia davvero"
-date: 2026-11-01
 episode_id: 1S9iXt8XX77wkcoJQRV5Kp
 author: Mara Micolucci
 keywords: "voglia di dolce sera, autunno voglia dolce, ora solare stanchezza, piatto caldo sera, tisana sera, luce mattina ritmo sonno"
@@ -22,8 +21,6 @@ faq:
   - q: "La tisana prima del dolce funziona davvero?"
     a: "È una pausa, non un divieto, e spesso basta. Quando arriva la voglia, prima del dolce prepara una cosa calda, una tisana o una tazza di latte, e bevila con calma senza il telefono davanti. Spesso la voglia passa da sola, perché era stanchezza e bisogno di conforto, non fame. E al mattino fai 10 minuti di luce vera, una passeggiata breve o la colazione vicino alla finestra: la luce del mattino è il segnale più forte per tenere il ritmo in ordine, e un ritmo in ordine rende la sera meno stanca."
 ---
-
-Buonasera a tutti, buonasera a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Prima settimana con l'ora solare, e si sente: alle 5 è già buio, le sere sono lunghe, la casa chiede coperte e piatti caldi. E puntuale come le castagne arriva la domanda che mi fate ogni ottobre: **"Dottoressa, da quando è arrivato l'autunno ho sempre voglia di qualcosa di dolce la sera. E poi mi sento più stanca, anche se mangio come prima. È solo la stagione?"**
 

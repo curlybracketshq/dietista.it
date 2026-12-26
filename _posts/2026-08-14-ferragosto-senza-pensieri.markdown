@@ -6,7 +6,6 @@ description: "Per Ferragosto consigli, non regole, serenità e convivialità son
 image: /assets/images/recipes/insalata-estiva-ceci-cetrioli-pomodori-mais.jpg
 image_alt: "Insalata estiva con ceci, cetrioli, pomodorini e mais – fresca per Ferragosto"
 episode_id: 5TzC3fIv3G9Ni7zXP3Q4Y5
-date: 2026-08-14
 author: Mara Micolucci
 keywords: "Ferragosto alimentazione, consigli Ferragosto, convivialità, serenità a tavola, dietista Musile di Piave, pranzo Ferragosto leggero"
 tags: [Ferragosto, estate, convivialità, stagionalità, idratazione]
@@ -23,8 +22,6 @@ faq:
   - q: "Se mangio di più a Ferragosto ho rovinato tutto?"
     a: "No. Un giorno non sposta il percorso. Il corpo torna al suo equilibrio se torni gentile il giorno dopo: colazione normale, pranzo salato fresco, idratazione, niente punizioni. Serenità batte controllo."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Oggi registriamo da Musile di Piave, 32 gradi alle 9, afa che sale, Piave basso e mosso, notte ancora sopra i 23. È la settimana di Ferragosto, quella dove tra mare, pranzi fuori e famiglia, la testa inizia a fare i conti prima del corpo.
 

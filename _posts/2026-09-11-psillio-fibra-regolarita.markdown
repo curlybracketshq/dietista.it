@@ -5,7 +5,6 @@ seo_title: "Psillio per regolarità, colesterolo e glicemia: guida sicura"
 description: "Psillio e paura di gonfiarti? Cos'è, perché regolarizza l'intestino, cosa dice la ricerca su colesterolo e glicemia, e come usarlo in sicurezza."
 image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
 image_alt: "Insalata di ceci con pomodorini e cetriolo – fibra da legumi e verdure, la base prima di valutare lo psillio"
-date: 2026-09-11
 episode_id: 75c0e3s0KjV6FLdAFJrVyr
 author: Mara Micolucci
 keywords: "psillio, psyllium, fibra solubile, regolarità intestinale, gonfiore, colesterolo LDL, glicemia, sazietà, Plantago ovata, dietista Musile di Piave"
@@ -23,8 +22,6 @@ faq:
   - q: "Quando devo chiedere al medico invece di arrangiarmi?"
     a: "Se il cambio dell'alvo dura da 2 settimane, se vedi sangue, se la stitichezza dura più di 7 giorni nonostante dieta e acqua, se hai malattie infiammatorie attive, o se sei in gravidanza o allattamento, non fai da sola: ne parli con il medico prima di introdurlo. È informazione generale, non diagnosi."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Oggi registriamo da Musile di Piave, inizio settembre, rientro per molte di voi, luce ancora estiva ma giornate che si accorciano. E con il rientro torna la routine, e torna un tema che mi scrivete spesso in DM.
 

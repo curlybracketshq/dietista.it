@@ -6,7 +6,6 @@ description: "Con 36 gradi a Musile di Piave non hai fame di giorno e la sera ti
 image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
 image_alt: "Yogurt greco con pesche e mandorle – alternativa fresca serale"
 episode_id: 1ZQUt9n44yOvjE80lAywVV
-date: 2026-08-09
 author: Mara Micolucci
 keywords: "gelato sera, fame emotiva caldo, senso di colpa estate, alimentazione emotiva, dietista Musile di Piave, afa 36 gradi"
 tags: [estate, fame emotiva, gelato, psicologia, idratazione, caldo]
@@ -23,8 +22,6 @@ faq:
   - q: "Cosa mangio a pranzo con caldo afoso se non ho fame?"
     a: "Un piatto freddo salato obbligatorio: panzanella veloce (pane, pomodoro cuore di bue, cetriolo, basilico, olio), oppure yogurt greco con pesche e 4 mandorle, oppure piadina fredda stracchino rucola pomodoro. Salato + fresco + proteine."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Oggi registriamo da Musile di Piave, 36 gradi, afa piena, UV 8, notte a 24 gradi. Estate africana sul Piave, quella dove la sera il freezer sembra l'unica salvezza.
 

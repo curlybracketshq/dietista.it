@@ -6,7 +6,6 @@ description: "A Musile di Piave con 37 gradi togliere pane e pasta la sera può 
 image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
 image_alt: "Pasta fredda estiva con pomodorini, cetriolo e olio – piatto serale veloce"
 episode_id: 3G9rHd5KST3FUnu57xevBR
-date: 2026-08-02
 author: Mara Micolucci
 keywords: "pasta sera, carboidrati estivi, mal di testa caldo, glicogeno, dietista Musile di Piave"
 tags: [carboidrati, estate, falsi miti, sonno, idratazione]
@@ -27,8 +26,6 @@ faq:
   - q: "Cosa mangio la sera con 37 gradi senza appesantirmi?"
     a: "Pasta fredda 70 g a crudo, pomodorini, cetriolo, olio evo, sale. A fianco ‘acqua Piave’: acqua fresca, limone, un pizzico di sale. 2 minuti, digeribile, reintegra glicogeno e sali, migliora sonno."
 ---
-
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
 
 Oggi registriamo da Musile di Piave, 32 gradi, mercoledì 34, da giovedì ondata 37-38°, afa umida dal Piave. Estate veneta piena, quella che ti fa sudare anche ferma.
 
