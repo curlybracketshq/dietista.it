@@ -2,7 +2,7 @@
 layout: post
 title: "Gelato la sera con 36 gradi: fame, caldo o senso di colpa?"
 seo_title: "Gelato sera caldo: fame emotiva estiva e cosa fare in 2 minuti"
-description: "Con 36 gradi a Musile di Piave non hai fame di giorno e la sera ti butti sul gelato? È normale: caldo, zuccheri bassi e perfezionismo estivo. Cosa fare in 2 minuti."
+description: "Con 36 gradi non hai fame di giorno e la sera ti butti sul gelato? È normale: caldo, zuccheri bassi e perfezionismo estivo. Cosa fare in 2 minuti."
 image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
 image_alt: "Yogurt greco con pesche e mandorle – alternativa fresca serale"
 episode_id: 1ZQUt9n44yOvjE80lAywVV
@@ -23,8 +23,6 @@ faq:
     a: "Un piatto freddo salato obbligatorio: panzanella veloce (pane, pomodoro cuore di bue, cetriolo, basilico, olio), oppure yogurt greco con pesche e 4 mandorle, oppure piadina fredda stracchino rucola pomodoro. Salato + fresco + proteine."
 ---
 
-Oggi registriamo da Musile di Piave, 36 gradi, afa piena, UV 8, notte a 24 gradi. Estate africana sul Piave, quella dove la sera il freezer sembra l'unica salvezza.
-
 **"Dottoressa, con questi 36 gradi non ho voglia di mangiare niente tutto il giorno, poi la sera mi butto sul gelato, e mi sento una frana, è normale?"**
 
 Domanda arrivata ieri sera tardi. Se ti è successo anche una volta sola questa settimana, fermati un secondo. Non sei una frana. Sei stanca, accaldata, disidratata, e il tuo corpo sta cercando di sopravvivere.
@@ -33,7 +31,7 @@ Domanda arrivata ieri sera tardi. Se ti è successo anche una volta sola questa 
 
 ## 1. Perché con 36 gradi salti pranzo e la sera vuoi solo gelato
 
-Con 35-36 gradi il corpo porta sangue alla pelle per disperdere calore. Meno sangue allo stomaco, digestione più lenta, meno fame. Sudi, perdi sali, dormi male perché in camera restano 24 gradi. Salti colazione, caffè freddo a pranzo. Arrivi alle 20 con energia a terra, glicemia bassa. Il cervello chiede fresco, dolce, veloce. Gelato = tutto e tre insieme. È biologia, non capriccio.
+Con 35-36 gradi il corpo porta sangue alla pelle per disperdere calore. Meno sangue allo stomaco, digestione più lenta, meno fame. Sudi, perdi sali, dormi male perché la camera resta calda. Salti colazione, caffè freddo a pranzo. Arrivi alle 20 con energia a terra, glicemia bassa. Il cervello chiede fresco, dolce, veloce. Gelato = tutto e tre insieme. È biologia, non capriccio.
 
 Sudare non è dimagrire, è perdere acqua. Se non reintegri salato e liquidi, la sera crolli.
 

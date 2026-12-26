@@ -23,21 +23,19 @@ faq:
     a: "Prepara una ciotola Piave fresca con pomodori, cetrioli, mais e ceci, e blocca 10 minuti mattina presto + 10 minuti sera all'ombra. Senza gara, solo aria fresca sul viso e idratazione con verdure di stagione."
 ---
 
-Oggi registriamo da Musile di Piave, 30 gradi oggi, 31-32 domani e dopodomani con umidità al 60%, brezze leggere dal mare, e da giovedì forse finalmente un temporale che pulisce l'aria. Con questa afa tante di voi mi scrivono la stessa cosa, quindi registro questa puntata al volo.
-
 **"Dottoressa, con questi 30 gradi non faccio più i miei 10.000 passi, ho paura di perdere muscolo e rallentare il metabolismo. Se sto ferma una settimana rovino tutto?"**
 
 Se te lo sei chiesta anche tu, voglio dirti subito che ha senso sentirsi così. Quando salta la tua routine, quando sei più gonfia per il caldo, quando il sonno è leggero, il cervello va veloce e ti dice che stai buttando via i risultati. Non è mancanza di volontà. È che il caldo cambia tutto, e il corpo te lo sta comunicando.
 
 > Collegato: la scorsa settimana parlavo di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html), e prima di [gelato la sera con 36 gradi](/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html) – stesso filo d'estate: caldo che cambia fame e movimento, bisogno di gesti semplici.
 
-## 1. Il NEAT: perché con 30-32 gradi ti muovi meno senza accorgertene
+## 1. Il NEAT: perché con 30 gradi ti muovi meno senza accorgertene
 
 Il NEAT è tutta l'attività che fai senza chiamarla sport. Alzarti, piegarti per raccogliere i giochi dei bimbi, portare la spesa, andare in bici al lavoro 5 minuti, salire le scale invece dell'ascensore.
 
-Con 32 gradi fuori, questo NEAT scende del 20-30% senza che te ne accorga. Non perché sei pigra, perché il corpo risparmia energia per raffreddarsi. Questo lieve calo di movimento quotidiano può farti sentire più gonfia e più stanca, ma non è metabolismo rotto. È adattamento al caldo.
+Con questo caldo fuori, questo NEAT scende del 20-30% senza che te ne accorga. Non perché sei pigra, perché il corpo risparmia energia per raffreddarsi. Questo lieve calo di movimento quotidiano può farti sentire più gonfia e più stanca, ma non è metabolismo rotto. È adattamento al caldo.
 
-I 10.000 passi sono nati come slogan, non come soglia medica. Se li trasformi in pagella – brava se li fai, pigra se no – la colpa ti fa fare due errori estivi tipici: camminare a mezzogiorno a 32 gradi per "recuperare" e tornare sfinita, o mollare del tutto dicendo "tanto ormai". Nessuno dei due ti aiuta.
+I 10.000 passi sono nati come slogan, non come soglia medica. Se li trasformi in pagella – brava se li fai, pigra se no – la colpa ti fa fare due errori estivi tipici: camminare a mezzogiorno con questo caldo per "recuperare" e tornare sfinita, o mollare del tutto dicendo "tanto ormai". Nessuno dei due ti aiuta.
 
 ## 2. Muscolo e metabolismo: tempi reali, non allarmi
 

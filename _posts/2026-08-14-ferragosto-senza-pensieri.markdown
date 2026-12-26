@@ -23,11 +23,11 @@ faq:
     a: "No. Un giorno non sposta il percorso. Il corpo torna al suo equilibrio se torni gentile il giorno dopo: colazione normale, pranzo salato fresco, idratazione, niente punizioni. Serenità batte controllo."
 ---
 
-Oggi registriamo da Musile di Piave, 32 gradi alle 9, afa che sale, Piave basso e mosso, notte ancora sopra i 23. È la settimana di Ferragosto, quella dove tra mare, pranzi fuori e famiglia, la testa inizia a fare i conti prima del corpo.
+È la settimana di Ferragosto, quella dove tra mare, pranzi fuori e famiglia, la testa inizia a fare i conti prima del corpo.
 
 **"Dottoressa, arriva Ferragosto e ho già ansia di rovinare tutto, come faccio a godermelo senza sensi di colpa?"**
 
-Domanda arrivata ieri pomeriggio. Se te la sei detta anche tu guardando il calendario, fermati un secondo. Non è debolezza. È normale volere stare bene con gli altri senza sentirsi sotto esame.
+Domanda arrivata ieri. Se te la sei detta anche tu guardando il calendario, fermati un secondo. Non è debolezza. È normale volere stare bene con gli altri senza sentirsi sotto esame.
 
 > Collegato: la scorsa settimana parlavo di [gelato la sera con 36 gradi](/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e prima di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e di [pranzo bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo d'estate: caldo, fame che cambia, bisogno di leggerezza.
 

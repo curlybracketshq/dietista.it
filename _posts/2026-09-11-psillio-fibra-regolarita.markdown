@@ -23,9 +23,7 @@ faq:
     a: "Se il cambio dell'alvo dura da 2 settimane, se vedi sangue, se la stitichezza dura più di 7 giorni nonostante dieta e acqua, se hai malattie infiammatorie attive, o se sei in gravidanza o allattamento, non fai da sola: ne parli con il medico prima di introdurlo. È informazione generale, non diagnosi."
 ---
 
-Oggi registriamo da Musile di Piave, inizio settembre, rientro per molte di voi, luce ancora estiva ma giornate che si accorciano. E con il rientro torna la routine, e torna un tema che mi scrivete spesso in DM.
-
-La domanda di oggi mi è arrivata su Instagram ieri sera: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".
+Apro con la domanda di Silvia: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".
 
 > Collegato: nelle scorse settimane parlavo di [creatina in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html) e di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html), stesso filo: piccoli aiuti concreti, nessuna bacchetta magica.
 
