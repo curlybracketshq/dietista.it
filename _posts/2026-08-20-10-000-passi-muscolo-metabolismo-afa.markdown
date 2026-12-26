@@ -23,8 +23,6 @@ faq:
     a: "Prepara una ciotola Piave fresca con pomodori, cetrioli, mais e ceci, e blocca 10 minuti mattina presto + 10 minuti sera all'ombra. Senza gara, solo aria fresca sul viso e idratazione con verdure di stagione."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Oggi registriamo da Musile di Piave, 30 gradi oggi, 31-32 domani e dopodomani con umidità al 60%, brezze leggere dal mare, e da giovedì forse finalmente un temporale che pulisce l'aria. Con questa afa tante di voi mi scrivono la stessa cosa, quindi registro questa puntata al volo.
 
 **"Dottoressa, con questi 30 gradi non faccio più i miei 10.000 passi, ho paura di perdere muscolo e rallentare il metabolismo. Se sto ferma una settimana rovino tutto?"**

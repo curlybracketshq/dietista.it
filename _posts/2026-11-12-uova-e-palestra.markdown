@@ -19,8 +19,6 @@ faq:
     a: "Da sole no. Un uovo ha circa sei grammi di proteine, due uova dodici, e un pasto per il muscolo ne vuole dai venti ai quaranta. Quello che conta è costruire il piatto: due uova con una fetta di pane integrale e uno yogurt greco, oppure una frittata con verdura e una manciata di ceci, oppure un uovo intero più un albume. Le proteine vanno distribuite in tre o quattro pasti nella giornata, più o meno ogni tre o quattro ore."
 ---
 
-Buonasera a tutti, buonasera a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Oggi rispondo a una domanda che mi fate tantissimo, soprattutto da quando l'autunno ha riportato tutti in palestra: **"Dottoressa, mi alleno cinque o sei ore a settimana, voglio mantenere il muscolo e tonificare, quante uova posso mangiare?"**
 
 Ti do un numero sì, ma ti do anche il motivo, perché il numero da solo non ti aiuta a mangiare meglio.

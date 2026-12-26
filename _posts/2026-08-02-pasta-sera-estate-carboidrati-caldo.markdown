@@ -27,8 +27,6 @@ faq:
     a: "Pasta fredda 70 g a crudo, pomodorini, cetriolo, olio evo, sale. A fianco ‘acqua Piave’: acqua fresca, limone, un pizzico di sale. 2 minuti, digeribile, reintegra glicogeno e sali, migliora sonno."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Oggi registriamo da Musile di Piave, 32 gradi, mercoledì 34, da giovedì ondata 37-38°, afa umida dal Piave. Estate veneta piena, quella che ti fa sudare anche ferma.
 
 **"Dottoressa, da giugno tolgo pane e pasta la sera per sgonfiarmi, ma con questo caldo ho mal di testa e sono stanca, è normale?"**

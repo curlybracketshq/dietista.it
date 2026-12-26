@@ -23,8 +23,6 @@ faq:
     a: "Se il cambio dell'alvo dura da 2 settimane, se vedi sangue, se la stitichezza dura più di 7 giorni nonostante dieta e acqua, se hai malattie infiammatorie attive, o se sei in gravidanza o allattamento, non fai da sola: ne parli con il medico prima di introdurlo. È informazione generale, non diagnosi."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Oggi registriamo da Musile di Piave, inizio settembre, rientro per molte di voi, luce ancora estiva ma giornate che si accorciano. E con il rientro torna la routine, e torna un tema che mi scrivete spesso in DM.
 
 La domanda di oggi mi è arrivata su Instagram ieri sera: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".

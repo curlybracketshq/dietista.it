@@ -23,8 +23,6 @@ faq:
     a: "No, non da sola. Se hai problemi ai reni o prendi farmaci che li coinvolgono, qualsiasi aumento di proteine va concordato prima con il tuo medico. È informazione generale, ma questa è importante."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 La domanda di oggi me l'ha scritta una di voi: "Dottoressa, ho 52 anni e perdo tono alle braccia e alle gambe. Mi dicono di mangiare più proteine, ma quante me ne servono davvero? Devo comprare le barrette proteiche?"
 
 Se ti riconosci, resta con me: oggi ti do i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica. Da farmacista, è la mia parte preferita.

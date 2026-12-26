@@ -19,8 +19,6 @@ faq:
     a: "Non serve litigare, basta una frase gentile: grazie, buonissimo, me lo godo dopo. È gentile e ti lascia la scelta. E se dopo aver mangiato ti viene voglia di un altro pezzo, aspetta dieci minuti: alzati, vai a prendere un bicchiere d'acqua, parla con qualcuno. Il desiderio cala quasi sempre, era l'abitudine, non la fame. La domanda da farti la sera non è ho rovinato tutto, è cosa mi sono goduta oggi. Il Natale non è un esame, è una festa."
 ---
 
-Benvenuti, parleremo di nutrizione e benessere. Sono Mara Micolucci, questo è il mio podcast. Mi presento: sono dietista, farmacista e dottoressa in Scienze e Tecniche Psicologiche. Tratterò di volta in volta dei temi importanti che possono mettere in relazione il nostro stato di salute con la nostra nutrizione e il nostro benessere. E se avrete qualche richiesta particolare in merito a questi temi, ben venga: io li tratterò.
-
 Partiamo da una domanda molto frequente durante le feste: **"Dottoressa, con le feste che arrivano ho già l'ansia: panettone ovunque, cenoni, parenti che insistono a farmi mangiare. Ogni anno finisco per abbuffarmi e poi mi sento in colpa per giorni. Come faccio a godermi le feste senza perdere il controllo?"**
 
 La risposta breve è che il controllo non si perde a tavola, si perde prima, nella testa. Non sei debole e non ti manca la forza di volontà: sei in una stagione che ti mette il cibo davanti agli occhi tutto il giorno, con la pressione di chi ti vuole bene e ti riempie il piatto.

@@ -22,8 +22,6 @@ faq:
     a: "È una pausa, non un divieto, e spesso basta. Quando arriva la voglia, prima del dolce prepara una cosa calda, una tisana o una tazza di latte, e bevila con calma senza il telefono davanti. Spesso la voglia passa da sola, perché era stanchezza e bisogno di conforto, non fame. E al mattino fai 10 minuti di luce vera, una passeggiata breve o la colazione vicino alla finestra: la luce del mattino è il segnale più forte per tenere il ritmo in ordine, e un ritmo in ordine rende la sera meno stanca."
 ---
 
-Buonasera a tutti, buonasera a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Prima settimana con l'ora solare, e si sente: alle 5 è già buio, le sere sono lunghe, la casa chiede coperte e piatti caldi. E puntuale come le castagne arriva la domanda che mi fate ogni ottobre: **"Dottoressa, da quando è arrivato l'autunno ho sempre voglia di qualcosa di dolce la sera. E poi mi sento più stanca, anche se mangio come prima. È solo la stagione?"**
 
 Ti rispondo subito con la parte più importante: no, non è mancanza di volontà, e no, non sei l'unica. Oggi ti spiego cosa cambia nel corpo quando manca la luce, così la voglia di dolce smette di sembrarti un difetto di carattere.

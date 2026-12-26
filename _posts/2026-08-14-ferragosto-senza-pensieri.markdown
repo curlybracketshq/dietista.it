@@ -23,8 +23,6 @@ faq:
     a: "No. Un giorno non sposta il percorso. Il corpo torna al suo equilibrio se torni gentile il giorno dopo: colazione normale, pranzo salato fresco, idratazione, niente punizioni. Serenità batte controllo."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Oggi registriamo da Musile di Piave, 32 gradi alle 9, afa che sale, Piave basso e mosso, notte ancora sopra i 23. È la settimana di Ferragosto, quella dove tra mare, pranzi fuori e famiglia, la testa inizia a fare i conti prima del corpo.
 
 **"Dottoressa, arriva Ferragosto e ho già ansia di rovinare tutto, come faccio a godermelo senza sensi di colpa?"**

@@ -23,8 +23,6 @@ faq:
     a: "Un piatto freddo salato obbligatorio: panzanella veloce (pane, pomodoro cuore di bue, cetriolo, basilico, olio), oppure yogurt greco con pesche e 4 mandorle, oppure piadina fredda stracchino rucola pomodoro. Salato + fresco + proteine."
 ---
 
-Buongiorno a tutti, buongiorno a tutte. Sono Mara Micolucci, dietista, farmacista, dottoressa in Scienze e Tecniche Psicologiche. Benvenuti su dietista.it.
-
 Oggi registriamo da Musile di Piave, 36 gradi, afa piena, UV 8, notte a 24 gradi. Estate africana sul Piave, quella dove la sera il freezer sembra l'unica salvezza.
 
 **"Dottoressa, con questi 36 gradi non ho voglia di mangiare niente tutto il giorno, poi la sera mi butto sul gelato, e mi sento una frana, è normale?"**
