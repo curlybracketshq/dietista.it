@@ -5,7 +5,6 @@ seo_title: "Cavoli e legumi ti gonfiano? FODMAP, fermentazione e perché non dev
 description: "Con il freddo mangi più cavoli, verze e legumi e la pancia si gonfia? Non devi toglierli: fermentano, ed è un lavoro normale dell'intestino. FODMAP, adattamento del microbiota, ammollo, porzione piccola e dieci minuti di camminata."
 image: /assets/images/posts/verza-cavolfiore-legumi-inverno.jpg
 image_alt: "Verza, cavolfiore e broccoli su un tavolo di legno, accanto a una ciotola di lenticchie e fagioli borlotti"
-date: 2026-12-09
 episode_id: 4moVFWGE7UEPMjO5mAhhfY
 author: Mara Micolucci
 keywords: "cavoli verze gonfiore, legumi FODMAP, gonfiore inverno, fermentazione intestinale, ammollo legumi, masticare piano, camminata dopo cena"

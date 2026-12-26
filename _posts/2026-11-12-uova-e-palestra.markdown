@@ -5,7 +5,6 @@ seo_title: "Uova e palestra: quante uova a settimana e perché il tuorlo non si 
 description: "Ti alleni cinque o sei ore a settimana e ti chiedi quante uova puoi mangiare? Le linee guida CREA, il range da quattro a sette per chi si allena e perché l'uovo intero batte l'albume."
 image: /assets/images/posts/uova-in-camicia-avocado.jpg
 image_alt: "Due uova in camicia su pane integrale con avocado, il brunch del sabato della settimana tipo"
-date: 2026-11-12
 episode_id: 5UnVWk4zqfRxEkfYjI9dZR
 author: Mara Micolucci
 keywords: "uova palestra, quante uova settimana, uovo intero albume, proteine muscolo, colesterolo uova, tuorlo"

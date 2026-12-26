@@ -6,7 +6,6 @@ description: "Creatina per donne in perimenopausa: cosa dice davvero la scienza 
 image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
 image_alt: "Yogurt greco con pesche e mandorle – proteine distribuite per supporto muscolo e sazietà in perimenopausa"
 episode_id: 2FVIaUNUMViTM7JUtAeqsJ
-date: 2026-08-29
 author: Mara Micolucci
 keywords: "creatina donne, perimenopausa, memoria, nebbia mentale, massa magra, sarcopenia femminile, integrazione consapevole, proteine distribuite, forza leggera, dietista Musile di Piave"
 tags: [creatina, perimenopausa, memoria, massa magra, integrazione, proteine]

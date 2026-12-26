@@ -6,7 +6,6 @@ description: "Mara Micolucci, dietista a Musile di Piave: come sonno, serotonina
 image: /assets/images/posts/sonno-primo-regolatore-2023.jpg
 image_alt: "Sonno e serotonina – watercolor, no people"
 episode_id: 6diWQBJ9D0AS8kpPEGoOHl
-date: 2023-01-01
 author: Mara Micolucci
 keywords: "sonno e alimentazione, fame nervosa, serotonina melatonina, dietista Musile di Piave, insonnia e peso"
 tags: [sonno, alimentazione, serotonina, melatonina, fame nervosa]

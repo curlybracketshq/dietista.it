@@ -5,7 +5,6 @@ seo_title: "Voglia di dolce la sera in autunno: perché succede e cosa fare"
 description: "Con l'ora solare la voglia di dolce arriva sul divano ogni sera: non è mancanza di volontà, sono luce, stanchezza e abitudine. Il piatto caldo e la pausa calda che cambiano la serata."
 image: /assets/images/recipes/insalata-lenticchie-carota-limone.jpg
 image_alt: "Insalata di lenticchie, carote e limone: i legumi del piatto caldo serale che sazia davvero"
-date: 2026-11-01
 episode_id: 1S9iXt8XX77wkcoJQRV5Kp
 author: Mara Micolucci
 keywords: "voglia di dolce sera, autunno voglia dolce, ora solare stanchezza, piatto caldo sera, tisana sera, luce mattina ritmo sonno"

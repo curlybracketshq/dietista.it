@@ -5,7 +5,6 @@ seo_title: "Feste senza sensi di colpa: panettone, parenti che insistono e fame 
 description: "Panettone ovunque, cenoni e parenti che insistono: il controllo non si perde a tavola, si perde prima nella testa. Stress, cortisolo, effetto che importa e due gesti semplici per goderti le feste senza sensi di colpa."
 image: /assets/images/posts/panettone-feste-senza-sensi-di-colpa.jpg
 image_alt: "Una fetta di panettone su un piatto, accanto a una tazza di tè, mandarini e noci su una tavola natalizia"
-date: 2026-12-26
 episode_id: 4H0IvLJym5t6nVVD2I3jnX
 author: Mara Micolucci
 keywords: "feste senza sensi di colpa, panettone, fame emotiva, senso di colpa cibo, abbuffate feste, tutto o niente, parenti insistono"
