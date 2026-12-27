@@ -12,55 +12,53 @@ last_modified_at: 2026-07-21
 episode_id: 0yjtbfzZsPVEEhEw8BpJ9O
 faq:
   - q: "Quanta acqua devo bere al giorno?"
-    a: "Almeno 1 litro al giorno, a sorsetti, come minimo di sicurezza incrementabile. D’estate beviamo di più perché sudiamo, e contano anche età, genere e sport. Il primo segnale di essere sulla strada giusta è il colore delle urine: più chiare, più diluite."
+    a: "Almeno 1 litro al giorno, a sorsetti, come base sicura. D’estate o se fai sport aumenta. Controlla il colore delle urine: chiare significa idratazione corretta."
   - q: "Bere poco fa invecchiare?"
-    a: "Lo studio statunitense su circa 16.000 partecipanti per 25 anni mostra che l’ipoidratazione subclinica ci fa invecchiare molto più velocemente, con almeno il 40% in più di rischio di sviluppare le malattie croniche legate all’invecchiamento."
-  - q: "Caffè e alcolici?"
-    a: "Meglio ridurre il quantitativo di consumo di caffè e di alcolici, che tendono a ridurre le riserve d’acqua e concentrano le urine."
+    a: "Sì. Lo studio USA su 16.000 persone per 25 anni mostra che l’ipoidratazione subclinica accelera l’età biologica e aumenta di almeno il 40% il rischio di malattie croniche."
+  - q: "Caffè e alcol disidratano?"
+    a: "Meglio ridurli, spiega Mara: tendono a ridurre le riserve d’acqua e concentrano le urine."
 ---
 
-Ci chiediamo quanto sia importante e vitale idratarci correttamente con almeno una quantità sufficiente d’acqua. Attenzione, perché oggi farò riferimento a uno studio che ci convincerà a fare più attenzione all’acqua che beviamo e alla sua estrema importanza. Perdonatemi se a tratti sarà un po’ pesante, ma ne vale la pena.
+## Perché l’acqua regola la nostra età biologica
 
-Prima di tutto, una breve introduzione. Siamo costituiti da più del 50% d’acqua, che ci serve per regolare la temperatura, ci serve per la digestione del cibo, per la costruzione degli ormoni, per lo scambio di ossigeno con l’esterno e lo scambio di tutte quelle sostanze, metaboliti utili alla nostra sopravvivenza, e a tanto altro.
+Siamo costituiti da più del 50% d’acqua. Ci serve per regolare la temperatura, per digerire, per costruire ormoni, per lo scambio di ossigeno, per trasportare metaboliti. Tutto vero. Ma la parte che mi ha lasciata pensierosa — e che voglio condividere con te oggi — è quanto l’acqua incida sulla nostra **età biologica**.
 
-## L’acqua e l’età biologica
+Non l’età anagrafica sulla carta d’identità. L’età che realmente rispecchia il nostro stato di salute, come siamo davvero dentro.
 
-Ma quello che probabilmente non sappiamo, e che mi ha lasciata pensierosa, è quanto l’acqua che beviamo può incidere sulla nostra età biologica. Ripeto, età biologica: e cioè, non la nostra età anagrafica, ma l’età che realmente rispecchia il nostro stato di salute, come siamo davvero dentro. Perciò, ripeto, quanto l’acqua che beviamo può incidere sulla nostra età biologica e, di conseguenza, quanto può rallentare il nostro processo di invecchiamento e, di conseguenza, la comparsa delle più comuni malattie croniche, come l’ipertensione, l’insufficienza cardiaca, il diabete, le malattie polmonari croniche e la demenza.
+Con l’invecchiamento accelerato aumenta il rischio delle malattie croniche più diffuse: ipertensione, insufficienza cardiaca, diabete, malattie polmonari croniche, demenza. Io, in questo elenco, penso subito a mio padre, e a quanto fa male non ritrovarsi più nella propria quotidianità. Ecco perché oggi ne parliamo: **l’acqua, se assunta a sufficienza, può incidere sulla longevità.**
 
-Credo che in questo momento ognuno di noi starà pensando a qualcuno. Io, in questo elenco di malattie croniche, trovo forse la più dolorosa quella rappresentata dalla demenza, ma è solo un pensiero personale, a mio padre e al dolore che ha dovuto provare a non ritrovarsi e riconoscersi più nella sua quotidianità. In sintesi, vedremo come l’acqua, se assunta a sufficienza, possa incidere sulla nostra longevità.
+## Ipoidratazione subclinica: lo studio su 16.000 persone
 
-## Lo studio sull’ipoidratazione
+C’è uno [studio recentissimo, statunitense, appena pubblicato su eBioMedicine](https://doi.org/10.1016/j.ebiom.2022.104404), durato 25 anni, su circa 16.000 partecipanti. Sì, 16.000 persone seguite per 25 anni.
 
-C’è uno [studio recentissimo, appena pubblicato, uno studio statunitense](https://doi.org/10.1016/j.ebiom.2022.104404), sullo stato di idratazione, che desidero condividere con voi. È uno studio durato 25 anni e con circa 16.000 partecipanti. Sì, hanno monitorato 16.000 persone per 25 anni.
+Hanno valutato gli effetti pro-invecchiamento della **lieve ipoidratazione** — quando beviamo poco, ma non così poco da sentirci male. Si attivano meccanismi subclinici, praticamente invisibili, di conservazione dell’acqua: meno urine, più concentrate, più scure.
 
-Con questo studio hanno valutato gli effetti pro-invecchiamento della lieve ipoidratazione, ossia quando beviamo poco, che attiva dei meccanismi subclinici, praticamente non rilevabili, di conservazione dell’acqua. E questi meccanismi portano a una riduzione del volume di urine emesso, quindi faremo meno pipì, e soprattutto più concentrata, più colorata alla vista.
+Questa conservazione fa alzare il sodio sierico, senza però superare i limiti di laboratorio. Nelle analisi non vedrai l’asterisco. Ma il sodio si avvicina al limite massimo. È l’**ipoidratazione subclinica**.
 
-Questo meccanismo della conservazione dell’acqua in risposta all’ipoidratazione fa alzare la quantità di sodio nel sangue, senza che però questo innalzamento possa superare i limiti consentiti. Perciò non avremo, nelle analisi del sangue, il sodio fuori dalla norma, con l’asterisco, per capirci, ma che si avvicina al limite massimo, senza oltrepassarlo. Questa è l’ipoidratazione subclinica.
+Risultato: quando il sodio nel sangue è nella parte alta del range di riferimento, anche restando “normale”, in una persona di mezza età predice un invecchiamento biologico più rapido, e un aumento del carico di malattie croniche tipiche dell’età avanzata. **Praticamente: l’ipoidratazione subclinica ci fa invecchiare più velocemente.**
 
-Lo studio mette in risalto che quando il sodio sierico nel sangue è nella parte superiore del range di riferimento, anche senza superarlo, in una persona di mezza età è in grado di predire un più rapido invecchiamento biologico e un aumento del carico di malattie croniche caratteristiche dell’età avanzata. Praticamente, questa ipoidratazione subclinica ci fa invecchiare molto più velocemente.
+I numeri sono chiari: **se beviamo poco acceleriamo l’invecchiamento, con almeno il 40% in più di rischio di sviluppare le malattie croniche legate all’età.** Mantenere uno stato di idratazione ottimale rallenta il processo, rallenta l’età biologica, e allontana le patologie degenerative che la accompagnano.
 
-Ora, non voglio parlare di numeri, ma il messaggio è forte e chiaro: se beviamo poco acceleriamo il processo di invecchiamento e, con esso, il rischio di almeno il 40% in più di sviluppare tutte le malattie croniche legate all’invecchiamento. Mantenere uno stato di idratazione ottimale rallenta il processo di invecchiamento e la nostra età biologica, e perciò la comparsa di tutte le malattie degenerative che si porta dietro.
+Nello studio è stata anche identificata una soglia di sodio serico, rilevabile con le analisi del sangue di routine, utile per identificare persone a rischio che meritano una valutazione clinica più approfondita.
 
-È stata anche identificata una soglia di sodio sierico, rilevabile con le analisi del sangue di routine, che può essere utilizzata per identificare persone a rischio che necessitano di una valutazione clinica più approfondita.
+## Quanta acqua bere davvero ogni giorno
 
-## Quanta acqua bere?
+Ora la domanda di rito: quanta?
 
-Ora siamo alla domanda di rito: quanta acqua bere?
+L’acqua arriva anche dagli alimenti: frutta, verdura, zuppe, centrifugati, persino la pasta cotta trattiene acqua. Poi c’è la stagionalità — d’estate sudi di più — l’età, il genere, se fai sport. Le variabili sono tante.
 
-Noi non dobbiamo dimenticare che l’acqua la beviamo, tra virgolette, anche attraverso gli alimenti: la frutta, la verdura, ricchi d’acqua, le zuppe, i centrifugati, anche la stessa pasta che, una volta cotta, trattiene l’acqua. E poi c’è anche una stagionalità: d’estate beviamo di più perché sudiamo per conservare la temperatura. E poi c’è l’età, il genere, e se si pratica sport. Perciò le variabili sono diverse.
+Per questo, quando parlo di quantità, parto da un minimo di sicurezza, incrementabile: **bevi almeno 1 litro d’acqua al giorno.** Sono circa 4-5 bicchieri distribuiti nella giornata, a sorsetti.
 
-E allora, quando si parla di quantità d’acqua da bere, io mi affido a una quantità che si può solo aumentare, a un minimo di sicurezza, incrementabile, a seconda delle nostre particolari caratteristiche: beviamo almeno un litro d’acqua. Sono circa 4-5 bicchieri di acqua distribuiti nella giornata.
+Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine.
 
-Meglio se riduciamo anche il quantitativo di consumo di caffè e di alcolici, che tendono a ridurre le riserve d’acqua e che concentrano le urine.
+Il primo segnale che stai andando nella direzione giusta? Il colore delle urine: più chiare, più diluite. È il tuo feedback immediato.
 
-Il primo segnale che ci indicherà di avere intrapreso la strada giusta sarà il cambiamento del colore delle urine, che appariranno più chiare, più diluite.
+## Acqua come anti-aging quotidiano
 
-## In sintesi
+In sintesi: **almeno 1 litro d’acqua al giorno**, a sorsetti, come fosse un vero depurativo, un anti-aging quotidiano. Non solo allontana le rughe da invecchiamento: tiene lontano soprattutto le malattie legate all’età.
 
-In sintesi, vi consiglio di bere almeno un litro di acqua al giorno, a sorsetti, come fosse un vero e proprio depurativo, un anti-aging, che, oltre ad allontanare le rughe da invecchiamento, tiene soprattutto lontano le malattie legate a esso.
+*È informazione generale, ovviamente, per il tuo caso personale serve guardarti negli occhi.*
+
+Ti ritrovi a bere meno di un litro? Da domani proviamo insieme a cambiare una cosa sola? Scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami quanta acqua bevi davvero, senza giudizio: leggo tutto, e costruiamo insieme la tua idratazione giusta.
 
 Alla prossima: il tema sarà [il famigerato gonfiore della pancia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}). Grazie a tutti.
-
----
-
-Ti ritrovi a bere meno di un litro? Scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}).

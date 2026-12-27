@@ -19,7 +19,7 @@ faq:
     a: "Non serve litigare, basta una frase gentile: grazie, buonissimo, me lo godo dopo. È gentile e ti lascia la scelta. E se dopo aver mangiato ti viene voglia di un altro pezzo, aspetta dieci minuti: alzati, vai a prendere un bicchiere d'acqua, parla con qualcuno. Il desiderio cala quasi sempre, era l'abitudine, non la fame. La domanda da farti la sera non è ho rovinato tutto, è cosa mi sono goduta oggi. Il Natale non è un esame, è una festa."
 ---
 
-Partiamo da questa domanda, che è molto frequente durante le feste: **"Dottoressa, con le feste che arrivano ho già l'ansia: panettone ovunque, cenoni, parenti che insistono a farmi mangiare. Ogni anno finisco per abbuffarmi, poi mi sento in colpa per giorni. Come faccio a godermi le feste senza perdere il controllo?"**
+Partiamo da una domanda molto frequente durante le feste: **"Dottoressa, con le feste che arrivano ho già l'ansia: panettone ovunque, cenoni, parenti che insistono a farmi mangiare. Ogni anno finisco per abbuffarmi e poi mi sento in colpa per giorni. Come faccio a godermi le feste senza perdere il controllo?"**
 
 La risposta breve è che il controllo non si perde a tavola, si perde prima, nella testa. Non sei debole e non ti manca la forza di volontà: sei in una stagione che ti mette il cibo davanti agli occhi tutto il giorno, con la pressione di chi ti vuole bene e ti riempie il piatto.
 
@@ -29,17 +29,17 @@ Oggi ti spiego perché lo stress ti fa mangiare di più, perché il senso di col
 
 Prima: il cibo è ovunque, in casa, in ufficio, al supermercato. Panettoni, torroni, cioccolatini, e ogni incontro diventa un'occasione per mangiare.
 
-Seconda: i parenti insistono, e dire di no sembra maleducazione. "Assaggia, l'ho fatto per te".
+Seconda: i parenti insistono e dire di no sembra maleducazione. "Assaggia, l'ho fatto per te".
 
 Terza: le giornate sono corte e fredde, fa buio alle cinque, e la sera la cucina diventa il posto dove stare.
 
-Quarta: arriva il bilancio dell'anno e la voglia di sistemare tutto a gennaio, scusa perfetta per mollare adesso [ASR: "per parlare adesso"]. Ricordate l'episodio di settembre sul tutto o niente? Allora era la ripartenza dopo le vacanze, oggi è la stessa trappola, con le lucine di Natale.
+Quarta: arriva il bilancio dell'anno e la voglia di sistemare tutto a gennaio, scusa perfetta per mollare adesso. Ricordi l'episodio di settembre sul tutto o niente? Allora era la ripartenza dopo le vacanze, oggi è la stessa trappola, con le lucine di Natale.
 
 Il problema non è il panettone: è il meccanismo che si accende intorno.
 
 ## Primo meccanismo: lo stress e la fame emotiva
 
-Quando sei stressata, il corpo rilascia cortisolo, l'ormone dello stress, e il cortisolo ti fa cercare cibi dolci e grassi, quelli che danno conforto e in fretta, perché il cervello li associa a una ricompensa immediata.
+Quando sei stressata il corpo rilascia cortisolo, l'ormone dello stress, e il cortisolo ti fa cercare cibi dolci e grassi, quelli che danno conforto e in fretta, perché il cervello li associa a una ricompensa immediata.
 
 Non è fame vera: è il cervello che chiede una pausa.
 
@@ -51,15 +51,15 @@ Ecco perché l'abbuffata arriva quasi sempre la sera, e quasi mai a colazione. N
 
 Ed è qui che la mia conoscenza entra in gioco. Il pensiero è questo: ho già mangiato un pezzo di panettone, ormai la giornata è rovinata, tanto vale continuare.
 
-Si chiama effetto che importa. Una volta rotto il piano, il cervello decide che non vale più la pena fermarsi, ed il senso di colpa non ti ferma, ti spinge. Per consolarti mangi ancora, e il giorno dopo ricominci con una dieta rigida che dura tre giorni.
+Si chiama effetto che importa. Una volta rotto il piano, il cervello decide che non vale più la pena fermarsi. E il senso di colpa non ti ferma, ti spinge: per consolarti mangi ancora, e il giorno dopo ricominci con una dieta rigida che dura tre giorni.
 
 È un cerchio, e il cerchio non si rompe con più forza di volontà, si rompe cambiando le regole.
 
-La regola nuova è questa: una fetta di panettone non rovina niente, perché non esiste una giornata rovinata. Esiste solo la prossima scelta, e la prossima scelta arriva sempre, al pasto dopo e non a gennaio.
+La regola nuova è questa: una fetta di panettone non rovina niente, perché non esiste una giornata rovinata. Esiste solo la prossima scelta. E la prossima scelta arriva sempre, al pasto dopo, non a gennaio.
 
 ## Cosa dice la ricerca, e cosa non dice
 
-E per onestà scientifica, come sempre, ti dico che la ricerca sulla fame emotiva dice una cosa chiara: le diete rigide e i divieti assoluti aumentano le abbuffate, non le riducono.
+Per onestà scientifica, come sempre, ti dico che la ricerca sulla fame emotiva dice una cosa chiara: le diete rigide e i divieti assoluti aumentano le abbuffate, non le riducono.
 
 Gli studi su chi si vieta un cibo per settimane mostrano che quando quel cibo torna disponibile se ne mangia di più. Sono piccoli studi, non linee guida, ma il segnale è sempre lo stesso. E sul senso di colpa: chi si sente in colpa dopo aver mangiato tende a mangiare di più nei giorni dopo, non di meno.
 
@@ -67,17 +67,23 @@ La flessibilità vince sulla rigidità: chi si concede una porzione con calma, s
 
 Se le abbuffate sono frequenti, se perdi il controllo e ti senti male dopo, quello non è un tema da podcast: parlane con il tuo medico o con uno psicologo, senza vergogna.
 
-## Azione alimentare: non arrivare a stomaco vuoto, e la fetta che ti godi
+---
 
-Veniamo all'azione alimentare, quella di stasera, in meno di due minuti di lavoro vero. Prima di una festa o di una cena, non andare a tavola a stomaco vuoto: mangia qualcosa di semplice prima, uno yogurt, una manciata di frutta secca. Così arrivi con la fame normale e non con la fame da lupo.
+## Cosa fare oggi, in meno di due minuti
+
+### Azione alimentare: non arrivare a stomaco vuoto, e la fetta che ti godi
+
+Veniamo all'azione alimentare, quella di stasera, in meno di due minuti di lavoro vero.
+
+Prima di una festa o di una cena, non andare a tavola a stomaco vuoto: mangia qualcosa di semplice prima, uno yogurt, una manciata di frutta secca. Così arrivi con la fame normale, non con la fame da lupo.
 
 E a tavola usa la regola della fetta che ti godi: scegli una cosa sola che vuoi davvero, il panettone o il torrone, e mangiala con calma, seduta, senza telefono. Non è la quantità che ti fa godere il Natale, è l'attenzione.
 
-E il gesto di stasera? Decidi adesso, prima della prossima festa, qual è la tua cosa preferita. Quando la scegli prima, non la subisci dopo.
+E il gesto di stasera: decidi adesso, prima della prossima festa, qual è la tua cosa preferita. Quando la scegli prima, non la subisci dopo.
 
-## Azione comportamentale: la pausa e la frase per i parenti
+### Azione comportamentale: la pausa e la frase per i parenti
 
-Seconda azione, quella comportamentale. Due gesti che non costano niente.
+Due gesti che non costano niente.
 
 Primo, la pausa prima di ricominciare. Quando hai mangiato e ti viene voglia di un altro pezzo, aspetta dieci minuti: alzati, vai a prendere un bicchiere d'acqua, parla con qualcuno. Il desiderio cala quasi sempre: era l'abitudine, non la fame.
 
@@ -85,19 +91,20 @@ Secondo, la frase da dire ai parenti. Quando insistono non serve litigare, basta
 
 E la domanda da farti la sera non è "ho rovinato tutto?". È "cosa mi sono goduta oggi?". Il Natale non è un esame, è una festa.
 
-## Cosa evitare in questo periodo
+### Cosa evitare in questo periodo
 
-Evita di saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio. Evita di pesarti ogni mattina [ASR: "ogni maniera"]: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia. Evita i digiuni punitivi il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità. Evita di prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre.
+- saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio
+- pesarti ogni mattina: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia
+- i digiuni punitivi il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
+- prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre
+
+---
 
 Chiudo con la frase che vorrei ti restasse: le feste non si vincono e non si perdono, si vivono.
 
 Una fetta di panettone non rovina niente, e il senso di colpa non ti protegge: ti protegge solo la prossima scelta, quella che fai con calma. Decidi prima cosa ti godrai davvero, mangiala seduta, con attenzione, e quando i parenti insistono rispondi con un sorriso: grazie, me lo godo dopo.
 
 Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
-
-Alla prossima briciola, la tua dietista Mara. Ciao.
-
----
 
 Se vuoi parlarne con calma, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it: è informazione generale, per il tuo caso personale ne parliamo insieme.
 
