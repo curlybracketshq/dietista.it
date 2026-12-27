@@ -2,7 +2,7 @@
 layout: post
 title: "Pasta la sera d'estate: perché toglierla ti stanca"
 seo_title: "Pasta sera estate: carboidrati, caldo, mal di testa"
-description: "Con questo caldo togliere pane e pasta la sera può spiegare mal di testa e stanchezza estiva. Glicogeno, sali, sonno: cosa fare in 2 minuti."
+description: "Da giugno tolgo pane e pasta la sera per sgonfiarmi, ma con questo caldo ho mal di testa e sono stanca: glicogeno, sali e sonno, e la soluzione della pasta fredda da 70 grammi."
 image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
 image_alt: "Pasta fredda estiva con pomodorini, cetriolo e olio – piatto serale veloce"
 episode_id: 3G9rHd5KST3FUnu57xevBR
@@ -20,83 +20,39 @@ recipes:
   - ciotola-estiva-yogurt-pesca-mandorle
 faq:
   - q: "Togliere pasta la sera fa dimagrire più in fretta d'estate?"
-    a: "I primi 2 giorni perdi acqua legata al glicogeno, non grasso. Poi arrivano mal di testa, stanchezza e fame alle 22. Con 35-37 gradi rischi crampi e sonno peggiore. Conta l'energia totale della giornata, non l'orologio."
+    a: "Togliere per sgonfiarsi funziona i primi due giorni: perdi l'acqua. Poi paghi con la stanchezza, il mal di testa e la fame serale. Che la sera i carboidrati facciano ingrassare è un falso mito."
   - q: "Ho mal di testa e sono stanca col caldo, possono essere i carboidrati serali tolti?"
-    a: "Sì. Senza carboidrati la sera svuoti glicogeno, perdi acqua e sodio. In estate sudi di più: volume plasmatico giù, pressione bassa, testa vuota. Reintrodurre 60-80 g di carboidrati complessi la sera spesso sistema in 48 ore."
+    a: "Se togli pane e pasta, in 24-48 ore svuoti la riserva di glicogeno, perdi l'acqua e perdi i sali, che in estate già perdiamo col sudore. Meno volume circolante, pressione un po' più bassa e cervello meno perfuso possono causare mal di testa, stanchezza e la sensazione di testa vuota: una lieve ipovolemia."
   - q: "Cosa mangio la sera con questo caldo senza appesantirmi?"
-    a: "Pasta fredda 70 g a crudo, pomodorini, cetriolo, olio evo, sale. A fianco ‘acqua Piave’: acqua fresca, limone, un pizzico di sale. 2 minuti, digeribile, reintegra glicogeno e sali, migliora sonno."
+    a: "Una pasta fredda: 70 grammi di pasta, pomodorini, tutte le verdure che desideri e un po' di proteine, per esempio tofu, tonno, mozzarella, feta greca, ceci o fagioli, con olio d'oliva, un pizzico di sale e qualche foglia di basilico. E una brocca di acqua fresca con mezzo limone spremuto, un pizzico di sale e una foglietta di menta: un bel bicchierone prima di cena, un altro mentre ceniamo."
 ---
 
-**"Dottoressa, da giugno tolgo pane e pasta la sera per sgonfiarmi, ma con questo caldo ho mal di testa e sono stanca, è normale?"**
+Oggi voglio approfondire il mio ultimo reel sulla domanda: "Dottoressa, da giugno tolgo pane e pasta la sera per sgonfiarmi, ma con questo caldo ho mal di testa e sono stanca, è normale?"
 
-È una domanda che sento da giugno in tante varianti. La prima cosa che ti dico: ti capisco, davvero. È estate, ti guardi allo specchio, ti senti gonfia, la prima idea è "tolgo i carboidrati la sera". È un pensiero comunissimo. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi a caldo più meno energia serale. Hai fatto una scelta logica, con quello che sapevi. Ora ti aggiungo un pezzo di fisiologia, così capiamo insieme.
+Prima cosa: ti capisco, davvero. È estate, ti guardi allo specchio, fa caldo, ti senti gonfia, la prima idea è tolgo i carboidrati la sera. È un pensiero comunissimo, l'ho sentito centinaia di volte, anche da persone attentissime. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi al caldo e anche il fatto che c'è meno energia alla sera. Hai fatto una scelta logica con quello che sai. Ora però voglio aggiungere un pezzo di fisiologia, così capiamo insieme meglio.
 
-> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html), e due settimane fa di [caldo, insonnia e fame serale](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
+Ora è palese che fa caldo, che sudiamo anche se stiamo ferme. Nonostante ciò, però, non stiamo ferme, perché andiamo a lavorare, i ragazzi, le cose da fare, le spese, eccetera eccetera. Allora, nonostante questo, c'è richiesta di acqua e di sali. È per questo che potrebbe comparire la spossatezza pomeridiana e il mal di testa e la fame alle 10 [ASR poco chiaro: non è chiaro se "alle 10" indichi le dieci di sera]. Ma succede anche qualcos'altro, perché se io, dopo di tempo [ASR poco chiaro], ho levato anche i carboidrati, pane e pasta, quindi che 10 [ASR poco chiaro] sto insegnando il corpo a vivere con meno glicogeno.
 
-## 1. Perché togliere i carboidrati la sera ti stanca col caldo — glicogeno e sali
+## Glicogeno e sali
 
-I carboidrati complessi la sera riempiono le scorte epatiche. Un grammo di glicogeno trattiene circa tre grammi d'acqua, con sodio e potassio.
+Glicogeno è una riserva di zuccheri che sta all'interno del fegato, che noi prepariamo. Allora, in questo caso, la chiave sono due parole: glicogeno e sali.
 
-Togli pasta e pane la sera: in 24-48 ore svuoti, perdi acqua, perdi sali. In estate perdi già sali col sudore. Meno volume circolante, pressione più bassa, cervello meno perfuso: mal di testa, stanchezza, "testa vuota" alle 17.
+I carboidrati complessi, pane e pasta ad esempio, la sera riempiono le scorte epatiche di questo glicogeno. Un grammo di questo glicogeno trattiene circa 3 grammi d'acqua con sodio e potassio. Quindi se io tolgo pane e pasta, in 24-48 ore svuoto questa riserva, perdo l'acqua e perdo i sali. In estate poi già li perdiamo col sudore e quindi abbiamo meno volume circolante, la pressione un po' più bassa e il cervello meno perfuso. E questo potrebbe causare un po' di mal di testa, stanchezza, la sensazione di testa vuota. È semplicemente manifestarsi di una lieve ipovolemia, cioè che ci sono un po' meno liquidi. E se io durante il giorno non reintegro bene i carboidrati, i sali e l'acqua, il giorno dopo parto già con il debito.
 
-Da farmacista aggiungo un dato pratico: con caldo intenso, 35-37°, la perdita di sodio può arrivare facilmente a 1-2 grammi al giorno solo col sudore, senza sport. Se la sera non reintegrai con un pasto completo, la mattina riparti in debito.
+## Sonno
 
-L'errore che peggiora tutto con 35 gradi: sostituire la pasta con "niente", o solo verdure crude e un gelato veloce. Zuccheri semplici, zero fibre, zero proteine, glicemia su e giù, poi alle 22 apri la dispensa.
+È risaputo che il nostro cervello consuma glucosio. Se noi abbiamo avuto una cena leggera, cioè nel senso di senza carboidrati, il nostro fegato deve produrre da solo il glucosio, si chiama gluconeogenesi. E aumenta cosa? Il cortisolo notturno, quello che dà energia, no? E quindi può causare dei micro-risvegli, un sonno più leggero. Ed ecco una sveglia naturale, fastidiosa, alle 3, alle 5, e dopo, quando veramente mi devo alzare, non sono proprio al top. E se non sono al top mi innervosisco e mi viene anche più fame e quindi entro in un loop.
 
-Non è intossicazione. È ipovolemia lieve più ipoglicemia reattiva. Non è forza di volontà. È fisiologia vera, più un po' di quella cultura della dieta che ci dice "la sera i carboidrati fanno ingrassare".
+Allora basta con questo falso mito che la sera i carboidrati fanno ingrassare. Va bene, è un falso mito. Perciò la sera un piatto di carboidrati complessi, ben costruito, migliora la serotonina, migliora il sonno [ASR poco chiaro: "migliora il serotonino. Grazie."]. Togliere per sgonfiarsi funziona i primi due giorni, perdi l'acqua, poi paghi con la stanchezza, il mal di testa e via la fame serale, tutto quello che ci va dietro.
 
-## 2. Sonno e cervello notturno — il secondo pezzo
+## La soluzione: una pasta fredda
 
-Il cervello, di notte, consuma glucosio. Se la cena è "leggera" nel senso di "senza carboidrati", il fegato deve produrre glucosio da solo, gluconeogenesi, aumenta il cortisolo notturno, micro-risvegli, sonno più leggero. Ti svegli alle 3, alle 5, al mattino sei stanca, più fame nervosa la sera dopo.
+La soluzione è semplicemente una pasta fredda, 70 grammi di pasta basta, ma perché poi aggiungiamo i pomodorini, tutte le verdure che noi desideriamo, colorate o incolorate, e poi un po' di proteine possiamo mettere. Nel reel [ASR poco chiaro: "All'Eneril"] ho consigliato il tofu, tanto per cambiare, però può essere il tonno, la mozzarella, della feta greca, o ceci, o fagioli, o un altro legume, dell'olio d'oliva, un pizzico di sale, qualche foglia di basilico, e una piccola fetta di pane tostato se ti piace sgranocchiare.
 
-È un loop: tolgo carboidrati → dormo peggio → ho più fame → mi sento in colpa → ritolgo. Non è carattere, è regolazione ormonale.
+E poi prepariamo una bella brocca di acqua fresca, con mezzo limone spremuto dentro, pizzico di sale, una foglietta di menta, va bene, un bel bicchierone prima di cena, un altro mentre ceniamo, così anche una funzione detox [ASR poco chiaro: manca forse un verbo prima di "anche una funzione detox"].
 
-E qui entra la mia parte da psicologa: la cultura della dieta ci ha insegnato "la sera i carboidrati fanno ingrassare". È un falso mito tenace. L'energia totale della giornata conta, non l'orologio. La sera, un piatto di carboidrati complessi ben costruito migliora triptofano, serotonina, sonno. Togliere per "sgonfiarsi" funziona i primi due giorni, perdi acqua, poi paghi con stanchezza, mal di testa, fame serale.
-
----
-
-## Cosa fare oggi, in meno di due minuti
-
-### Azione alimentare: pasta fredda Musile, 70 grammi
-
-Meno di due minuti, stasera, versione Musile.
-
-Pasta fredda estiva 70 grammi a crudo, se vuoi pasta di legumi o integrale, cotta al dente, raffreddata. Pomodorini gialli e rossi del mercato, cetriolo a cubetti, mais dolce una manciata, un cucchiaio d'olio evo veneto, sale, limone.
-
-Proteine? se hai fame vera aggiungi 40 grammi di ceci già cotti in vetro, o una scatoletta piccola di tonno al naturale.
-
-E la mia "acqua Piave": brocca in frigo, un litro d'acqua, succo di mezzo limone, un pizzico scarso di sale fino, circa mezzo grammo per litro, menta se ti va. Bevi un bicchiere grande prima di cena, un altro durante. Con questo caldo è più utile di qualunque "detox".
-
-Altre idee fresche senza fornelli per le sere più calde:
-
-### Azione comportamentale: post-it sul frigo, 20 secondi
-
-Stasera fai questo esperimento gentile. Prima di cena scrivi su un post-it: "carboidrati sera = energia domani + sonno migliore". Attaccalo sul frigo. Quando la vocina dice "tolgo", leggi.
-
-Poi mangia seduta, telefono lontano, mastica.
-
-Dopo cena, scala fame 0-10, energia 0-10, e domani mattina come ti sei svegliata. Tre numeri, 20 secondi. Dopo tre sere guarda il pattern. Spesso la pasta serale fa salire sonno e energia, non la pancia.
-
-Se hai bimbi, coinvogli: "quale colore oggi? pomodorino rosso o mais giallo?" — toglie il senso di privazione, aggiunge gioco. È il ponte con [l'episodio sui pranzi bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
-
-## Cosa eviterei
-
-Tre cose, nette.
-
-**Uno: digiuni serali a luglio con ondata 37-38°.** Cena solo frutta o gelato, "acqua e limone" senza sali con caldo forte: rischi crampi, mal di testa, svenimento leggero in bici.
-
-**Due: pesarti ogni mattina dopo aver reintrodotto i carboidrati.** Con caldo più carboidrati rivedi 400-700 grammi di acqua, è glicogeno che torna, non grasso.
-
-**Tre: trasformare "pasta la sera" in nuova regola rigida.** Se una sera è leggera, è leggera. Una sera senza carboidrati non rovina nulla. Sei settimane senza, con 35 gradi, ti lasciano stanca. La differenza è la frequenza, non il singolo pasto.
+Allora, mettiamoci al lavoro, così poi mi farete sapere come è andata. Bene, al prossimo podcast, la vostra dietista Mara.
 
 ---
 
-*È un'informazione generale, per il tuo caso personale, allergie, intolleranze, terapie in corso, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
-
-Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare mal di testa e stanchezza. Reintrodurre 60-80 grammi di carboidrati complessi la sera, con acqua e un pizzico di sale, spesso sistema in 48 ore sonno, energia, mal di testa.**
-
-Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con questo caldo?
-
-Se è successo anche a te, scrivimi. Su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Ti rispondo io. È informazione generale questa, eh, poi sul tuo caso ci lavoriamo insieme, piano piano.
-
-Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buona pasta fredda serale.
+*È un'informazione generale. Per il tuo caso personale, scrivimi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}).*

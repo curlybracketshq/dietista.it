@@ -2,7 +2,7 @@
 layout: post
 title: "Caldo, insonnia e fame serale: non è forza di volontà"
 seo_title: "Fame serale con il caldo? Non è forza di volontà"
-description: "Notti calde e insonni: fame serale, insonnia e disidratazione estiva. Mara Micolucci spiega 3 meccanismi e la ciotola estiva in 2 minuti."
+description: "Notti calde e insonni: fame serale, insonnia e disidratazione estiva. Mara Micolucci spiega perché succede e la ciotola estiva in 2 minuti."
 image: /assets/images/posts/fame-serale-estate-2026.jpg
 image_alt: "Ciotola estiva – watercolor, no people"
 episode_id: 7dYt2y2dPuJaXRah3XwpAq
@@ -16,67 +16,61 @@ recipes:
   - insalata-estiva-ceci-cetrioli-pomodori-mais
 faq:
   - q: "Perché con il caldo viene fame serale?"
-    a: "Disidratazione estiva, sonno spezzato che altera grelina e leptina, e stanchezza della corteccia prefrontale. Non è mancanza di forza di volontà."
+    a: "La sete mascherata da fame quando si è lievemente disidratate, il sonno spezzato che fa salire la grelina e scendere la leptina, e la parte più razionale del cervello che va al rallentatore quando si dorme male. Non è mancanza di forza di volontà."
   - q: "Cosa mangiare la sera quando non riesco a dormire per il caldo?"
     a: "Prima idratazione con acqua, sale e limone. Poi ciotola fresca: yogurt greco, frutta di stagione, mandorle. Proteine e grassi buoni, niente picco glicemico."
   - q: "Come migliorare il sonno nelle notti tropicali?"
-    a: "Luci calde basse dalle 21:30, camera a 24°, lenzuola di cotone, rituale di chiusura di 10 minuti. Evita alcol e bibite zero ghiacciate la sera."
+    a: "Luci calde basse verso le 21:30, camera intorno ai 24-25 gradi, lenzuola in cotone, qualche minuto di meditazione. Evita alcol e bibite zero ghiacciate la sera."
 ---
 
-Oggi fa molto caldo, come ieri: 31 gradi, e con l'umidità ne percepiamo di più. Proprio ieri sera mi è arrivato questo vocale.
+Oggi fa molto caldo, come ieri: 31 gradi, ma quello che percepiamo è una temperatura naturalmente più alta per via dell'umidità. E allora, in queste giornate così calde, quello che sento e che mi viene riferito è che le persone sono spossate, stanche, e poi costrette a passare magari le notti insonni, e questo potrebbe anche provocare una strana fame notturna.
 
-**"Dottoressa, con questo caldo non dormo, e la sera mi viene una fame che non riesco a controllare, è mancanza di forza di volontà?"**
+Proprio ieri sera mi arriva questo vocale: "Dottoressa, con questo caldo non dormo e la sera mi viene una fame che non riesco a controllare, ma è mancanza di forza di volontà?"
 
-Fermiamoci un attimo. No. **Non è mancanza di forza di volontà.** Ti valido subito, perché so che arrivi a sera stanca, accaldata, magari hai lavorato, hai gestito la famiglia, e ti senti in colpa per quella ciotola di gelato alle 23. Non sei sola. Succede a tantissime in queste giornate così calde, tra spossatezza e notti insonni.
+<!-- ASR unclear: "stanca un accaldato è andato al lavoro è appena tornato oppure è stato magari aduto gestire i figli" — gender/verbs reconstructed to match "stanca"/"non sei sola"; see verdict.md -->
+Fermiamoci un attimo. No, non è mancanza di forza di volontà. Chiarisco subito, perché magari so che arrivi a casa la sera stanca, accaldata, sei andata al lavoro, sei appena tornata, oppure hai dovuto gestire i figli un po' tutto il giorno, o la casa, e magari ci sentiamo in colpa per una ciotolina di gelato alle 11 di sera. Ma non sei sola: succede a tantissime in queste settimane. È normale che il corpo reagisca così, e ora ti spiego perché e cosa puoi fare questa sera in meno di due minuti.
 
-Succedono tre cose, tutte insieme.
+## Partiamo dal caldo veneto di luglio
 
-## 1. Disidratazione estiva: confondi sete con fame
+Sudiamo anche se stiamo ferme, anche in ufficio, e l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso e il cervello lo legge come "ho bisogno di energia". Quindi non è fame vera, è sete mascherata, più stanchezza accumulata.
 
-**La disidratazione estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
+## E poi c'è il sonno
 
-> Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”](/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html) — sonno e fame sono collegati, soprattutto d’estate.
+Con queste nottate è difficile avere un sonno continuativo, perché ci giriamo, ci rigiriamo, ci svegliamo, dormiamo delle ore spezzettate. E quando si dorme poco, a livello ormonale succedono due cose molto chiare: la grelina, che è un ormone che stimola la fame, può salire anche del 20%, e la leptina, che invece è da sazietà, tende a scendere. E qual è il risultato? Il giorno dopo avrò più fame, voglia di zuccheri rapidi, e la sera il controllo sarà più difficile. Perciò non è una questione di volontà, ma è solo endocrinologia di base.
 
-## 2. Sonno spezzato: grelina su, leptina giù
+<!-- ASR unclear: "va al rallenti" — read as "va al rallentatore"; see verdict.md -->
+E se dormiamo male, la parte del nostro cervello, quella più razionale, va al rallentatore e quindi è più difficile pianificare e dire "aspetta, aspetta che scelgo il tipo di cibo, aspetta un attimo". Prevale allora invece la parte del cervello, quella più reattiva, l'amigdala, va bene? E quindi è più facile cedere alle debolezze.
 
-**Il sonno spezzato altera grelina e leptina.** Con le notti calde e la camera che non si rinfresca, ti svegli, ti rigiri, dormi 5 ore spezzate. La grelina, che stimola la fame, sale del 15-20%, e la leptina, che dà sazietà, scende. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
+## Che cosa possiamo fare di concreto?
 
-## 3. Cervello stanco: la corteccia prefrontale rallenta
+Dopo tutto quello che abbiamo detto, che cosa possiamo fare di concreto? Cosa possiamo fare allora la sera, intorno alle 9? Allora, per primo, un'idratazione intelligente: un bel bicchiere grande, 350-400 ml di acqua fresca, non gelata, un pizzico di sale fino e qualche goccia di limone. Reintegriamo i sali, spegniamo la sete scambiata per fame e aspettiamo, aspetta, 10 minuti.
 
-Terzo — ed è qui che entra la mia formazione in psicologia: **quando sei privata di sonno, la corteccia prefrontale rallenta.** È la parte che ti aiuta a pianificare, a dire "aspetta, scelgo". L'amigdala invece, quella più reattiva, prende il volante. Quindi la sera non "cedi per debolezza", hai semplicemente meno carburante cognitivo. È come guidare con la riserva: non è che sei una cattiva guidatrice, è che la spia è accesa.
+<!-- ASR unclear: "se senti che è ancora bisogno, allora Ora prepari" — read as "se senti che ne hai ancora bisogno, allora prepari"; see verdict.md -->
+E se senti che ne hai ancora bisogno, allora prepari una ciotola estiva con 150 grammi di yogurt greco, fresco di frigo, e poi aggiungiamo o una pesca, una bella pesca gialla, o una bella fettina di melone a cubetti piccolini, e quattro mandorle tritate al coltello e, se ti piace, una scorzettina di limone. È freddo, cremoso e dolce al punto giusto. Hai le proteine che saziano, i grassi buoni, la fibra, l'acqua della frutta, e quindi niente picco glicemico e niente sensi di colpa poi alla sera tardi.
+
+E poi cos'altro possiamo fare? Altre tre piccoli gesti.
+
+Uno, luci calde basse verso le 21:30. Il telefono, se potete, modalità notte, luminosità giù, notifiche mute, così il nostro cervello capisce che sta arrivando il sonno.
+
+Due, la camera è meglio tenerla fresca, intorno ai 24-25 gradi se abbiamo il condizionatore. Altrimenti ventilare, va bene? Poi, se è possibile, va bene, lenzuola in cotone e niente pigiama sintetico.
+
+Poi, per ultimo, qualche minuto di meditazione, in modo tale che possiamo lasciare le cose stressanti fuori dalla nostra camera da letto.
+
+E se più tardi, verso le 11 di sera, siamo ancora sveglia e non riusciamo a prendere sonno, ripetiamo: un po' d'acqua e tre cucchiai di yogurt. Senza paura. Nutrirsi non è fallire.
+
+## Che cosa eviterei in queste serate afose?
+
+E invece che cosa eviterei in queste serate afose? Tre cose.
+
+Uno, le bibite zero, ghiacciate e a ripetizione. Non idratano davvero. Tengono solo il gusto dolce alto. E spesso peggiorano il gonfiore.
+
+Due, un bicchiere di vino o spritz per rilassarmi. L'alcol frammenta ancora di più il sonno. Ti svegli anche alle tre di notte.
+
+<!-- ASR unclear: "Se salti, puoi lasciare il corpo e ti presenta alcun conto" — read as "Se salti, poi la sera il corpo ti presenta il conto"; see verdict.md -->
+Tre, saltare il pranzo perché fa caldo. Se salti, poi la sera il corpo ti presenta il conto con gli interessi. Allora meglio un piatto freddo a pranzo: insalata di cetrioli con dei pomodori, ceci, un po' di mais, un filo d'olio e limone. 5 minuti e zero fornelli.
+
+Bene, allora lasciamoci con il messaggio che non dobbiamo colpevolizzarci, va bene? Allora, ci sono dei meccanismi a monte che non ci aiutano, però possiamo porre dei rimedi. Bene, vi aspetto la prossima settimana con un altro argomento, la vostra dietista Mara.
 
 ---
-
-## Cosa fare stasera, in meno di due minuti
-
-E allora cosa facciamo, concretamente, stasera?
-
-### Azione alimentare: idratazione intelligente + ciotola estiva
-
-Alle 21 circa: primo, **idratazione intelligente**. Un bicchiere grande, 350-400 ml, acqua fresca, non gelata, con un pizzico di sale fino e qualche goccia di limone. Reintegra sali, spegne la sete scambiata per fame. Aspetta dieci minuti.
-
-Poi, se senti ancora bisogno, prepara la **ciotola estiva** che uso tantissimo a luglio: **150 grammi di yogurt greco intero, fresco di frigo. Una pesca gialla veneta, o metà melone, a cubetti piccoli. Quattro mandorle tritate al coltello. Se ti piace, scorza di limone.** È fredda, cremosa, dolce al punto giusto. Hai proteine che saziano, grassi buoni, fibra, acqua dalla frutta. Niente picco glicemico, niente sensi di colpa alle 23:30.
-
-Se hai cenato leggerissimo perché "con caldo non ho fame", aggiungi due gallette di mais con un cucchiaino di crema di mandorle. Non è "sgarro", è completare la giornata.
-
-### Azione comportamentale: 3 micro-gesti serali
-
-Tre micro-gesti. **Uno:** luci calde e basse dalle 21:30. Il telefono in modalità notte, luminosità giù, notifiche mute. **Due:** camera il più fresca possibile, 24 gradi se hai il condizionatore, altrimenti ventilatore che muove aria, lenzuola di cotone. **Tre:** rituale di chiusura di dieci minuti. Siediti, bicchiere d’acqua in mano, e chiediti: "oggi cosa mi ha stressata? cosa posso lasciare fuori dalla camera?" Scrivere due righe su un foglietto aiuta la testa a mollare.
-
-Se alle 23 sei ancora sveglia e hai fame, ripeti: acqua + tre cucchiai di yogurt. **Senza commenti interiori cattivi. Nutrirsi non è fallire.**
-
-## Cosa eviterei in queste serate afose
-
-Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davvero, tengono il gusto dolce alto. **Due: un bicchiere di vino o spritz "per rilassarmi".** L'alcol frammenta ancora di più il sonno, ti svegli alle 3. **Tre: saltare il pranzo perché fa caldo.** Se salti, la sera il corpo presenta il conto con gli interessi. Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone — ne parliamo proprio nella prossima puntata: [“Bimbi a casa, pranzo in 10 minuti” — in arrivo](/blog/).
-
----
-
-Ti lascio con questo: **non sei senza volontà. Sei una persona che sta dormendo poco, con 31 gradi, disidratata, e con un cervello stanco che fa il meglio che può.** Possiamo aiutarlo, con acqua, con cibo fresco e intelligente, con un po' di struttura serale gentile.
-
-*È informazione generale, ovviamente, per il tuo caso personale serve guardarti negli occhi.*
-
-Anche a te capita con questa afa? Qual è la tua serata tipo quando non dormi? Scrivimelo, leggo tutto.
 
 E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami la tua serata tipo: leggo tutto, senza giudizio, e costruiamo insieme un'estate che ti fa dormire meglio e spegne la fame nervosa.
-
-Io sono Mara, ci sentiamo la prossima settimana con una nuova domanda dal campo. Buona estate, idratatevi.
