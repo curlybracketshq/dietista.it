@@ -14,7 +14,7 @@ faq:
   - q: "Quali farmaci causano gonfiore?"
     a: "Soprattutto antibiotici e inibitori di pompa protonica (PPI) usati oltre il tempo prescritto. Alterano pH e flora, favorendo fermentazione e gas. Anche residui negli alimenti possono influire."
   - q: "Zuccheri e lattosio gonfiano?"
-    a: "Sì, se in eccesso o mal digeriti. Arrivano indigeriti al colon, fermentano e producono gas. Anche cambiare abitudini alimentari — più proteine, meno carboidrati o più grassi — può ridurre la biodiversità del microbiota, sino alla disbiosi."
+    a: "Sì, se in eccesso o mal digeriti. Arrivano indigeriti al colon, fermentano e producono gas. Anche cambiare bruscamente dieta può temporaneamente squilibrare il microbiota."
 ---
 
 ## Gonfiore di pancia: 30% della popolazione
@@ -61,7 +61,7 @@ E anche nel caso cambiassimo le nostre abitudini alimentari con l'assunzione di 
 
 ---
 
-Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — e metterò sotto la lente anche quelle presenze invisibili della nostra alimentazione, che sono gli additivi alimentari, e di come il microbiota sia la nostra prima barriera contro i metalli pesanti. Grazie a tutti.
+Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — e metterò sotto la lente anche additivi alimentari e metalli pesanti.
 
 E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}).
 

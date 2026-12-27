@@ -26,7 +26,9 @@ faq:
 
 Oggi parliamo di un tema che mi chiedete spessissimo: **il digiuno intermittente, il famoso 16:8, il 5:2 o saltare la colazione**. Proviamo a capire che cosa c'è di vero.
 
-> Collegato: [proteine dopo i 50 anni](/2026/09/27/proteine-dopo-i-50-anni.html), perché con una finestra di tempo ristretta distribuire bene le proteine diventa ancora più importante.
+Se te lo sei chiesta anche tu, resta con me: oggi ti spiego cosa dice davvero la ricerca, quali sono i pro e i contro onesti, e da dove cominciare se vuoi provarlo senza stress.
+
+> Collegato: un mese fa parlavo di [proteine dopo i 50 anni](/2026/09/27/proteine-dopo-i-50-anni.html), perché con una finestra di tempo ristretta distribuire bene le proteine diventa ancora più importante, soprattutto per le donne over 45.
 
 ## Non esiste un solo digiuno intermittente
 
@@ -36,7 +38,7 @@ Prima di tutto chiariamo: digiuno intermittente non significa una cosa sola. Ci 
 
 Nel 2025 è uscita sul British Medical Journal una revisione molto ampia, quasi 100 studi messi insieme. Il risultato, detto in modo semplice, è questo: il digiuno intermittente fa perdere peso più o meno quanto una dieta tradizionale con meno calorie.
 
-Quindi no, il digiuno non ha un potere speciale. Funziona per lo stesso motivo di ogni altra strategia che funziona: alla fine, mangi un po' meno.
+Quindi no, il digiuno non ha un potere speciale. Funziona per lo stesso motivo di ogni altra strategia che funziona: alla fine, mangi un po' meno. Se qualcuno te lo vende come scorciatoia metabolica, ora sai cosa rispondergli.
 
 ## Perché per alcune persone funziona davvero
 
@@ -50,7 +52,7 @@ Attenta però alle promesse esagerate: brucia il grasso in automatico, resetta i
 
 E c'è il rovescio della medaglia: se aspetti tanto e poi arrivi al pasto affamata, rischi di mangiare in fretta, troppo e con il senso di colpa. Lì il digiuno non ti sta aiutando, ti sta punendo. E questo, nel mio approccio, non va bene.
 
-Un'altra cosa che mi sta a cuore, soprattutto per le donne over 45: se la finestra in cui si può mangiare è ristretta, è più difficile distribuire bene le proteine nella giornata. E il muscolo è prezioso.
+Un'altra cosa che mi sta a cuore, soprattutto per le donne over 45: se la finestra in cui si può mangiare è ristretta, è più difficile distribuire bene le proteine nella giornata. E il muscolo è prezioso, lo difendiamo a ogni età.
 
 ## Cosa mettere nel piatto quando mangi
 
@@ -69,9 +71,28 @@ Il digiuno non è per tutti. Se hai il diabete e prendi farmaci che abbassano la
 
 ---
 
+## Cosa fare oggi, in meno di due minuti
+
+### Azione alimentare: il pasto che rompe il digiuno
+
+Se già fai il 16:8, controlla il tuo primo pasto di oggi: è completo e mangiato con calma, o è una ricompensa divorata in fretta? Punta sul completo: per esempio yogurt greco con frutta e noci, oppure pasta con legumi e verdure.
+
+### Azione comportamentale: prova il 12:12
+
+Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente spuntini dopo cena. Spesso basta già questo.
+
+### Cosa evitare questa settimana
+
+- arrivare al pasto affamata e abbuffarti
+- credere alle promesse magiche: il digiuno non resetta niente da solo
+- provarlo con il diabete e farmaci per la glicemia senza averne parlato al medico
+- saltare le proteine per far stare tutto in poche ore: il muscolo prima di tutto
+
+---
+
 Moda o strategia utile? Entrambe. È una moda quando viene venduta come soluzione magica. È una strategia utile quando si adatta a te, ai tuoi orari, alla tua salute e al tuo rapporto con il cibo.
 
-Se vuoi provarci, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente spuntini dopo cena. Spesso basta già questo. Se ti trovi bene, puoi allungare di un'ora alla volta, sempre ascoltando come ti senti.
+E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
 Se vuoi capire se fa per te, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
 

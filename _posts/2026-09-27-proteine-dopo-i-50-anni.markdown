@@ -25,13 +25,13 @@ faq:
 
 La domanda di oggi è quella che avete anche seguito nel reel di Instagram: "Dottoressa, ho 52 anni e perdo tono alle braccia e alle gambe. Mi dicono di mangiare più proteine, ma quante me ne servono davvero? Devo comprare le barrette proteiche?"
 
-Se ti riconosci, resta qui ad ascoltarmi: oggi ti darò i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale delle proteine, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica.
+Se ti riconosci, resta con me: oggi ti do i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica.
 
 > Collegato: qualche settimana fa parlavo di [creatina in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html), stesso tema, il muscolo, oggi visto dal lato dell'alimentazione.
 
 ## Il muscolo dopo i 50: quello che quasi nessuno dice
 
-Partiamo dal contesto, perché dopo i 40 anni il corpo cambia in un modo preciso. Dai 30 anni in poi perdiamo massa muscolare, piano piano, qualche punto percentuale ogni dieci anni. Ma la cosa che quasi nessuno dice è che la forza cala molto più in fretta della massa: intorno ai 75 anni, le donne perdono circa il 2,5 per cento di forza ogni anno, contro meno dell'1 per cento di massa.
+Dai 30 anni in poi perdiamo massa muscolare, piano piano, qualche punto percentuale ogni dieci anni. Ma la cosa che quasi nessuno dice è che la forza cala molto più in fretta della massa: intorno ai 75 anni, le donne perdono circa il 2,5 per cento di forza ogni anno, contro meno dell'1 per cento di massa.
 
 È la forza che ti fa salire le scale con le borse della spesa, aprire un barattolo, rialzarti da terra. E la transizione menopausale accelera tutto: uno studio americano che ha seguito migliaia di donne con la densitometria ha mostrato che proprio negli anni della transizione la perdita di massa magra accelera e l'aumento di grasso raddoppia. Non è colpa tua, è fisiologia. Ma è anche il momento in cui quello che fai a tavola e con il movimento conta di più.
 
@@ -47,9 +47,7 @@ E c'è un'altra cosa vera: le donne italiane mangiano già in media circa 1,1 gr
 
 Dopo una certa età il muscolo diventa più esigente: negli studi, per stimolare al meglio la costruzione di nuove proteine muscolari servono circa 25-30 grammi di proteine per pasto. Sotto i 20 grammi lo stimolo è molto più debole, sopra i 30 non migliora più.
 
-È come innaffiare una pianta: poca acqua non basta, troppa in una volta sola cola via, cola giù. E qui c'è il punto che vedo molto spesso: si mangiano pochissime proteine a colazione, un cappuccino e via, qualcosa a pranzo, e poi la sera una cena proteica abbondante. Il totale della giornata magari è anche giusto, ma il muscolo ha ricevuto un solo vero stimolo. Distribuire è più importante che aumentare: 25-30 grammi a colazione, a pranzo e a cena.
-
-C'è anche un secondo meccanismo, collegato al primo: con l'età il corpo usa le proteine un po' peggio. Gli esperti la chiamano resistenza anabolica: stessa quantità di proteine, risposta del muscolo più bassa. Per questo ha senso puntare un po' più in alto del minimo, e muoversi, perché le proteine da sole, senza uno stimolo di movimento contro resistenza, fanno molto meno.
+È come innaffiare una pianta: poca acqua non basta, troppa in una volta sola cola via. E qui c'è il punto che vedo molto spesso: si mangiano pochissime proteine a colazione, un cappuccino e via, qualcosa a pranzo, e poi la sera una cena proteica abbondante. Il totale della giornata magari è anche giusto, ma il muscolo ha ricevuto un solo vero stimolo. Distribuire è più importante che aumentare: 25-30 grammi a colazione, a pranzo e a cena.
 
 ## Cosa dice e non dice la ricerca
 
@@ -65,7 +63,7 @@ Uno: tra i primi ingredienti magari c'è il maltitolo. Non è uno zucchero, è u
 
 Due: isolati proteici, glicerina, sucralosio, aromi. Per la classificazione NOVA degli alimenti è un ultraprocessato, anche se davanti c'è scritto proteico. La scritta "ricco di proteine" la legge la permette quando almeno il 20 per cento dell'energia viene dalle proteine: è un requisito di etichetta, non un bollino di salute.
 
-Tre: parte di quelle proteine a volte è collagene, che da solo è una proteina incompleta, perché manca di un aminoacido essenziale, il triptofano.
+Tre: parte di quelle proteine a volte è collagene, che da solo è una proteina incompleta, manca di un aminoacido essenziale.
 
 Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con due uova, un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
 
@@ -75,22 +73,24 @@ Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. M
 
 ### Azione alimentare – l'ancora proteica della colazione
 
-Domani mattina, in meno di due minuti, scegli la tua ancora proteica della colazione: due uova, oppure un vasetto di yogurt greco da 150 grammi con una pesca a pezzettini dentro, che è ancora di stagione. Poi può essere una ricotta, oppure del tofu. Non devi rivoluzionare niente: aggiungi solo questo, il resto della colazione rimane uguale. Se a colazione arrivi già a 20-25 grammi di proteine, hai dato al muscolo il primo stimolo della giornata.
+Domani mattina scegli la tua ancora proteica della colazione: due uova, oppure un vasetto di yogurt greco da 150 grammi con una pesca a pezzi. Poi può essere una ricotta, oppure del tofu. Non devi rivoluzionare niente: aggiungi solo questo, il resto della colazione resta uguale. Se a colazione arrivi già a 20-25 grammi di proteine, hai dato al muscolo il primo stimolo della giornata.
 
 ### Azione comportamentale – il diario dei tre pasti
 
-Per tre giorni, a ogni pasto, chiediti solo: ci sono circa 25 grammi di proteine in questo piatto? Non serve pesarli per sempre, basta allenare l'occhio. Due uova sono circa 12 grammi, 100 grammi di petto di pollo cotto circa 30, 60 grammi di bresaola quasi 20, una scatoletta di tonno da 100 grammi circa 25, 200 grammi di lenticchie cotte circa 15 – aggiungi una bella fetta di pane e completi il ventaglio aminoacidico delle lenticchie – oppure 150 grammi di tofu, oltre 15 grammi di proteine, o 150 di ricotta. Dopo tre giorni saprai comporre i pasti a occhio, e non ci penserai più.
+Per tre giorni, a ogni pasto, chiediti solo: ci sono circa 25 grammi di proteine in questo piatto? Non serve pesarli per sempre, serve allenare l'occhio. Due uova sono circa 12 grammi, 100 grammi di petto di pollo cotto circa 30, una scatoletta di tonno da 100 grammi circa 25, 200 grammi di lenticchie cotte circa 15, oppure 150 grammi di tofu, oltre 15 grammi di proteine, o 150 di ricotta. Dopo tre giorni saprai comporre i pasti a occhio, e non ci penserai più.
 
 ### Cosa evitare questa settimana
 
 - le barrette come abitudine quotidiana, per i motivi che abbiamo visto sull'etichetta
 - le diete iperproteiche fai da te estreme, solo carne e formaggi per settimane: le proteine servono dentro un'alimentazione varia, con verdura, legumi e cereali
-- pensare che basti mangiare proteine senza muoversi: il muscolo ha bisogno di entrambi, proteine distribuite nell'arco della giornata e un po' di lavoro contro resistenza, anche solo due volte a settimana a corpo libero
-- aumentare le proteine da sola se hai problemi ai reni o prendi farmaci che li coinvolgono: parlane prima con il tuo medico
+- pensare che basti mangiare proteine senza muoversi: il muscolo ha bisogno di entrambi
+- aumentare le proteine da sola se hai problemi ai reni: prima il medico
 
 ---
 
 Dopo i 50 anni non devi mangiare come un'atleta, devi solo dare al tuo muscolo tre stimoli al giorno, a colazione, a pranzo e a cena. Il muscolo non chiede la perfezione, chiede costanza. Scegli domani la tua ancora proteica della colazione e fammi sapere come va.
+
+Ti riconosci in questa descrizione? Quante proteine mangi a colazione, la verità?
 
 Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
 

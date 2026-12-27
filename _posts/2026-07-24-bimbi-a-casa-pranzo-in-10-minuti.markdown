@@ -34,9 +34,7 @@ La prima cosa che ti dico: ti capisco. Davvero. **Non è disorganizzazione. È u
 
 ## 1. Perché piadina e gelato a pranzo non bastano — glicemia
 
-È meglio dimenticare la frase: almeno mangiano qualcosa. E sinceramente questo vale anche per noi.
-
-Piadina bianca + gelato: carboidrati semplici, di rapido utilizzo, pochi grassi buoni, pochissime proteine, zero fibre. **La glicemia e gli zuccheri salgono abbastanza velocemente, l'insulina risponde, e dopo un'ora, un'ora e mezza, c'è proprio un calo degli zuccheri.** Bimbi più nervosi verso metà pomeriggio, con più fame e voglia di qualcosa di dolce, che in realtà è il calo glicemico. E tu, la sera, sei ancora più stanca: ecco che entra in gioco la ricerca di un compenso, tante volte alimentare.
+Piadina bianca + gelato: carboidrati rapidi, pochi grassi buoni, quasi zero proteine, zero fibre. **Glicemia sale veloce, insulina risponde forte, dopo 60–90 minuti crollo.** Bimbi nervosi alle 16, tu con fame e “voglia di dolce” che in realtà è calo glicemico.
 
 Non serve eliminare la piadina. Serve aggiungere proteine e fibre, e abbassare il carico glicemico. Un legume freddo fa esattamente questo: proteine vegetali, fibre, sazietà lunga, niente fornelli.
 
@@ -54,19 +52,13 @@ Sono sufficienti due minuti. Prendi una vaschetta grande. Ceci già cotti in vet
 
 **Zero fornelli. Due minuti.**
 
-Dal momento in cui uniamo un legume — il fagiolo borlotto, il fagiolo bianco, i ceci, le lenticchie — a un cereale, come il pane tostato o il grissino integrale, otteniamo una qualità proteica che non ha nulla da invidiare alla carne bovina.
-
-Questo è un piatto super semplice, ma non vuol dire che dobbiamo abolire la piadina o il panino: semplicemente non devono diventare la regola. Cerchiamo di non far mai mancare in casa i legumi e le verdure in frigo, e le piadine magari mettiamole dietro. Così potremmo dire: oggi ho mangiato veramente bene.
-
-E se è possibile coinvolgiamo i nostri bambini, magari nella scelta del legume: cosa preferisci, i piselli, le lenticchie rosse? Preferisci il pomodorino, quello giallo?
-
 ---
 
 *È un’informazione generale, per il tuo caso personale, allergie, intolleranze, bimbi sotto i 3 anni, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
 
 Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdura di stagione + olio e limone. Non decidere all’ultimo momento: preparati un po’ prima con il salva-pranzo.**
 
-Fammi sapere nei commenti se anche tu hai un’idea di un pranzo nutriente, veloce e sano: sarà molto utile per tutti.
+Anche a te capita il pranzo salva-giornata? Qual è il tuo salva-pranzo veloce con i bimbi a casa? Scrivimelo nei commenti, leggo tutto, rispondo.
 
 E se ti ritrovi in questa descrizione, scrivimi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Costruiamo insieme il tuo pranzo in due minuti, sostenibile per tutta l’estate, per te e per i tuoi bimbi.
 

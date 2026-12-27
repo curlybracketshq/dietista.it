@@ -22,7 +22,7 @@ faq:
     a: "L'utilizzo dello psillio va confermato dal proprio medico di fiducia, perché ci sono condizioni particolari che potrebbero vietarne l'utilizzo. Questa è un'informazione generale."
 ---
 
-Apro con la domanda di Silvia: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti che è normale diffidare, soprattutto se in passato hai già provato la crusca o mix di fibre e ti sei sentita peggio. Quando l'intestino fa come gli pare – un giorno poco, un giorno troppo molle, con gonfiore e sensazione di non svuotarsi – è normale sentirsi stanca e un po' scoraggiata, e pensare "questo non fa per me". Non è una questione di forza di volontà.
+Apro con la domanda di Silvia: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".
 
 > Collegato: nelle scorse settimane parlavo di [creatina in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html) e di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html), stesso filo: piccoli aiuti concreti, nessuna bacchetta magica.
 
@@ -36,13 +36,13 @@ Non è un lassativo irritante che spinge. È quello che in gergo si chiama norma
 
 Uno, regolarità. È l'effetto più solido, tanto che è una delle poche fibre raccomandate nelle linee guida americane per l'intestino irritabile con feci irregolari.
 
-Due, colesterolo. Il gel lega parte degli acidi biliari, e il fegato per farne di nuovi usa colesterolo, e questo può aiutare a ridurre il colesterolo LDL. È uno dei due tipi di fibra con claim autorizzato FDA per la riduzione del rischio cardiovascolare tramite abbassamento del colesterolo: l'altro è il beta-glucano dell'avena.
+Due, colesterolo. Il gel lega parte degli acidi biliari, e il fegato per farne di nuovi usa colesterolo, e questo può aiutare a ridurre il colesterolo LDL. È una delle due fibre con claim FDA proprio per il colesterolo.
 
-Tre, glicemia e sazietà. Il gel rallenta la diffusione degli zuccheri e attenua il picco post-prandiale, ed è utile soprattutto se hai la glicemia un po' alta o familiarità. Sulla sazietà, il gel aumenta la viscosità del contenuto gastrico e può dare più senso di pienezza dopo il pasto, che per alcune persone aiuta a gestire le porzioni senza restrizioni severe.
+Tre, glicemia e sazietà. Il gel rallenta l'assorbimento degli zuccheri e attenua il picco dopo il pasto, e aumenta la viscosità nello stomaco, il che può dare più pienezza.
 
 ## Cosa dice e non dice la ricerca
 
-Dice: il consumo di psillio con acqua adeguata può migliorare la regolarità intestinale, ammorbidire le feci dure e migliorarne la consistenza; può ridurre l'LDL anche del 5-10%, con un trattamento in un paio di mesi, abbinato a una dieta equilibrata; e può attenuare la glicemia a digiuno, non tralasciando mai la terapia in atto. Dice anche che lo psillio promuove la crescita di bifidobatteri e lattobacilli e la loro produzione di acidi grassi a catena corta, utilissimi per il sistema immunitario.
+Dice: il consumo di psillio con acqua adeguata può migliorare la regolarità intestinale, ammorbidire le feci dure e migliorarne la consistenza; può ridurre l'LDL anche del 5-10%, con un trattamento in un paio di mesi, abbinato a una dieta equilibrata; e può attenuare la glicemia a digiuno, non tralasciando mai la terapia in atto.
 
 Non dice: che fa dimagrire da solo, che sgonfia la pancia in due giorni, che sostituisce statine o farmaci per il diabete, e che va bene per tutti.
 
@@ -52,7 +52,7 @@ Prima regola, l'acqua. Ogni dose va presa con almeno 200-250 ml d'acqua, mescola
 
 Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento.
 
-L'utilizzo dello psillio va confermato dal proprio medico di fiducia, perché ci sono condizioni particolari che potrebbero vietarne l'utilizzo. Questa è un'informazione generale.
+Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Lo psillio va assunto sempre con abbondante acqua e a distanza dai farmaci. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di introdurlo.
 
 ---
 
@@ -64,20 +64,22 @@ Prima dell'utilizzo dello psillio, abituiamoci a non far mai mancare sulla nostr
 
 Prima di aggiungere lo psillio, mettiamo regolarità a queste tre caratteristiche: l'acqua distribuita nell'arco della giornata, il movimento quotidiano – anche solo la camminata di una ventina di minuti – e la verdura nei due pasti.
 
-### Azione comportamentale – una routine, non una correzione d'emergenza
+### Azione comportamentale – il rituale bicchiere + bustina
 
 Se il tuo medico ti dice che lo psillio fa per te, prova a inserirlo come routine, non come una correzione d'emergenza.
 
 ### Cosa evitare questa settimana
 
-- prenderlo secco dal cucchiaino
-- partire con tanto subito, pensando che più è meglio
+- prenderlo secco dal cucchiaino o con poca acqua
+- partire subito con dosi alte
 - usarlo per compensare giornate senza acqua e senza verdura
 - prenderlo insieme ai farmaci
 - aspettarti la pancia piatta in 24 ore
 
 ---
 
-Scrivimi pure se hai dei dubbi: psillio sì, psillio no, mi gonfierà, non mi gonfierà? Lascia pure un commento e io ti risponderò. Al prossimo argomento, la tua dietista, Mara.
+Se anche tu hai quel dubbio "psillio sì o no, mi gonfierò ancora?", non sei sola. È normale diffidare quando hai già provato e ti sei sentita peggio.
+
+Ti ritrovi in questa descrizione? Cosa ti blocca di più, la regolarità o il gonfiore?
 
 Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.

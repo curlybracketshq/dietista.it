@@ -10,9 +10,9 @@ last_modified_at: 2026-07-21
 episode_id: 4O7tu0UzMM4dIYf6gswiw8
 faq:
   - q: "Cosa sono i FODMAP?"
-    a: "Zuccheri fermentabili presenti in funghi, cavoli, carciofi, legumi e dolcificanti. Normalmente sono fermentati nell’intestino sano dal microbiota batterico. Vanno eliminati solo brevemente, con un professionista."
+    a: "Zuccheri fermentabili presenti in funghi, cavoli, carciofi, legumi e dolcificanti. In un intestino disbiotico fermentano e gonfiano. Vanno eliminati solo brevemente, con un professionista."
   - q: "Gli additivi alimentari fanno male all’intestino?"
-    a: "Uno studio citato da Mara mette in relazione gli additivi industriali — emulsionanti, coloranti, solventi organici, nanoparticelle e transglutaminasi batterica — con il cambiamento della permeabilità intestinale e l’aumento dell’incidenza delle malattie autoimmuni."
+    a: "Sì, molti sì. Emulsionanti, coloranti, nanoparticelle e transglutaminasi batterica aumentano la permeabilità intestinale — leaky gut — e possono attivare autoimmunità."
   - q: "Metalli pesanti e pancia gonfia: c’è un legame?"
     a: "Sì. Mercurio, cadmio, piombo, arsenico e nickel alterano composizione e metabolismo del microbiota, causando gonfiore e leaky gut. Un microbiota in eubiosi invece sequestra i metalli e li elimina con le feci."
 ---
@@ -88,6 +88,6 @@ E se ci si gonfia la pancia, leggiamolo come una richiesta di aiuto del nostro c
 
 Se ti ritrovi con pancia gonfia, FODMAP che non tolleri, o sospetti di leaky gut e disbiosi, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami la tua storia, da quanto dura il gonfiore, cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un piano alimentare che calma la pancia.
 
-Alla prossima con: «Dimmi che dieta fai e ti dirò che microbiota hai. E il nostro microbiota può anche farci ingrassare?» — [quinta parte](/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)
+Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?](/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)
 
 *È informazione generale, per il tuo caso personale serve una valutazione individuale.*

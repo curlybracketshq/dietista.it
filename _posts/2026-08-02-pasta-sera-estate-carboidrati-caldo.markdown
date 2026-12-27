@@ -27,17 +27,13 @@ faq:
     a: "Pasta fredda, 70 grammi di pasta, pomodorini e le verdure che desideri, proteine come tofu, tonno, mozzarella, feta greca, ceci o fagioli, olio d’oliva, un pizzico di sale, basilico. A fianco una brocca di acqua fresca con mezzo limone spremuto, un pizzico di sale e una foglietta di menta."
 ---
 
-Oggi voglio approfondire il mio ultimo reel sulla domanda:
-
 **"Dottoressa, da giugno tolgo pane e pasta la sera per sgonfiarmi, ma con questo caldo ho mal di testa e sono stanca, è normale?"**
 
-È una domanda che sento da giugno in tante varianti. La prima cosa che ti dico: ti capisco, davvero. È estate, ti guardi allo specchio, ti senti gonfia, la prima idea è "tolgo i carboidrati la sera". È un pensiero comunissimo. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi al caldo e a meno energia serale. Hai fatto una scelta logica, con quello che sapevi. Ora ti aggiungo un pezzo di fisiologia, così capiamo insieme.
+È una domanda che sento da giugno in tante varianti. La prima cosa che ti dico: ti capisco, davvero. È estate, ti guardi allo specchio, ti senti gonfia, la prima idea è "tolgo i carboidrati la sera". È un pensiero comunissimo. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi a caldo più meno energia serale. Hai fatto una scelta logica, con quello che sapevi. Ora ti aggiungo un pezzo di fisiologia, così capiamo insieme.
 
 > Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html), e due settimane fa di [caldo, insonnia e fame serale](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
 
 ## 1. Perché togliere i carboidrati la sera ti stanca col caldo — glicogeno e sali
-
-Fa caldo, sudiamo anche se stiamo ferme — e non stiamo ferme: andiamo a lavorare, i ragazzi, le cose da fare, le spese. C'è richiesta di acqua e di sali, ed è per questo che potrebbe comparire la spossatezza pomeridiana, il mal di testa e la fame alle 10. E se leviamo anche i carboidrati, pane e pasta, stiamo insegnando il corpo a vivere con meno glicogeno, la riserva di zuccheri che sta nel fegato. La chiave sono due parole: glicogeno e sali.
 
 I carboidrati complessi, pane e pasta, la sera riempiono le scorte epatiche di questo glicogeno. Un grammo di glicogeno trattiene circa tre grammi d'acqua, con sodio e potassio.
 

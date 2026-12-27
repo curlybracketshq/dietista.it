@@ -1,16 +1,18 @@
 ---
 layout: post
 title: "Ferragosto senza pensieri!"
-seo_title: "Ferragosto senza pensieri: gonfiore, caldo e idratazione tra grigliate e aperitivo"
-description: "Ferragosto con 35-37 gradi: perché ci si sente gonfie, come idratarsi con acqua e sali, e come organizzarsi tra grigliate e aperitivo senza aggiungere regole."
+seo_title: "Ferragosto senza pensieri: consigli non regole per serenità e convivialità"
+description: "Per Ferragosto consigli, non regole, serenità e convivialità sono le parole d'ordine. Come goderti pranzo, mare e famiglia senza sensi di colpa."
 image: /assets/images/recipes/insalata-estiva-ceci-cetrioli-pomodori-mais.jpg
 image_alt: "Insalata estiva con ceci, cetrioli, pomodorini e mais – fresca per Ferragosto"
 episode_id: 5TzC3fIv3G9Ni7zXP3Q4Y5
 author: Mara Micolucci
-keywords: "Ferragosto alimentazione, gonfiore caldo, idratazione, ritenzione, grigliate, aperitivo, dietista Musile di Piave"
-tags: [Ferragosto, estate, gonfiore, idratazione, ritenzione]
+keywords: "Ferragosto alimentazione, consigli Ferragosto, convivialità, serenità a tavola, dietista Musile di Piave, pranzo Ferragosto leggero"
+tags: [Ferragosto, estate, convivialità, stagionalità, idratazione]
 last_modified_at: 2026-08-14
 recipes:
+  - panzanella-veloce
+  - insalata-estiva-ceci-cetrioli-pomodori-mais
   - acqua-sale-limone-idratazione
 faq:
   - q: "Come non esagerare a Ferragosto senza stare a dieta?"
@@ -64,8 +66,8 @@ Se ti svegli per il caldo, non andare al freezer a cercare cose dolci o fresche:
 
 ---
 
-Ferragosto non è un esame: è una festa calda, conviviale, divertente, ed è magari normale sentirsi più morbide con 37 gradi. Organizza cose fresche, l'acqua con il sale, il sonno. E goditela, goditela.
+Se anche tu senti Ferragosto come un esame, non sei sola. È il giorno che ci insegna che mangiare insieme conta più di mangiare perfetto.
 
-Se anche a te Ferragosto mette ansia tra caldo e cibo, ti ritrovi in questa descrizione?
+Ti ritrovi in questa ansia leggera prima delle feste in famiglia?
 
 Se ti ritrovi in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.

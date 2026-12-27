@@ -19,15 +19,13 @@ faq:
     a: "La creatina nel muscolo richiama acqua dentro la cellula, che è un segnale blando anabolico di costruzione. Per questo conta bere abbastanza acqua: punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. Se hai storia renale o ipertensione non controllata, parlane prima con il medico."
 ---
 
-Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è un po' più sfumata.
+Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata.
 
 > Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html) e di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
 
 ## Ha senso sentirsi annebbiata in perimenopausa
 
-Se hai tra 42 e 56 anni e mi dici "Dottoressa, mi sento più lenta a pensare, cerco le parole, a fine giornata ho la testa piena, e perdo tono anche se cammino", non è che stai esagerando. In perimenopausa gli estrogeni non calano lineari, ballano. Gli estrogeni aiutano il cervello su energia, regolazione temperatura, umore e sonno. Quando ballano, il sonno si spezza più facile, la termoregolazione cambia, l'umore è più sensibile, e il cervello fa più fatica a tenere attenzione a lungo. Aggiungi carico mentale – lavoro, famiglia, genitori e l'assistenza – e la sensazione di fatica mentale cresce. È comprensibile sentirsi così, non è colpa tua.
-
-E qui c'è un punto importante per il nostro tema: dopo i 40 anni, se non apporti proteine nobili e distribuite bene nella giornata, assieme a un po' di attività fisica importante, la massa magra inizia a calare piano. E te ne accorgi solo quando magari non riesci ad aprire un barattolo, oppure fai fatica a salire le scale con le borse pesanti. In perimenopausa, con meno estrogeni, questo calo può diventare ancora più veloce. Per questo la domanda su creatina e massa magra è più che legittima.
+Se hai tra 42 e 56 anni e mi dici "Dottoressa, mi sento più lenta a pensare, cerco le parole, a fine giornata ho la testa piena, e perdo tono anche se cammino", non è che stai esagerando. In perimenopausa gli estrogeni non calano lineari, ballano. Gli estrogeni aiutano il cervello su energia, regolazione temperatura, umore e sonno. Quando ballano, il sonno si spezza più facile, la termoregolazione cambia, l'umore è più sensibile, e il cervello fa più fatica a tenere attenzione a lungo. Aggiungi carico mentale – lavoro, famiglia, genitori – e la sensazione di fatica mentale cresce. È comprensibile sentirsi così, non è colpa tua.
 
 ## Perché in questa fase si parla di creatina
 
@@ -37,7 +35,7 @@ In cervello, avere una riserva rapida aiuta quando sei sotto sforzo prolungato o
 
 ## Massa magra dopo i 40: cosa cambia davvero
 
-La creatina nel muscolo aumenta leggermente le riserve di fosfocreatina, quindi ti aiuta a tenere qualche ripetizione in più prima di affaticarti, e a richiamare acqua dentro la cellula, che è un segnale anabolico blando. Tradotto per noi: se fai 2-3 volte a settimana 15-20 minuti di forza leggera – elastico per le gambe, rematore, squat al muro – la creatina può aiutarti a mantenere forza e massa magra meglio che solo camminata. Senza stimolo, da sola, non costruisce muscolo.
+La creatina nel muscolo aumenta leggermente le riserve di fosfocreatina, quindi ti aiuta a tenere qualche ripetizione in più prima di affaticarti, e a richiamare acqua dentro la cellula, che è un segnale anabolico blando. Tradotto per noi: se fai 2-3 volte a settimana 15-20 minuti di forza leggera – elastico per gambe, rematore, squat al muro, ponte glutei – la creatina può aiutarti a mantenere forza e massa magra meglio che solo camminata. Senza stimolo, da sola, non costruisce muscolo.
 
 E qui il punto: da noi, tante donne dopo i 45 anni camminano tanto, ma non fanno mai sforzo importante. Camminare è prezioso, ma per tenere tono muscolare dopo i 40 anni serve anche spinta e sforzo.
 
@@ -49,7 +47,7 @@ Dice: sicurezza buona a 3-5g/die in adulti sani che bevono e non hanno problemi 
 
 ### Azione alimentare – proteine distribuite
 
-Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. Distribuire proteine – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende molto meno.
+Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. Distribuire proteine – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
 
 ### Azione comportamentale – 8 minuti forza leggera + sonno
 
@@ -62,10 +60,12 @@ Domani mattina blocca 8 minuti: 3 minuti elastico gambe – 10 aperture lente �
 - pensare che basti per tenere tono senza muoversi
 - aspettarsi lucidità in 2 giorni o meno vampate – non è quello il suo lavoro
 
-Se vuoi provarla, portala al tuo medico e di': "Sto valutando 3 grammi di creatina al giorno, bevo un litro e mezzo di acqua al giorno, faccio forza leggera muscolare due volte alla settimana, ho questi esami, utilizzo questi farmaci. Cosa ne pensa per me, dottore?" E questa è un'informazione generale, non una prescrizione.
+Se vuoi provarla, portala al tuo medico: "Sto valutando 3g al giorno di creatina monoidrato, bevo 1,5L, faccio forza leggera 2 volte, ho questi esami e farmaci, cosa ne pensa per me?" È informazione generale, non prescrizione.
 
 ---
 
-In conclusione: anche tu in queste settimane ti sei sentita più annebbiata o meno tonica e hai visto alcuni video sulla creatina? Lascia pure un commento: dimmi, cosa ti preoccupa di più, lucidità o forza? E seguimi se vuoi, sarò ben lieta di cercare le risposte alle tue domande.
+Se anche tu in queste settimane ti sei sentita più annebbiata o meno tonica e hai visto questi video sulla creatina, non sei sola. È normale chiedersi se può dare un margine, soprattutto quando dormi poco e il carico è alto.
+
+Ti ritrovi in questa descrizione? Quale ti pesa di più ora, lucidità o forza?
 
 Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.

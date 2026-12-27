@@ -12,7 +12,7 @@ faq:
   - q: "Il microbiota può far ingrassare?"
     a: "Sì. Nel fenotipo obeso i batteri estraggono più calorie dalle fibre, con enzimi che l’uomo non possiede. Nelle cavie con flora batterica derivata da animale obeso il grasso corporeo era circa il 60% in più; analoghi risultati sono stati ottenuti nell’essere umano già nel 2005."
   - q: "Troppe verdure fanno ingrassare?"
-    a: "In presenza di obesità, troppe verdure possono diventare un boomerang: si ottimizza il recupero di calorie dalle fibre. La quantità di fibre e verdure va commisurata alla persona e alla dieta, con un professionista."
+    a: "Paradossalmente sì, in obesità con disbiosi. Le fibre diventano una fonte extra di calorie perché il microbiota obeso le fermenta meglio. Serve una quantità di fibre commisurata, guidata da un professionista."
   - q: "Come si corregge il microbiota per dimagrire?"
     a: "Dieta scelta con un professionista, fibre e verdure in quantità ragionevole e commisurata, e probiotici mirati secondo un protocollo personalizzato, per cercare l’eubiosi e permettere il giusto calo ponderale. La dieta mediterranea, segnala Mara, sembra promuovere generi batterici favorevoli a preservare l’eubiosi."
 ---
@@ -49,9 +49,9 @@ Vi segnalo che la dieta mediterranea ricca di fibre vegetali e povera di protein
 
 ---
 
-Se ti ritrovi a mangiare “pulito”, tante verdure, eppure il peso non si muove — o hai pancia gonfia — scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto cerchi di dimagrire e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un piano su microbiota, fibre commisurate e probiotici mirati.
+Se ti ritrovi a mangiare “pulito”, tante verdure, eppure il peso non si muove — o hai pancia gonfia, fame nervosa, e storia di diete yo-yo — scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto cerchi di dimagrire e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un piano su microbiota, fibre commisurate e probiotici mirati.
 
-Bene, siamo arrivati al termine. Per consigli specifici vi esorto a contattarmi attraverso la piattaforma dietista.it. Ora vi auguro una buona giornata e al prossimo podcast: possiamo ancora parlare di peso ideale? Che cos'è in realtà il peso corporeo?
+Io sono Mara Micolucci, dietista e farmacista a Musile di Piave. Ci sentiamo alla prossima puntata: possiamo ancora parlare di peso ideale? Che cos'è in realtà il peso corporeo?
 
 *È informazione generale, per il tuo caso personale serve una valutazione individuale.*
 

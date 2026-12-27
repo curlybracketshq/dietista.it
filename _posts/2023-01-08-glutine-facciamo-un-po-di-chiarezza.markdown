@@ -14,7 +14,7 @@ faq:
   - q: "Come si diagnostica la celiachia?"
     a: "Con test convalidati, come la ricerca nel sangue degli anticorpi anti-transglutaminasi. Evita test privi di valenza scientifica o auto-diete."
   - q: "Eliminare il glutine fa dimagrire?"
-    a: "Spesso è il contrario. I prodotti senza glutine sono fatti essenzialmente di carboidrati facilmente assorbibili, alzano l’indice glicemico e rendono più facile ingrassare se non sei celiaco."
+    a: "Spesso è il contrario. I prodotti senza glutine sono ricchi di amidi facilmente assorbibili, alzano la glicemia e favoriscono l’accumulo di grasso se non sei celiaco."
 ---
 
 Buongiorno a tutti, oggi vi parlerò del Glutine.

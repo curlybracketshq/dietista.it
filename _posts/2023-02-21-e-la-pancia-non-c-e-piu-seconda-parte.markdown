@@ -51,13 +51,13 @@ Volevo così ripetervi quanto sia riduttivo dire, questo o quel cibo, mi gonfia 
 
 Si dice allora che **il nostro Microbiota è resiliente**, parola ereditata dall’ambito psicologico, e cioè la capacità di recuperare il suo profilo funzionale sano dopo un insulto. Elencheremo questi insulti che portano allo squilibrio o _disbiosi_.
 
-Un esempio recentissimo di resilienza guidata: per lo _Stafilococco aureo_ voglio citarvi un [articolo recentissimo](https://www.nih.gov/news-events/nih-research-matters/probiotic-blocks-staph-bacteria-colonizing-people) in cui Stafilococco, dalle sue sedi tradizionali, come la superficie della pelle, il naso, l’intestino, migra verso aree come sangue, polmoni, ossa, o sotto l’epidermide, creando gravi infezioni persino fatali. Bene, [questo studio](https://doi.org/10.1016/S2666-5247(22)00322-6) ci porta ad un risultato che ha dell’incredibile, e cioè l’utilizzo di un altro batterio per riaccompagnare lo Stafilococco all’interno del suo perimetro dove alberga senza recare danno, riducendo la sua presenza di quasi il 95%, senza alcun effetto collaterale. Evitando così l’uso di antibiotici che colpirebbero tutti i batteri, anche quelli benefici, che risiedono nel nostro organismo.
+Un esempio recentissimo di resilienza guidata: per lo _Stafilococco aureo_ voglio citarvi un [articolo recentissimo](https://www.nih.gov/news-events/nih-research-matters/probiotic-blocks-staph-bacteria-colonizing-people) in cui Stafilococco, dalle sue sedi tradizionali, come la superficie della pelle, il naso, l’intestino, migra verso aree come sangue, polmoni, ossa, o sotto l’epidermide, creando gravi infezioni persino fatali. Bene, [questo studio](https://doi.org/10.1016/S2666-5247(22)00322-6) ci porta ad un risultato che ha dell’incredibile, e cioè l’utilizzo di un altro batterio, un **probiotico**, per riaccompagnare lo Stafilococco all’interno del suo perimetro dove alberga senza recare danno, riducendo la sua presenza di quasi il 95%, senza alcun effetto collaterale. Evitando così l’uso di antibiotici che colpirebbero tutti i batteri, anche quelli benefici, che risiedono nel nostro organismo.
 
 ---
 
 Ti riconosci? Pancia gonfia dopo i pasti? Non è un segnale da ignorare: è da indagare.
 
-E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto hai la pancia gonfia e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un percorso su microbiota e alimentazione.
+E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto hai la pancia gonfia e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un percorso su microbiota, alimentazione e probiotici mirati.
 
 *Sono Mara Micolucci, dietista e farmacista. È informazione generale, per il tuo caso personale serve una valutazione clinica.*
 

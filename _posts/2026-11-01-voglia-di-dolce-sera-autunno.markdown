@@ -40,7 +40,7 @@ La luce del giorno è il segnale che dice al corpo quando è giorno e quando è 
 
 Non è pigrizia, è il ritmo del corpo che segue la stagione. E quando sei stanca la sera, il corpo chiede energia veloce. La scorciatoia più immediata è quella che il cervello conosce meglio: il dolce.
 
-Quindi la voglia di dolce non nasce dal nulla. Nasce da stanchezza più buio più divano, tre ingredienti che in autunno ci sono quasi ogni sera. E non si combattono con la forza di volontà: si organizzano.
+Quindi la voglia di dolce non nasce dal nulla. Nasce da stanchezza più buio più divano, tre ingredienti che in autunno ci sono quasi ogni sera.
 
 ## Il meccanismo del conforto: non è fame, è abitudine
 
@@ -83,9 +83,33 @@ E una cosa importante: se la stanchezza è forte, dura da settimane e non passa 
 
 ---
 
+## Cosa fare oggi, in meno di due minuti
+
+### Azione alimentare: il piatto caldo
+
+Stasera cena con un piatto caldo completo: zucca, ceci o lenticchie, un filo d'olio e pane. La zucca cotta in anticipo ti salva due o tre giorni.
+
+### Idratazione e pausa: la pausa calda
+
+Quando arriva la voglia di dolce, prima prepara una tisana o una tazza di latte e bevila con calma senza telefono. Poi decidi.
+
+### Azione comportamentale: 10 minuti di luce al mattino
+
+Domani mattina fai una passeggiata breve o la colazione vicino alla finestra. La luce del mattino ordina il ritmo di tutta la giornata.
+
+### Cosa evitare questa settimana
+
+- saltare la cena per meritarti il dolce dopo
+- proibire tutto per sempre: dura tre giorni
+- zuppe pronte piene di sale e snack dolci "leggeri" che sono zucchero veloce
+
+---
+
 La voglia di dolce la sera in autunno non dice niente di brutto su di te. Dice che il tuo corpo sta cambiando ritmo con la stagione, e che la sera ha bisogno di calore e di riposo, non di rimproveri.
 
 Prova stasera il piatto caldo e la pausa calda, e osserva cosa cambia senza giudicarti.
+
+E tu, a che ora arriva la tua voglia di dolce la sera?
 
 Se la sera sul divano è il tuo momento difficile, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
 
