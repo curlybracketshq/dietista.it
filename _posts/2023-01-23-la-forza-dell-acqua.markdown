@@ -51,7 +51,7 @@ L’acqua arriva anche dagli alimenti: frutta, verdura, zuppe, centrifugati, per
 
 Per questo, quando parlo di quantità, parto da un minimo di sicurezza, incrementabile: **bevi almeno 1 litro d’acqua al giorno.** Sono circa 4-5 bicchieri distribuiti nella giornata, a sorsetti.
 
-Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine.
+Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E quando il caldo confonde sete e fame, ne parlo anche in [fame serale e disidratazione estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
 
 Il primo segnale che stai andando nella direzione giusta? Il colore delle urine: più chiare, più diluite. È il tuo feedback immediato.
 

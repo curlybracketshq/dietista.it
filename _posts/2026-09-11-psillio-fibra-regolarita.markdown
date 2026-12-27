@@ -48,7 +48,7 @@ Non dice: che fa dimagrire da solo, che sgonfia la pancia in due giorni, che sos
 
 ## Sicurezza: acqua e farmaci, le due regole
 
-Prima regola, l'acqua. Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
+Prima regola, [l'acqua](/2023/01/23/la-forza-dell-acqua.html). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
 
 Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento.
 

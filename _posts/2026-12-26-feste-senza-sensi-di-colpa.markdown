@@ -95,7 +95,7 @@ E la domanda da farti la sera non è "ho rovinato tutto?". È "cosa mi sono godu
 
 - saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio
 - pesarti ogni mattina: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia
-- i digiuni punitivi il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
+- i [digiuni punitivi](/2026/10/29/digiuno-intermittente.html) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
 - prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre
 
 ---

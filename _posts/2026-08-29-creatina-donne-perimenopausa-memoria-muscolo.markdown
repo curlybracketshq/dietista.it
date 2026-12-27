@@ -47,7 +47,7 @@ Dice: sicurezza buona a 3-5g/die in adulti sani che bevono e non hanno problemi 
 
 ### Azione alimentare – proteine distribuite
 
-Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. Distribuire proteine – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
+Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine](/2026/09/27/proteine-dopo-i-50-anni.html) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
 
 ### Azione comportamentale – 8 minuti forza leggera + sonno
 

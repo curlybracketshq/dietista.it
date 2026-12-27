@@ -65,7 +65,7 @@ Due: isolati proteici, glicerina, sucralosio, aromi. Per la classificazione NOVA
 
 Tre: parte di quelle proteine a volte è collagene, che da solo è una proteina incompleta, manca di un aminoacido essenziale.
 
-Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con due uova, un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
+Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con [due uova](/2026/11/12/uova-e-palestra.html), un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
 
 ---
 

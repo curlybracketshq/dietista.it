@@ -39,7 +39,7 @@ Qui però ci tengo a essere chiara. Se hai il colesterolo alto, soprattutto fami
 
 ## Il punto vero: le proteine della giornata
 
-Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta quante proteine fai nell'arco della giornata e come le distribuisci.
+Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata](/2026/09/27/proteine-dopo-i-50-anni.html) e come le distribuisci.
 
 Questa quota va divisa in tre o quattro pasti, ognuno con venti o quaranta grammi di proteine, in funzione delle tue caratteristiche. Più o meno ogni tre o quattro ore.
 

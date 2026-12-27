@@ -79,7 +79,7 @@ Se già fai il 16:8, controlla il tuo primo pasto di oggi: è completo e mangiat
 
 ### Azione comportamentale: prova il 12:12
 
-Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente spuntini dopo cena. Spesso basta già questo.
+Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena](/2026/11/01/voglia-di-dolce-sera-autunno.html). Spesso basta già questo.
 
 ### Cosa evitare questa settimana
 
