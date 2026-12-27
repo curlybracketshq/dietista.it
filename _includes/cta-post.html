@@ -1,0 +1,11 @@
+<div class="cta-banner cta-post">
+  <div>
+    <h3>{{ include.title | default: "Costruiamo insieme il tuo percorso" }}</h3>
+    <p>{{ include.message | default: "Seguimi su Instagram per i prossimi episodi, oppure scrivimi: leggo tutto, senza giudizio, e vediamo insieme il tuo caso personale." }}</p>
+    {% include disclaimer.html %}
+  </div>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="{{ site.instagram }}" target="_blank" rel="noopener">Segui @dietista.it su Instagram</a>
+    <a class="btn btn-secondary" href="mailto:{{ site.email }}">Scrivimi via email</a>
+  </div>
+</div>

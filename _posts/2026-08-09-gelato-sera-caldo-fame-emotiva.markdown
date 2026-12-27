@@ -74,4 +74,4 @@ Se con questo caldo ti senti in lotta col cibo la sera, non è colpa tua. È il 
 
 Anche a te capita con questo caldo? Qual è la tua sera difficile?
 
-Se ti ritrovi in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+{% include cta-post.html message="Seguimi su Instagram o scrivimi, non è colpa tua: troviamo insieme un modo più gentile per la sera." %}

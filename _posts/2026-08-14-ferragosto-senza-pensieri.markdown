@@ -70,4 +70,4 @@ Se anche tu senti Ferragosto come un esame, non sei sola. È il giorno che ci in
 
 Ti ritrovi in questa ansia leggera prima delle feste in famiglia?
 
-Se ti ritrovi in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+{% include cta-post.html message="Seguimi su Instagram o scrivimi: mangiare insieme conta più di mangiare perfetto." %}

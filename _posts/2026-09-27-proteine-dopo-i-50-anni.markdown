@@ -92,6 +92,5 @@ Dopo i 50 anni non devi mangiare come un'atleta, devi solo dare al tuo muscolo t
 
 Ti riconosci in questa descrizione? Quante proteine mangi a colazione, la verità?
 
-Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+{% include cta-post.html message="Seguimi su Instagram o scrivimi: scegli la tua ancora proteica a colazione e fammi sapere come va." %}
 
-Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

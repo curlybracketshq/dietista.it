@@ -59,12 +59,10 @@ E poi prepariamo una bella brocca di acqua fresca, con mezzo limone spremuto den
 
 ---
 
-*È un'informazione generale, per il tuo caso personale, allergie, intolleranze, terapie in corso, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
-
 Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare mal di testa e stanchezza. La soluzione è una pasta fredda, 70 grammi di pasta, con verdure, proteine, olio e un pizzico di sale.**
 
 Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con questo caldo?
 
-Se è successo anche a te, scrivimi. Su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Ti rispondo io. È informazione generale questa, eh, poi sul tuo caso ci lavoriamo insieme, piano piano.
-
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buona pasta fredda serale.
+
+{% include cta-post.html message="Seguimi su Instagram o scrivimi: sul tuo caso ci lavoriamo insieme, piano piano." %}

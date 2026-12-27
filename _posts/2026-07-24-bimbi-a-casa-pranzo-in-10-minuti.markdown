@@ -54,12 +54,10 @@ Sono sufficienti due minuti. Prendi una vaschetta grande. Ceci già cotti in vet
 
 ---
 
-*È un’informazione generale, per il tuo caso personale, allergie, intolleranze, bimbi sotto i 3 anni, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
-
 Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdura di stagione + olio e limone. Non decidere all’ultimo momento: preparati un po’ prima con il salva-pranzo.**
 
 Anche a te capita il pranzo salva-giornata? Qual è il tuo salva-pranzo veloce con i bimbi a casa? Scrivimelo nei commenti, leggo tutto, rispondo.
 
-E se ti ritrovi in questa descrizione, scrivimi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Costruiamo insieme il tuo pranzo in due minuti, sostenibile per tutta l’estate, per te e per i tuoi bimbi.
-
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buon pranzo fresco.
+
+{% include cta-post.html message="Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti." %}
