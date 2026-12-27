@@ -118,7 +118,5 @@ Il gonfiore d'inverno si gestisce con le dosi, l'ammollo, la masticazione e diec
 
 Prova stasera, e osserva cosa cambia senza giudicarti.
 
-Scrivimi pure nei commenti.
-
 {% include cta-post.html message="Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni." %}
 

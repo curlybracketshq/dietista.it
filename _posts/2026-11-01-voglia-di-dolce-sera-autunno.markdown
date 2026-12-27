@@ -111,7 +111,5 @@ Prova stasera il piatto caldo e la pausa calda, e osserva cosa cambia senza giud
 
 E tu, a che ora arriva la tua voglia di dolce la sera?
 
-Se la sera sul divano è il tuo momento difficile.
-
 {% include cta-post.html message="A che ora arriva la tua voglia di dolce la sera? Seguimi su Instagram o scrivimi: la sera ha bisogno di calore e riposo, non di rimproveri." %}
 

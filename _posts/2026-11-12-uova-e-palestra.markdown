@@ -93,7 +93,5 @@ Se sei in salute e ti alleni, le uova sono un ottimo alleato, anche fino a una a
 
 Perché l'alimentazione deve rispettarti, non punirti.
 
-Se la palestra è il tuo momento e vuoi capire come organizzare i pasti intorno all'allenamento.
-
 {% include cta-post.html message="La palestra è il tuo momento? Seguimi su Instagram o scrivimi, e organizziamo insieme i pasti intorno all'allenamento." %}
 

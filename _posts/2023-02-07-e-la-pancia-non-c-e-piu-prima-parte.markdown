@@ -49,6 +49,4 @@ Per la [soluzione a questo problema]({% post_url 2023-02-21-e-la-pancia-non-c-e-
 
 ---
 
-Ti riconosci in questa pancia gonfia che non dà tregua? Scrivimi, ti leggo personalmente.
-
 {% include cta-post.html message="Ti riconosci in questa pancia gonfia che non dà tregua? Raccontami quando compare il gonfiore e cosa hai già provato: seguimi su Instagram o scrivimi, rispondo io." %}
