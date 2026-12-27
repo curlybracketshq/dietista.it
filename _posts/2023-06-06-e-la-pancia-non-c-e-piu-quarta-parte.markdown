@@ -73,7 +73,7 @@ Quest'ultimo è un enzima prodotto dai batteri, usato per migliorare la consiste
 Terminiamo ora con un argomento più leggero, i FODMAP.<br>
 I FODMAP sono alimenti che contengono zuccheri come fruttosio, lattosio e alcuni dolcificanti che normalmente sono fermentati nell'intestino sano dal microbiota batterico.
 
-**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, cavolo, carciofi, legumi, eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
+**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, [cavolo, carciofi, legumi](/2026/12/09/cavoli-verze-legumi-gonfiore-inverno.html), eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
 
 Andiamo ora alle conclusioni.<br>
 In sintesi: **non colpevolizziamo solo gli alimenti, questo o quello mi gonfia la pancia, ed eliminarlo, ma partire dalla qualità del cibo.**

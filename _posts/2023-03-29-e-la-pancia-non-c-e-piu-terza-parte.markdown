@@ -10,7 +10,7 @@ tags: [pancia gonfia, disbiosi, stress, farmaci, alimentazione]
 last_modified_at: 2026-07-21
 faq:
   - q: "Lo stress può gonfiare la pancia?"
-    a: "Sì. Cervello e intestino sono collegati bidirezionalmente. Lo stress altera il microbiota e la permeabilità, e la disbiosi a sua volta può aumentare ansia e umore basso."
+    a: "Sì. Cervello e intestino sono collegati bidirezionalmente. Lo stress è una delle cause della disbiosi, e la disbiosi a sua volta può aumentare ansia e umore basso."
   - q: "Quali farmaci causano gonfiore?"
     a: "Soprattutto antibiotici e inibitori di pompa protonica (PPI) usati oltre il tempo prescritto. Alterano pH e flora, favorendo fermentazione e gas. Anche residui negli alimenti possono influire."
   - q: "Zuccheri e lattosio gonfiano?"

@@ -13,14 +13,13 @@ last_modified_at: 2026-09-11
 recipes:
   - insalata-ceci-pomodorini-cetriolo
   - insalata-lenticchie-carota-limone
-  - acqua-sale-limone-idratazione
 faq:
   - q: "Lo psillio mi farà gonfiare ancora di più?"
-    a: "È il dubbio più comune, e ha senso: se altre fibre ti hanno gonfiata, è normale diffidare. Lo psillio è fibra solubile viscosa che forma un gel con l'acqua, e viene fermentato più lentamente della crusca, quindi tende a dare meno gas. La regola è partire con poco, con almeno un bicchiere grande d'acqua, 200-250 ml, mescolato e bevuto subito. Senza acqua il rischio di gonfiore sale."
+    a: "È normale diffidare, soprattutto se hai già provato la crusca o mix di fibre e ti sei sentita peggio. Lo psillio è fibra solubile viscosa che forma un gel con l'acqua e non viene fermentato rapidamente come le altre fibre, quindi tende a dare meno gas di alcune fibre insolubili, anche se all'inizio un po' di movimento intestinale ci può stare. Si parte sempre con una punta di cucchiaino, con almeno 200-250 ml d'acqua, mescolato e bevuto subito."
   - q: "Quanta acqua serve e a che distanza dai farmaci?"
-    a: "Ogni dose va con almeno un bicchiere grande d'acqua, 200-250 ml, bevuto subito dopo aver mescolato. Senza acqua può gonfiarsi in gola, e questo è raro ma serio. Dai farmaci stai a 2 ore di distanza, 2 ore prima o 2 ore dopo, perché può ridurre l'assorbimento. Vale anche per la levotiroxina: se prendi Eutirox, parlane prima con il medico."
+    a: "Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito: senza acqua può dare ostruzione. Va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento. L'utilizzo va confermato dal proprio medico di fiducia."
   - q: "Quando devo chiedere al medico invece di arrangiarmi?"
-    a: "Se il cambio dell'alvo dura da 2 settimane, se vedi sangue, se la stitichezza dura più di 7 giorni nonostante dieta e acqua, se hai malattie infiammatorie attive, o se sei in gravidanza o allattamento, non fai da sola: ne parli con il medico prima di introdurlo. È informazione generale, non diagnosi."
+    a: "L'utilizzo dello psillio va confermato dal proprio medico di fiducia, perché ci sono condizioni particolari che potrebbero vietarne l'utilizzo. Questa è un'informazione generale."
 ---
 
 Apro con la domanda di Silvia: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".
@@ -43,15 +42,15 @@ Tre, glicemia e sazietà. Il gel rallenta l'assorbimento degli zuccheri e attenu
 
 ## Cosa dice e non dice la ricerca
 
-Dice: con acqua adeguata può migliorare la regolarità, migliorare la forma delle feci in chi ha l'intestino irritabile, ridurre l'LDL del 5-10% in alcuni studi con 7-10 grammi al giorno per 6-8 settimane dentro una dieta equilibrata, e attenuare la glicemia a digiuno in persone con diabete tipo 2 come aggiunta alla terapia, non da sola.
+Dice: il consumo di psillio con acqua adeguata può migliorare la regolarità intestinale, ammorbidire le feci dure e migliorarne la consistenza; può ridurre l'LDL anche del 5-10%, con un trattamento in un paio di mesi, abbinato a una dieta equilibrata; e può attenuare la glicemia a digiuno, non tralasciando mai la terapia in atto.
 
-Non dice: che fa dimagrire da solo, che sgonfia in 2 giorni, che sostituisce i farmaci. E non dice che tutti devono prenderlo.
+Non dice: che fa dimagrire da solo, che sgonfia la pancia in due giorni, che sostituisce statine o farmaci per il diabete, e che va bene per tutti.
 
 ## Sicurezza: acqua e farmaci, le due regole
 
-Prima regola, l'acqua. Ogni dose va con almeno un bicchiere grande d'acqua, 200-250 ml, mescolato e bevuto subito. Senza acqua lo psillio può gonfiarsi in gola e dare ostruzione: raro, ma serio. Non prenderlo se hai difficoltà a deglutire, dolore forte, nausea o vomito, occlusione nota, o allergia allo psillio. L'errore che peggiora il gonfiore è proprio questo: prenderlo secco dal cucchiaino, o con poca acqua, o partire subito con tanto.
+Prima regola, [l'acqua](/2023/01/23/la-forza-dell-acqua.html). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
 
-Seconda regola, i farmaci. Lo psillio può ridurre l'assorbimento dei farmaci se preso insieme. La regola è semplice: 2 ore prima o 2 ore dopo gli altri farmaci. Vale anche per la levotiroxina, quindi se prendi Eutirox parlane prima con il medico.
+Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento.
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Lo psillio va assunto sempre con abbondante acqua e a distanza dai farmaci. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di introdurlo.
 
@@ -61,20 +60,13 @@ Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il pa
 
 ### Azione alimentare – prima le basi, poi lo psillio
 
-Oggi a pranzo fai così: metà piatto di verdura, una parte cotta come zucchine o carote e una parte cruda come insalata o pomodori, se ti va. Aggiungi mezza tazza di ceci o lenticchie già cotti, oppure 3 cucchiai di fiocchi d'avena. Come frutta, una mela o una pera o due prugne con la buccia ben lavata. Il kiwi invece va sbucciato, la buccia non si mangia.
+Prima dell'utilizzo dello psillio, abituiamoci a non far mai mancare sulla nostra tavola verdure cotte o crude, legumi o avena, e l'acqua bevuta a sorsetti durante il pasto.
 
-Tieni un bicchiere grande d'acqua a tavola e bevi a piccoli sorsi durante il pasto, poi continua a sorsi durante il pomeriggio, non tutto insieme alla fine. Prima di valutare lo psillio, metti a posto questi tre: un bicchiere a vista da bere a sorsi, verdura in due pasti, e 15-20 minuti di camminata.
-
-Tre idee veloci da preparare oggi:
-- insalata di ceci, pomodorini e cetriolo con filo d'olio
-- insalata di lenticchie con carota e limone
-- acqua con presa di sale e limone se sudi ancora tanto in queste giornate
+Prima di aggiungere lo psillio, mettiamo regolarità a queste tre caratteristiche: l'acqua distribuita nell'arco della giornata, il movimento quotidiano – anche solo la camminata di una ventina di minuti – e la verdura nei due pasti.
 
 ### Azione comportamentale – il rituale bicchiere + bustina
 
-Se il medico ti dice che lo psillio può avere senso per te, non partire con tanto. Metti il bicchiere e la bustina vicino a dove fai colazione, con un post-it "prima acqua". E per 3 giorni annota sul telefono: come sono le feci, gonfiore da 0 a 10, sazietà dopo pranzo. I dati tuoi valgono più delle promesse.
-
-Un pensiero che sento spesso, e te lo dico da dietista: tante mi dicono "se uso una fibra in polvere ho fallito". Non è fallimento. La fibra da cibo resta la base, e lo psillio non la sostituisce. È uno strumento in più quando la vita reale rende difficile arrivare a 25-30 grammi di fibra al giorno solo da cibo. Non è una scorciatoia, è uno strumento da usare con criterio.
+Se il tuo medico ti dice che lo psillio fa per te, prova a inserirlo come routine, non come una correzione d'emergenza.
 
 ### Cosa evitare questa settimana
 

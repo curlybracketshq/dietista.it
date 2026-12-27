@@ -12,9 +12,9 @@ faq:
   - q: "Perché ho sempre la pancia gonfia?"
     a: "L’intestino ha una superficie assorbente grande come un campo da basket. Quando perde efficienza produce gas in eccesso. È un segnale di allarme, non solo quello che mangi."
   - q: "Il gonfiore dipende solo dal cibo?"
-    a: "No. Oltre all’alimentazione contano microbiota, farmaci, stress e immunità intestinale. Eliminare alimenti a caso raramente risolve, spesso peggiora."
+    a: "No. Il buon funzionamento dell’intestino è strettamente legato alla flora batterica intestinale, il microbiota, oltre che alle nostre abitudini alimentari."
   - q: "Cosa fa l’intestino oltre a digerire?"
-    a: "Assorbe nutrienti, difende da virus e batteri con linfonodi e mucosa, ed elimina scorie. Se una funzione rallenta, arriva il gonfiore."
+    a: "Assorbe nutrienti, difende da virus e batteri con linfonodi e mucosa, ed elimina le sostanze di scarto."
 ---
 
 Se avete sofferto almeno una volta di gonfiore addominale, mi riferisco a quel fastidioso gonfiore che ci condiziona la giornata, allora vorrà dire che siete nel podcast giusto.

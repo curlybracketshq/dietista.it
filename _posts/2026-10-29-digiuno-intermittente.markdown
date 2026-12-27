@@ -24,7 +24,7 @@ faq:
     a: "Se hai il diabete e prendi farmaci che abbassano la glicemia, il rischio di ipoglicemia è reale. In gravidanza e allattamento non è indicato. E se hai avuto un rapporto difficile con il cibo, tra abbuffate e restrizione, il digiuno può riaccendere vecchi meccanismi. In tutti questi casi, prima parlane con il tuo medico di fiducia."
 ---
 
-La domanda di oggi me la fate spessissimo: **"Dottoressa, il digiuno intermittente funziona davvero? Meglio il 16:8, il 5:2 o saltare la colazione?"**
+Oggi parliamo di un tema che mi chiedete spessissimo: **il digiuno intermittente, il famoso 16:8, il 5:2 o saltare la colazione**. Proviamo a capire che cosa c'è di vero.
 
 Se te lo sei chiesta anche tu, resta con me: oggi ti spiego cosa dice davvero la ricerca, quali sono i pro e i contro onesti, e da dove cominciare se vuoi provarlo senza stress.
 
@@ -42,7 +42,7 @@ Quindi no, il digiuno non ha un potere speciale. Funziona per lo stesso motivo d
 
 ## Perché per alcune persone funziona davvero
 
-Questo però non vuol dire che sia inutile. Per alcune persone avere una regola semplice, tipo "dopo cena la cucina è chiusa", è molto più facile che contare o pesare tutto. Riduce lo spizzicare serale, quello fatto davanti alla tv, spesso più per stanchezza che per fame. E qualcuno si sente più libero, meno ossessionato dal cibo per tutto il giorno.
+Questo però non vuol dire che sia inutile. Per alcune persone avere una regola semplice, tipo "dopo cena la cucina è chiusa", è molto più facile che contare o pesare tutto. Riduce lo spizzicare serale, quello fatto davanti alla tv, spesso più per stanchezza che per fame. E qualcuno si sente più libero.
 
 Se ti fa stare bene, ti dà energia e non ti fa pensare al cibo tutto il giorno, può essere uno strumento valido. La dieta migliore resta quella che riesci a seguire con serenità.
 
@@ -77,17 +77,13 @@ Il digiuno non è per tutti. Se hai il diabete e prendi farmaci che abbassano la
 
 Se già fai il 16:8, controlla il tuo primo pasto di oggi: è completo e mangiato con calma, o è una ricompensa divorata in fretta? Punta sul completo: per esempio yogurt greco con frutta e noci, oppure pasta con legumi e verdure.
 
-### Idratazione: 1 o 2 litri, anche tisane
-
-Metti sul tavolo una bottiglia da un litro e finiscila entro sera, oppure prepara una tisana calda per il pomeriggio. L'acqua conta anche nelle ore di digiuno.
-
 ### Azione comportamentale: prova il 12:12
 
-Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente spuntini dopo cena. Spesso basta già questo.
+Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena](/2026/11/01/voglia-di-dolce-sera-autunno.html). Spesso basta già questo.
 
 ### Cosa evitare questa settimana
 
-- arrivare al pasto affamata e abbuffarti: se succede, la finestra è troppo stretta per te
+- arrivare al pasto affamata e abbuffarti
 - credere alle promesse magiche: il digiuno non resetta niente da solo
 - provarlo con il diabete e farmaci per la glicemia senza averne parlato al medico
 - saltare le proteine per far stare tutto in poche ore: il muscolo prima di tutto

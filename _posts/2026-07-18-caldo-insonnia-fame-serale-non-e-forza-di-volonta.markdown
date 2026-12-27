@@ -20,7 +20,7 @@ faq:
   - q: "Cosa mangiare la sera quando non riesco a dormire per il caldo?"
     a: "Prima idratazione con acqua, sale e limone. Poi ciotola fresca: yogurt greco, frutta di stagione, mandorle. Proteine e grassi buoni, niente picco glicemico."
   - q: "Come migliorare il sonno nelle notti tropicali?"
-    a: "Luci calde basse dalle 21:30, camera a 24°, lenzuola di cotone, rituale di chiusura di 10 minuti. Evita alcol e bibite zero ghiacciate la sera."
+    a: "Luci calde basse verso le 21:30, camera intorno ai 24-25 gradi, lenzuola di cotone, qualche minuto di meditazione. Evita alcol e bibite zero ghiacciate la sera."
 ---
 
 Oggi fa molto caldo, come ieri: 31 gradi, e con l'umidità ne percepiamo di più. Proprio ieri sera mi è arrivato questo vocale.
@@ -33,13 +33,13 @@ Succedono tre cose, tutte insieme.
 
 ## 1. Disidratazione estiva: confondi sete con fame
 
-**La disidratazione estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
+**La [disidratazione](/2023/01/23/la-forza-dell-acqua.html) estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
 
 > Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”](/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html) — sonno e fame sono collegati, soprattutto d’estate.
 
 ## 2. Sonno spezzato: grelina su, leptina giù
 
-**Il sonno spezzato altera grelina e leptina.** Con le notti calde e la camera che non si rinfresca, ti svegli, ti rigiri, dormi 5 ore spezzate. La grelina, che stimola la fame, sale del 15-20%, e la leptina, che dà sazietà, scende. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
+**Il sonno spezzato altera grelina e leptina.** Con le notti calde e la camera che non si rinfresca, ti svegli, ti rigiri, dormi delle ore spezzettate. La grelina, che stimola la fame, può salire anche del 20%, e la leptina, che dà sazietà, tende a scendere. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
 
 ## 3. Cervello stanco: la corteccia prefrontale rallenta
 
@@ -55,13 +55,11 @@ E allora cosa facciamo, concretamente, stasera?
 
 Alle 21 circa: primo, **idratazione intelligente**. Un bicchiere grande, 350-400 ml, acqua fresca, non gelata, con un pizzico di sale fino e qualche goccia di limone. Reintegra sali, spegne la sete scambiata per fame. Aspetta dieci minuti.
 
-Poi, se senti ancora bisogno, prepara la **ciotola estiva** che uso tantissimo a luglio: **150 grammi di yogurt greco intero, fresco di frigo. Una pesca gialla veneta, o metà melone, a cubetti piccoli. Quattro mandorle tritate al coltello. Se ti piace, scorza di limone.** È fredda, cremosa, dolce al punto giusto. Hai proteine che saziano, grassi buoni, fibra, acqua dalla frutta. Niente picco glicemico, niente sensi di colpa alle 23:30.
-
-Se hai cenato leggerissimo perché "con caldo non ho fame", aggiungi due gallette di mais con un cucchiaino di crema di mandorle. Non è "sgarro", è completare la giornata.
+Poi, se senti ancora bisogno, prepara la **ciotola estiva** che uso tantissimo a luglio: **150 grammi di yogurt greco, fresco di frigo. Una bella pesca gialla, o una bella fettina di melone, a cubetti piccolini. Quattro mandorle tritate al coltello. Se ti piace, una scorzettina di limone.** È freddo, cremoso, dolce al punto giusto. Hai proteine che saziano, grassi buoni, fibra, acqua dalla frutta. Niente picco glicemico, niente sensi di colpa poi alla sera tardi.
 
 ### Azione comportamentale: 3 micro-gesti serali
 
-Tre micro-gesti. **Uno:** luci calde e basse dalle 21:30. Il telefono in modalità notte, luminosità giù, notifiche mute. **Due:** camera il più fresca possibile, 24 gradi se hai il condizionatore, altrimenti ventilatore che muove aria, lenzuola di cotone. **Tre:** rituale di chiusura di dieci minuti. Siediti, bicchiere d’acqua in mano, e chiediti: "oggi cosa mi ha stressata? cosa posso lasciare fuori dalla camera?" Scrivere due righe su un foglietto aiuta la testa a mollare.
+Tre micro-gesti. **Uno:** luci calde e basse dalle 21:30. Il telefono in modalità notte, luminosità giù, notifiche mute, così il nostro cervello capisce che sta arrivando il sonno. **Due:** camera il più fresca possibile, intorno ai 24-25 gradi se hai il condizionatore, altrimenti ventilare, lenzuola di cotone e niente pigiama sintetico. **Tre:** qualche minuto di meditazione, in modo da lasciare le cose stressanti fuori dalla camera da letto.
 
 Se alle 23 sei ancora sveglia e hai fame, ripeti: acqua + tre cucchiai di yogurt. **Senza commenti interiori cattivi. Nutrirsi non è fallire.**
 

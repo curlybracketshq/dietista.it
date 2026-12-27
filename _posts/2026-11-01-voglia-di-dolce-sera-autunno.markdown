@@ -60,7 +60,7 @@ Quello che puoi fare già stasera. Il piatto caldo che consiglio in questa stagi
 
 Perché funziona: perché il caldo sazia e conforta, perché dai legumi prendi fibre e proteine e dal pane e dalla zucca carboidrati complessi, e così non arrivi sul divano affamata. Perché è di stagione, perché costa poco e perché si prepara in anticipo: la zucca cotta la domenica ti può salvare anche due o tre giorni.
 
-E le castagne? Sono un ottimo autunnale, carboidrati complessi e sazietà, ma vanno contate come parte del pasto, non come extra dopo cena.
+E le castagne? Carboidrati complessi e sazietà, ma vanno contate come parte del pasto, non come extra dopo cena.
 
 Se la sera hai già mangiato un piatto caldo completo, la voglia di dolce diventa una scelta, non un'urgenza.
 
@@ -87,7 +87,7 @@ E una cosa importante: se la stanchezza è forte, dura da settimane e non passa 
 
 ### Azione alimentare: il piatto caldo
 
-Stasera cena con un piatto caldo completo: zucca, ceci o lenticchie, un filo d'olio e pane. La zucca cotta in anticipo ti salva la settimana.
+Stasera cena con un piatto caldo completo: zucca, ceci o lenticchie, un filo d'olio e pane. La zucca cotta in anticipo ti salva due o tre giorni.
 
 ### Idratazione e pausa: la pausa calda
 

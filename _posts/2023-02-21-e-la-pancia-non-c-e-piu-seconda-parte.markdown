@@ -1,7 +1,7 @@
 ---
 layout: post
 title: ... e la Pancia non c'è più! (Seconda Parte)
-seo_title: "Microbiota intestinale: cos’è e come curarlo"
+seo_title: "Microbiota intestinale: cos’è, eubiosi e disbiosi"
 description: "Microbiota, eubiosi e disbiosi spiegati da Mara Micolucci. Come batteri intestinali influenzano pancia gonfia, umore e immunità."
 author: Mara Micolucci
 keywords: "microbiota, eubiosi, disbiosi, pancia gonfia, probiotici, dietista"
@@ -12,9 +12,9 @@ faq:
   - q: "Cos’è il microbiota intestinale?"
     a: "È la comunità di batteri, virus e funghi che vive nel colon, oggi considerata un vero organo. Produce vitamine B e K, difende dalle infezioni e regola l’umore."
   - q: "Eubiosi e disbiosi: che differenza c’è?"
-    a: "Eubiosi è equilibrio batterico ricco e vario, che protegge. Disbiosi è squilibrio: gonfiore, candida, cistiti, umore basso. Cause principali: alimentazione, farmaci e stress."
-  - q: "I probiotici servono davvero?"
-    a: "Sì, quando mirati. Uno studio NIH mostra un probiotico che riduce lo Staphylococcus aureus del 95% senza antibiotici. Un microbiota resiliente torna in equilibrio da solo, altrimenti serve aiuto clinico."
+    a: "Eubiosi è equilibrio batterico ricco e vario, che protegge. Disbiosi è squilibrio: gonfiore e candida. Cause principali: alimentazione, farmaci e stress."
+  - q: "Cosa mostra lo studio sullo Stafilococco aureo citato da Mara?"
+    a: "Mara cita uno studio NIH: un altro batterio ha ridotto la presenza dello Stafilococco aureo di quasi il 95%, senza effetti collaterali, evitando così l’uso di antibiotici."
 ---
 
 In questa seconda parte vi accompagnerò alla scoperta del **Microbiota**, una comunità di microrganismi che vivono in simbiosi con il corpo ospite, come il nostro, ma anche in quello animale e vegetale.
@@ -47,7 +47,7 @@ Volevo così ripetervi quanto sia riduttivo dire, questo o quel cibo, mi gonfia 
 
 È proprio di queste tre cause — alimentazione, farmaci e stress — che parlo in dettaglio nella [terza parte: cause del gonfiore di pancia](/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html).
 
-## Resilienza del microbiota: quando serve il probiotico
+## Resilienza del microbiota
 
 Si dice allora che **il nostro Microbiota è resiliente**, parola ereditata dall’ambito psicologico, e cioè la capacità di recuperare il suo profilo funzionale sano dopo un insulto. Elencheremo questi insulti che portano allo squilibrio o _disbiosi_.
 
@@ -57,7 +57,7 @@ Quando il microbiota non è sufficientemente resiliente — dopo antibiotici, st
 
 ---
 
-Ti riconosci? Pancia gonfia dopo i pasti, alternanza intestinale, umore ballerino, frequenti candidosi o cistiti? Non è “normale”, è disbiosi da indagare.
+Ti riconosci? Pancia gonfia dopo i pasti? Non è un segnale da ignorare: è da indagare.
 
 E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto hai la pancia gonfia e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un percorso su microbiota, alimentazione e probiotici mirati.
 

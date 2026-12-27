@@ -10,14 +10,12 @@ last_modified_at: 2026-07-21
 episode_id: 7cQXVyUuJimQPDH58M1Vvt
 faq:
   - q: "Il microbiota può far ingrassare?"
-    a: "Sì. Nel fenotipo obeso i batteri estraggono più calorie dalle fibre, con enzimi che l’uomo non possiede. Studi su cavie e umani mostrano fino al 60% di grasso corporeo in più con flora obesa trapiantata."
+    a: "Sì. Nel fenotipo obeso i batteri estraggono più calorie dalle fibre, con enzimi che l’uomo non possiede. Nelle cavie con flora batterica derivata da animale obeso il grasso corporeo era circa il 60% in più; analoghi risultati sono stati ottenuti nell’essere umano già nel 2005."
   - q: "Troppe verdure fanno ingrassare?"
     a: "Paradossalmente sì, in obesità con disbiosi. Le fibre diventano una fonte extra di calorie perché il microbiota obeso le fermenta meglio. Serve una quantità di fibre commisurata, guidata da un professionista."
   - q: "Come si corregge il microbiota per dimagrire?"
-    a: "Dieta mediterranea personalizzata, fibre in quantità ragionevole, e probiotici mirati secondo protocollo clinico. L’obiettivo è riportare eubiosi: solo così il calo ponderale diventa sostenibile."
+    a: "Dieta scelta con un professionista, fibre e verdure in quantità ragionevole e commisurata, e probiotici mirati secondo un protocollo personalizzato, per cercare l’eubiosi e permettere il giusto calo ponderale. La dieta mediterranea, segnala Mara, sembra promuovere generi batterici favorevoli a preservare l’eubiosi."
 ---
-
-Quinta puntata di “… e la Pancia non c’è più!”. Oggi rispondiamo a una domanda che mi fate spesso in studio a Musile di Piave: **il microbiota può farci ingrassare? E perché, anche mangiando “bene”, il peso non scende?**
 
 > Se ti sei persa la quarta parte: [FODMAP, additivi e metalli pesanti: come difendere la pancia](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — recuperala, è la base su leaky gut e disbiosi.
 

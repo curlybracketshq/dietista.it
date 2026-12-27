@@ -1,6 +1,6 @@
 # dietista.it — testo integrale
 
-> Testo completo degli articoli del blog e delle ricette di https://dietista.it, generato il 2026-12-26 da scripts/generate_llms_txt.py. Per l'indice ragionato vedi /llms.txt. I contenuti sono informazione generale e non sostituiscono il parere del medico.
+> Testo completo degli articoli del blog e delle ricette di https://dietista.it, generato il 2026-12-27 da scripts/generate_llms_txt.py. Per l'indice ragionato vedi /llms.txt. I contenuti sono informazione generale e non sostituiscono il parere del medico.
 
 ## Articoli del blog
 
@@ -86,7 +86,7 @@ E la domanda da farti la sera non è "ho rovinato tutto?". È "cosa mi sono godu
 
 - saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio
 - pesarti ogni mattina: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia
-- i digiuni punitivi il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
+- i [digiuni punitivi](/2026/10/29/digiuno-intermittente.html) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
 - prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre
 
 ---
@@ -96,10 +96,6 @@ Chiudo con la frase che vorrei ti restasse: le feste non si vincono e non si per
 Una fetta di panettone non rovina niente, e il senso di colpa non ti protegge: ti protegge solo la prossima scelta, quella che fai con calma. Decidi prima cosa ti godrai davvero, mangiala seduta, con attenzione, e quando i parenti insistono rispondi con un sorriso: grazie, me lo godo dopo.
 
 Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
-
-Perché l'alimentazione deve rispettarti, non punirti.
-
-E tu, qual è la tua cosa preferita delle feste, quella che vuoi goderti davvero? Scrivimi pure nei commenti.
 
 Se vuoi parlarne con calma, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it: è informazione generale, per il tuo caso personale ne parliamo insieme.
 
@@ -113,7 +109,7 @@ Fonte: https://dietista.it/2026/12/09/cavoli-verze-legumi-gonfiore-inverno.html
 Data: 2026-12-09
 Argomenti: pancia gonfia, microbiota, FODMAP, intestino, legumi
 
-Oggi parliamo proprio di inverno, di zuppe e di pancia gonfia: cavoli, verze e legumi.
+Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html): cavoli, verze e legumi.
 
 Parto dalla domanda di ieri, una di quelle che sento ogni inverno: **"Dottoressa, con il freddo mangio più cavoli, verze e legumi e mi gonfio tantissimo: devo toglierli?"**
 
@@ -173,7 +169,7 @@ Veniamo all'azione alimentare, quella di stasera, in meno di due minuti di lavor
 
 Primo, l'ammollo. Se cuoci i legumi da secchi, mettili in acqua la sera prima e butta l'acqua dell'ammollo: una parte dei FODMAP se ne va con l'acqua, e la cottura fa il resto.
 
-Secondo, la porzione. Non il piatto pieno di legumi, ma una porzione piccola, con una verdura e un cereale accanto: l'intestino si allena senza sovraccaricarsi.
+Secondo, la porzione. Non il piatto pieno di legumi, ma una porzione piccola, con una verdura o un cereale accanto: l'intestino si allena senza sovraccaricarsi.
 
 Terzo, la cottura lunga. I legumi ben cotti, quasi cremosi, fermentano meno di quelli al dente.
 
@@ -212,9 +208,7 @@ Il gonfiore d'inverno si gestisce con le dosi, l'ammollo, la masticazione e diec
 
 Prova stasera, e osserva cosa cambia senza giudicarti.
 
-Perché l'alimentazione deve rispettarti, non punirti.
-
-E tu, quale cibo invernale ti gonfia di più? Scrivimi pure nei commenti.
+Scrivimi pure nei commenti.
 
 Se vuoi parlarne con calma, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it: è informazione generale, per il tuo caso personale ne parliamo insieme.
 
@@ -248,7 +242,7 @@ Qui però ci tengo a essere chiara. Se hai il colesterolo alto, soprattutto fami
 
 ## Il punto vero: le proteine della giornata
 
-Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta quante proteine fai nell'arco della giornata e come le distribuisci.
+Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata](/2026/09/27/proteine-dopo-i-50-anni.html) e come le distribuisci.
 
 Questa quota va divisa in tre o quattro pasti, ognuno con venti o quaranta grammi di proteine, in funzione delle tue caratteristiche. Più o meno ogni tre o quattro ore.
 
@@ -260,9 +254,9 @@ Due uova, una fetta di pane integrale, uno yogurt greco. Oppure una frittata con
 
 C'è un'abitudine che vedo spesso in palestra: si mangiano solo gli albumi e il tuorlo finisce nel lavandino.
 
-Uno studio dell'Università dell'Illinois ha confrontato uova intere e solo albumi, con la stessa quantità di proteine, mangiati subito dopo l'allenamento con i pesi. Le uova intere hanno stimolato di più la sintesi delle proteine muscolari: circa il 40 per cento in più rispetto ai soli albumi, a parità di proteine.
+Uno studio dell'Università dell'Illinois ha confrontato uova intere e solo albumi, con la stessa quantità di proteine, mangiati subito dopo l'allenamento con i pesi. Le uova intere hanno stimolato di più la sintesi delle proteine muscolari.
 
-Era un piccolo studio, dieci giovani uomini allenati, non facciamone una legge universale. Ma il messaggio è bello: il cibo intero, nella sua forma naturale, funziona. E il tuorlo porta anche vitamine, colina e luteina. Il tuorlo non è il nemico.
+Era un piccolo studio, non facciamone una legge universale. Ma il messaggio è bello: il cibo intero, nella sua forma naturale, funziona. E il tuorlo porta anche vitamine, colina e luteina. Il tuorlo non è il nemico.
 
 Lo studio è [Consumption of whole eggs promotes greater stimulation of postexercise muscle protein synthesis than consumption of isonitrogenous amounts of egg whites in young men](https://pubmed.ncbi.nlm.nih.gov/28978542/), van Vliet e colleghi, American Journal of Clinical Nutrition, 2017.
 
@@ -301,8 +295,6 @@ Se sei in salute e ti alleni, da quattro a sette uova intere a settimana sono un
 Se sei in salute e ti alleni, le uova sono un ottimo alleato, anche fino a una al giorno. Il tuorlo non si butta, ma il muscolo lo costruisci con i pasti completi e ben distribuiti, e con l'allenamento che stai già facendo.
 
 Perché l'alimentazione deve rispettarti, non punirti.
-
-E tu, quante uova mangi a settimana? E il tuorlo, lo butti ancora?
 
 Se la palestra è il tuo momento e vuoi capire come organizzare i pasti intorno all'allenamento, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
 
@@ -354,7 +346,7 @@ Quello che puoi fare già stasera. Il piatto caldo che consiglio in questa stagi
 
 Perché funziona: perché il caldo sazia e conforta, perché dai legumi prendi fibre e proteine e dal pane e dalla zucca carboidrati complessi, e così non arrivi sul divano affamata. Perché è di stagione, perché costa poco e perché si prepara in anticipo: la zucca cotta la domenica ti può salvare anche due o tre giorni.
 
-E le castagne? Sono un ottimo autunnale, carboidrati complessi e sazietà, ma vanno contate come parte del pasto, non come extra dopo cena.
+E le castagne? Carboidrati complessi e sazietà, ma vanno contate come parte del pasto, non come extra dopo cena.
 
 Se la sera hai già mangiato un piatto caldo completo, la voglia di dolce diventa una scelta, non un'urgenza.
 
@@ -381,7 +373,7 @@ E una cosa importante: se la stanchezza è forte, dura da settimane e non passa 
 
 ### Azione alimentare: il piatto caldo
 
-Stasera cena con un piatto caldo completo: zucca, ceci o lenticchie, un filo d'olio e pane. La zucca cotta in anticipo ti salva la settimana.
+Stasera cena con un piatto caldo completo: zucca, ceci o lenticchie, un filo d'olio e pane. La zucca cotta in anticipo ti salva due o tre giorni.
 
 ### Idratazione e pausa: la pausa calda
 
@@ -417,7 +409,7 @@ Fonte: https://dietista.it/2026/10/29/digiuno-intermittente.html
 Data: 2026-10-29
 Argomenti: digiuno intermittente, 16:8, peso, proteine, donne over 45
 
-La domanda di oggi me la fate spessissimo: **"Dottoressa, il digiuno intermittente funziona davvero? Meglio il 16:8, il 5:2 o saltare la colazione?"**
+Oggi parliamo di un tema che mi chiedete spessissimo: **il digiuno intermittente, il famoso 16:8, il 5:2 o saltare la colazione**. Proviamo a capire che cosa c'è di vero.
 
 Se te lo sei chiesta anche tu, resta con me: oggi ti spiego cosa dice davvero la ricerca, quali sono i pro e i contro onesti, e da dove cominciare se vuoi provarlo senza stress.
 
@@ -435,7 +427,7 @@ Quindi no, il digiuno non ha un potere speciale. Funziona per lo stesso motivo d
 
 ## Perché per alcune persone funziona davvero
 
-Questo però non vuol dire che sia inutile. Per alcune persone avere una regola semplice, tipo "dopo cena la cucina è chiusa", è molto più facile che contare o pesare tutto. Riduce lo spizzicare serale, quello fatto davanti alla tv, spesso più per stanchezza che per fame. E qualcuno si sente più libero, meno ossessionato dal cibo per tutto il giorno.
+Questo però non vuol dire che sia inutile. Per alcune persone avere una regola semplice, tipo "dopo cena la cucina è chiusa", è molto più facile che contare o pesare tutto. Riduce lo spizzicare serale, quello fatto davanti alla tv, spesso più per stanchezza che per fame. E qualcuno si sente più libero.
 
 Se ti fa stare bene, ti dà energia e non ti fa pensare al cibo tutto il giorno, può essere uno strumento valido. La dieta migliore resta quella che riesci a seguire con serenità.
 
@@ -470,17 +462,13 @@ Il digiuno non è per tutti. Se hai il diabete e prendi farmaci che abbassano la
 
 Se già fai il 16:8, controlla il tuo primo pasto di oggi: è completo e mangiato con calma, o è una ricompensa divorata in fretta? Punta sul completo: per esempio yogurt greco con frutta e noci, oppure pasta con legumi e verdure.
 
-### Idratazione: 1 o 2 litri, anche tisane
-
-Metti sul tavolo una bottiglia da un litro e finiscila entro sera, oppure prepara una tisana calda per il pomeriggio. L'acqua conta anche nelle ore di digiuno.
-
 ### Azione comportamentale: prova il 12:12
 
-Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente spuntini dopo cena. Spesso basta già questo.
+Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena](/2026/11/01/voglia-di-dolce-sera-autunno.html). Spesso basta già questo.
 
 ### Cosa evitare questa settimana
 
-- arrivare al pasto affamata e abbuffarti: se succede, la finestra è troppo stretta per te
+- arrivare al pasto affamata e abbuffarti
 - credere alle promesse magiche: il digiuno non resetta niente da solo
 - provarlo con il diabete e farmaci per la glicemia senza averne parlato al medico
 - saltare le proteine per far stare tutto in poche ore: il muscolo prima di tutto
@@ -503,21 +491,21 @@ Fonte: https://dietista.it/2026/09/27/proteine-dopo-i-50-anni.html
 Data: 2026-09-27
 Argomenti: proteine, sarcopenia, over 50, tono muscolare, barrette proteiche
 
-La domanda di oggi me l'ha scritta una di voi: "Dottoressa, ho 52 anni e perdo tono alle braccia e alle gambe. Mi dicono di mangiare più proteine, ma quante me ne servono davvero? Devo comprare le barrette proteiche?"
+La domanda di oggi è quella che avete anche seguito nel reel di Instagram: "Dottoressa, ho 52 anni e perdo tono alle braccia e alle gambe. Mi dicono di mangiare più proteine, ma quante me ne servono davvero? Devo comprare le barrette proteiche?"
 
-Se ti riconosci, resta con me: oggi ti do i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica. Da farmacista, è la mia parte preferita.
+Se ti riconosci, resta con me: oggi ti do i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica.
 
 > Collegato: qualche settimana fa parlavo di [creatina in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html), stesso tema, il muscolo, oggi visto dal lato dell'alimentazione.
 
 ## Il muscolo dopo i 50: quello che quasi nessuno dice
 
-Dai 30 anni in poi perdiamo massa muscolare, piano piano, qualche punto percentuale ogni dieci anni. Ma la cosa che quasi nessuno dice è che la forza cala molto più in fretta della massa: intorno ai 75 anni, le donne perdono circa il 2-3 per cento di forza ogni anno, contro meno dell'1 per cento di massa.
+Dai 30 anni in poi perdiamo massa muscolare, piano piano, qualche punto percentuale ogni dieci anni. Ma la cosa che quasi nessuno dice è che la forza cala molto più in fretta della massa: intorno ai 75 anni, le donne perdono circa il 2,5 per cento di forza ogni anno, contro meno dell'1 per cento di massa.
 
 È la forza che ti fa salire le scale con le borse della spesa, aprire un barattolo, rialzarti da terra. E la transizione menopausale accelera tutto: uno studio americano che ha seguito migliaia di donne con la densitometria ha mostrato che proprio negli anni della transizione la perdita di massa magra accelera e l'aumento di grasso raddoppia. Non è colpa tua, è fisiologia. Ma è anche il momento in cui quello che fai a tavola e con il movimento conta di più.
 
 ## I numeri veri: quante proteine ti servono
 
-Le linee guida italiane, i LARN, dicono 0,9 grammi per chilo al giorno per gli adulti: per una donna di 65 chili sono circa 60 grammi. Le società scientifiche europee, ESPEN e il gruppo PROT-AGE, per le persone sopra i 65 anni raccomandano almeno 1-1,2 grammi per chilo al giorno.
+Le linee guida italiane, i LARN, dicono 0,9 grammi per chilo al giorno per gli adulti: per una donna di 65 chili sono circa 60 grammi. Le società scientifiche europee, per le persone sopra i 65 anni, raccomandano almeno 1-1,2 grammi di proteine per chilo al giorno, contro gli 0,8-0,9 delle linee guida generali.
 
 Applicare quell'obiettivo a una donna di 50 anni è un'estrapolazione ragionevole, che io faccio in studio quando vedo perdita di tono, ma non è una linea guida ufficiale per la menopausa. Te lo dico perché in giro leggi di tutto, e io voglio che da me trovi i numeri veri.
 
@@ -527,7 +515,7 @@ E c'è un'altra cosa vera: le donne italiane mangiano già in media circa 1,1 gr
 
 Dopo una certa età il muscolo diventa più esigente: negli studi, per stimolare al meglio la costruzione di nuove proteine muscolari servono circa 25-30 grammi di proteine per pasto. Sotto i 20 grammi lo stimolo è molto più debole, sopra i 30 non migliora più.
 
-È come innaffiare una pianta: poca acqua non basta, troppa in una volta sola cola via. E qui c'è il punto che vedo ogni giorno in studio: quasi tutte le donne che seguo mangiano pochissime proteine a colazione, un cappuccino e via, qualcosa a pranzo, e poi la sera una cena proteica abbondante. Il totale della giornata magari è anche giusto, ma il muscolo ha ricevuto un solo vero stimolo. Distribuire è più importante che aumentare.
+È come innaffiare una pianta: poca acqua non basta, troppa in una volta sola cola via. E qui c'è il punto che vedo molto spesso: si mangiano pochissime proteine a colazione, un cappuccino e via, qualcosa a pranzo, e poi la sera una cena proteica abbondante. Il totale della giornata magari è anche giusto, ma il muscolo ha ricevuto un solo vero stimolo. Distribuire è più importante che aumentare: 25-30 grammi a colazione, a pranzo e a cena.
 
 ## Cosa dice e non dice la ricerca
 
@@ -537,15 +525,15 @@ Non dice: che le proteine da sole fermano la menopausa; che esiste una polvere m
 
 ## Le barrette proteiche: cosa dice davvero l'etichetta
 
-Andiamo al supermercato, la mia parte preferita da farmacista. Prendi una barretta proteica: davanti leggi "20 grammi di proteine, senza zuccheri aggiunti". Gira la confezione.
+Vediamo più da vicino una scorciatoia proteica che ci offre il mercato: le famose barrette proteiche. Magari davanti leggi "20 grammi di proteine, senza zuccheri aggiunti". Poi giri la confezione.
 
-Uno: tra i primi ingredienti spesso c'è il maltitolo. Non è zucchero, è un polialcol, quindi la scritta è legale. Ma la legge dice anche che sopra il 10 per cento di polialcoli l'etichetta deve avvertire che un consumo eccessivo può avere effetti lassativi.
+Uno: tra i primi ingredienti magari c'è il maltitolo. Non è uno zucchero, è un polialcol che sopra un certo quantitativo può avere anche effetto lassativo.
 
 Due: isolati proteici, glicerina, sucralosio, aromi. Per la classificazione NOVA degli alimenti è un ultraprocessato, anche se davanti c'è scritto proteico. La scritta "ricco di proteine" la legge la permette quando almeno il 20 per cento dell'energia viene dalle proteine: è un requisito di etichetta, non un bollino di salute.
 
 Tre: parte di quelle proteine a volte è collagene, che da solo è una proteina incompleta, manca di un aminoacido essenziale.
 
-Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con due uova e un vasetto di yogurt greco. Ingredienti che riconosci, senza sorprese.
+Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con [due uova](/2026/11/12/uova-e-palestra.html), un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
 
 ---
 
@@ -553,16 +541,11 @@ Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. M
 
 ### Azione alimentare – l'ancora proteica della colazione
 
-Domani mattina scegli la tua ancora proteica della colazione: due uova, oppure un vasetto di yogurt greco da 150 grammi con una pesca a pezzi. Non devi rivoluzionare niente: aggiungi solo questo, il resto della colazione resta uguale. Se a colazione arrivi già a 20-25 grammi di proteine, hai dato al muscolo il primo stimolo della giornata.
-
-Tre idee veloci da preparare:
-- yogurt greco con pesche e mandorle, la ciotola di 2 minuti
-- insalata di lenticchie con carota e limone per il pranzo
-- insalata di ceci, pomodorini e cetriolo con filo d'olio
+Domani mattina scegli la tua ancora proteica della colazione: due uova, oppure un vasetto di yogurt greco da 150 grammi con una pesca a pezzi. Poi può essere una ricotta, oppure del tofu. Non devi rivoluzionare niente: aggiungi solo questo, il resto della colazione resta uguale. Se a colazione arrivi già a 20-25 grammi di proteine, hai dato al muscolo il primo stimolo della giornata.
 
 ### Azione comportamentale – il diario dei tre pasti
 
-Per tre giorni, a ogni pasto, chiediti solo: ci sono circa 25 grammi di proteine in questo piatto? Non serve pesarli per sempre, serve allenare l'occhio. Due uova sono circa 12 grammi, 100 grammi di petto di pollo cotto circa 30, una scatoletta di tonno da 100 grammi circa 25, 200 grammi di lenticchie cotte circa 14. Dopo tre giorni saprai comporre i pasti a occhio, e non ci penserai più.
+Per tre giorni, a ogni pasto, chiediti solo: ci sono circa 25 grammi di proteine in questo piatto? Non serve pesarli per sempre, serve allenare l'occhio. Due uova sono circa 12 grammi, 100 grammi di petto di pollo cotto circa 30, una scatoletta di tonno da 100 grammi circa 25, 200 grammi di lenticchie cotte circa 15, oppure 150 grammi di tofu, oltre 15 grammi di proteine, o 150 di ricotta. Dopo tre giorni saprai comporre i pasti a occhio, e non ci penserai più.
 
 ### Cosa evitare questa settimana
 
@@ -609,15 +592,15 @@ Tre, glicemia e sazietà. Il gel rallenta l'assorbimento degli zuccheri e attenu
 
 ## Cosa dice e non dice la ricerca
 
-Dice: con acqua adeguata può migliorare la regolarità, migliorare la forma delle feci in chi ha l'intestino irritabile, ridurre l'LDL del 5-10% in alcuni studi con 7-10 grammi al giorno per 6-8 settimane dentro una dieta equilibrata, e attenuare la glicemia a digiuno in persone con diabete tipo 2 come aggiunta alla terapia, non da sola.
+Dice: il consumo di psillio con acqua adeguata può migliorare la regolarità intestinale, ammorbidire le feci dure e migliorarne la consistenza; può ridurre l'LDL anche del 5-10%, con un trattamento in un paio di mesi, abbinato a una dieta equilibrata; e può attenuare la glicemia a digiuno, non tralasciando mai la terapia in atto.
 
-Non dice: che fa dimagrire da solo, che sgonfia in 2 giorni, che sostituisce i farmaci. E non dice che tutti devono prenderlo.
+Non dice: che fa dimagrire da solo, che sgonfia la pancia in due giorni, che sostituisce statine o farmaci per il diabete, e che va bene per tutti.
 
 ## Sicurezza: acqua e farmaci, le due regole
 
-Prima regola, l'acqua. Ogni dose va con almeno un bicchiere grande d'acqua, 200-250 ml, mescolato e bevuto subito. Senza acqua lo psillio può gonfiarsi in gola e dare ostruzione: raro, ma serio. Non prenderlo se hai difficoltà a deglutire, dolore forte, nausea o vomito, occlusione nota, o allergia allo psillio. L'errore che peggiora il gonfiore è proprio questo: prenderlo secco dal cucchiaino, o con poca acqua, o partire subito con tanto.
+Prima regola, [l'acqua](/2023/01/23/la-forza-dell-acqua.html). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
 
-Seconda regola, i farmaci. Lo psillio può ridurre l'assorbimento dei farmaci se preso insieme. La regola è semplice: 2 ore prima o 2 ore dopo gli altri farmaci. Vale anche per la levotiroxina, quindi se prendi Eutirox parlane prima con il medico.
+Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento.
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Lo psillio va assunto sempre con abbondante acqua e a distanza dai farmaci. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di introdurlo.
 
@@ -627,20 +610,13 @@ Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il pa
 
 ### Azione alimentare – prima le basi, poi lo psillio
 
-Oggi a pranzo fai così: metà piatto di verdura, una parte cotta come zucchine o carote e una parte cruda come insalata o pomodori, se ti va. Aggiungi mezza tazza di ceci o lenticchie già cotti, oppure 3 cucchiai di fiocchi d'avena. Come frutta, una mela o una pera o due prugne con la buccia ben lavata. Il kiwi invece va sbucciato, la buccia non si mangia.
+Prima dell'utilizzo dello psillio, abituiamoci a non far mai mancare sulla nostra tavola verdure cotte o crude, legumi o avena, e l'acqua bevuta a sorsetti durante il pasto.
 
-Tieni un bicchiere grande d'acqua a tavola e bevi a piccoli sorsi durante il pasto, poi continua a sorsi durante il pomeriggio, non tutto insieme alla fine. Prima di valutare lo psillio, metti a posto questi tre: un bicchiere a vista da bere a sorsi, verdura in due pasti, e 15-20 minuti di camminata.
-
-Tre idee veloci da preparare oggi:
-- insalata di ceci, pomodorini e cetriolo con filo d'olio
-- insalata di lenticchie con carota e limone
-- acqua con presa di sale e limone se sudi ancora tanto in queste giornate
+Prima di aggiungere lo psillio, mettiamo regolarità a queste tre caratteristiche: l'acqua distribuita nell'arco della giornata, il movimento quotidiano – anche solo la camminata di una ventina di minuti – e la verdura nei due pasti.
 
 ### Azione comportamentale – il rituale bicchiere + bustina
 
-Se il medico ti dice che lo psillio può avere senso per te, non partire con tanto. Metti il bicchiere e la bustina vicino a dove fai colazione, con un post-it "prima acqua". E per 3 giorni annota sul telefono: come sono le feci, gonfiore da 0 a 10, sazietà dopo pranzo. I dati tuoi valgono più delle promesse.
-
-Un pensiero che sento spesso, e te lo dico da dietista: tante mi dicono "se uso una fibra in polvere ho fallito". Non è fallimento. La fibra da cibo resta la base, e lo psillio non la sostituisce. È uno strumento in più quando la vita reale rende difficile arrivare a 25-30 grammi di fibra al giorno solo da cibo. Non è una scorciatoia, è uno strumento da usare con criterio.
+Se il tuo medico ti dice che lo psillio fa per te, prova a inserirlo come routine, non come una correzione d'emergenza.
 
 ### Cosa evitare questa settimana
 
@@ -666,7 +642,7 @@ Fonte: https://dietista.it/2026/08/29/creatina-donne-perimenopausa-memoria-musco
 Data: 2026-08-29
 Argomenti: creatina, perimenopausa, memoria, massa magra, integrazione, proteine
 
-Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata, e te la racconto come la spiego in ambulatorio.
+Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata.
 
 > Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html) e di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
 
@@ -682,9 +658,9 @@ In cervello, avere una riserva rapida aiuta quando sei sotto sforzo prolungato o
 
 ## Massa magra dopo i 40: cosa cambia davvero
 
-La creatina nel muscolo aumenta leggermente le riserve di fosfocreatina, quindi ti aiuta a tenere qualche ripetizione in più prima di affaticarti, e a richiamare acqua dentro la cellula, che è un segnale anabolico blando. Tradotto per noi: se fai 2-3 volte a settimana 15-20 minuti di forza leggera – elastico per gambe, rematore con bottiglie, squat al muro, ponte glutei – la creatina può aiutarti a mantenere forza e massa magra meglio che solo camminata. Senza stimolo, da sola, non costruisce muscolo.
+La creatina nel muscolo aumenta leggermente le riserve di fosfocreatina, quindi ti aiuta a tenere qualche ripetizione in più prima di affaticarti, e a richiamare acqua dentro la cellula, che è un segnale anabolico blando. Tradotto per noi: se fai 2-3 volte a settimana 15-20 minuti di forza leggera – elastico per gambe, rematore, squat al muro, ponte glutei – la creatina può aiutarti a mantenere forza e massa magra meglio che solo camminata. Senza stimolo, da sola, non costruisce muscolo.
 
-E qui il punto veneto: tante donne 45+ camminano tanto, ma non fanno mai forza. Camminare è prezioso, ma per tenere tono dopo 40 serve anche spinta e tirata.
+E qui il punto: da noi, tante donne dopo i 45 anni camminano tanto, ma non fanno mai sforzo importante. Camminare è prezioso, ma per tenere tono muscolare dopo i 40 anni serve anche spinta e sforzo.
 
 ## Cosa dice e non dice la ricerca
 
@@ -694,12 +670,7 @@ Dice: sicurezza buona a 3-5g/die in adulti sani che bevono e non hanno problemi 
 
 ### Azione alimentare – proteine distribuite
 
-Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. Distribuire proteine – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a 1,2-1,5 litri nel giorno, più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
-
-Tre idee veloci con 30 gradi:
-- yogurt greco con pesche e 4 mandorle
-- insalata di ceci, pomodorini, cetriolo e mais
-- acqua con presa di sale e limone se sudi tanto
+Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine](/2026/09/27/proteine-dopo-i-50-anni.html) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
 
 ### Azione comportamentale – 8 minuti forza leggera + sonno
 
@@ -758,29 +729,19 @@ Il metabolismo, che è quanto spendi per vivere + digerire + muoverti, non si sp
 
 Non è una dieta, è idratazione + fibra con quello che la stagione già ti dà.
 
-Stasera prepara la ciotola Piave fresca: pomodori a cubetti e cetrioli a rondelle, mais bollito 2 minuti e raffreddato, una manciata di ceci già cotti, filo d'olio. A fianco una pesca o due fette di melone. Acqua, potassio, fresco. Domani mattina lascia una bottiglietta d'acqua in frigo con due fette di cetriolo, così quando rientri dalla passeggiata è già pronta.
-
-Tre idee venete veloci per pranzo con 30 gradi:
-- insalata estiva ceci, pomodorini, cetriolo e mais
-- ceci e pomodorini con cetriolo e basilico
-- panzanella veloce con pane, pomodoro cuore di bue e cetriolo
-
-### Idra: bottiglia 1L vicina, acqua con presa di sale e limone se sudi
-
-Se sudi tanto o cammini nelle finestre fresche, aggiungi un pizzico di sale e qualche goccia di limone. Non è una formula magica, è reintegro semplice.
+Stasera prepara la ciotola Piave fresca: pomodori a cubetti e cetrioli a rondelle, mais bollito 2 minuti e raffreddato, filo d'olio. A fianco una pesca o due fette di melone. Acqua, potassio, fresco. Domani mattina lascia una bottiglietta d'acqua in frigo con due fette di cetriolo, così quando rientri dalla passeggiata è già pronta.
 
 ### Azione comportamentale – due finestre fresche, non un voto
 
 Apri il telefono e scrivi nero su bianco due finestre fresche per muoverti, non un obiettivo di passi. Esempio mio per agosto: 7:40-7:50 camminata lenta sull'argine, senza cuffie, solo per guardare il fiume. E 20:10-20:20 giro del quartiere all'ombra. Solo 10+10.
 
-E aggiungi una frase gentile verso di te da dire quando non chiudi l'anello: "Oggi ho scelto fresco, non pigrizia. Il mio corpo si adatta al caldo e io lo ascolto". Sembra piccolo, ma smonta il perfezionismo dei 10.000 passi.
+Sembra poco, ma smonta il perfezionismo dei 10.000 passi.
 
 ### Cosa evitare questa settimana
 
 - Camminare tra le 12 e le 17 per "recuperare i passi" – ti surriscaldi e poi stai ferma due giorni
 - Togliere pane o pasta la sera per compensare – ti togli energia proprio quando dormi poco per l'afa e il giorno dopo sei più nervosa e con mal di testa
 - Pensare che ti serva eliminare per sempre un cibo o comprare qualcosa di miracoloso per sbloccarti
-- Pesarti ogni giorno con caldo e ritenzione
 
 ---
 
@@ -798,29 +759,23 @@ Fonte: https://dietista.it/2026/08/14/ferragosto-senza-pensieri.html
 Data: 2026-08-14
 Argomenti: Ferragosto, estate, convivialità, stagionalità, idratazione
 
-È la settimana di Ferragosto, quella dove tra mare, pranzi fuori e famiglia, la testa inizia a fare i conti prima del corpo.
+**"Dottoressa, arriva Ferragosto, ho paura di gonfiarmi tra grigliate e aperitivo, come mi organizzo senza rovinarmi?"**
 
-**"Dottoressa, arriva Ferragosto e ho già ansia di rovinare tutto, come faccio a godermelo senza sensi di colpa?"**
-
-Domanda arrivata ieri. Se te la sei detta anche tu guardando il calendario, fermati un secondo. Non è debolezza. È normale volere stare bene con gli altri senza sentirsi sotto esame.
+Messaggio arrivato ieri. Ti dico subito: è normale avere paura. Ferragosto in Veneto è molto caldo, è un caldo che non molla, poi ci sono le lunghe tavolate, gli spritz che girano e in più ti vedi in costume, ti senti gonfia e pensi: devo essere brava. Io sono qui per togliere un po' di pressione e non aggiungere regole.
 
 > Collegato: la scorsa settimana parlavo di [gelato la sera con 36 gradi](/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e prima di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e di [pranzo bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo d'estate: caldo, fame che cambia, bisogno di leggerezza.
 
 ## 1. Perché a Ferragosto ci sentiamo sotto esame
 
-Ferragosto non è un pranzo normale. È un simbolo. Famiglia allargata, mare o griglia, ore a tavola. Se tutto l'anno hai cercato di mangiare con attenzione, quel giorno sembra un giudizio. Il corpo in più è affaticato: 31-33 gradi, sonno spezzato, meno routine.
+Con 35-37 gradi perdi acqua e sodio anche da ferma. Se bevi solo acqua liscia, o solo caffè freddo, o magari qualche alcolico la sera, butti acqua dentro ma non reintegri sale e perciò trattieni. Aggiungi il sonno spezzato per il caldo, il cortisolo che sale, l'intestino un po' più lento perché magari mangiamo fuori orario e meno fibre: il risultato la mattina è che ci sentiamo più gonfie, le caviglie segnate, la pancia tesa. E non è grasso: è ritenzione, più caldo e più stanchezza.
 
-Il cervello allora fa due cose: anticipa "mi abbufferò" e propone controllo rigido, oppure ti dice "ormai vale tutto". Entrambe aumentano tensione e tolgono gusto. Quando ti siedi già in allerta, mangi più in fretta, assapori meno, e ti alzi stanca.
+E da farmacista ti dico: attenzione ai drenanti miracolosi che si vendono su internet. Con 37 gradi, questi drenanti miracolosi e senza sali non servono a idratare, assolutamente. L'idratazione vera è l'acqua più una quota di sali, tipo la nostra borraccia Piave: acqua, limone strizzato dentro o lime, un pizzico di sale e una foglietta di menta se ti va. È più fisiologica di tante bevande colorate.
 
-Consigli, non regole. Ferragosto funziona meglio così.
+## 2. La testa: aspettative sociali e perfezionismo estivo
 
-## 2. La testa: serenità e convivialità prima del piatto
+Ferragosto porta delle aspettative sociali: devo stare leggera, non devo sembrare quella che mangia troppo. E poi: torno a dieta. Il perfezionismo estivo ti fa saltare il pranzo per compensare la sera, e arrivi assetata e affamata, mangi veloce, bevi qualcosa di freddo e di gassato, e allora sì, il gonfiore torna alle stelle.
 
-Nei miei incontri vedo lo stesso schema ad agosto. "Devo essere perfetta, poi cedo, poi mi sento in colpa". Il perfezionismo estivo rende il cibo un voto.
-
-Ferragosto invece ti chiede altro: serenità e convivialità. Parole d'ordine dell'episodio di oggi. Serenità è darti il permesso di stare lì, non di contare. Convivialità è guardare chi hai davanti, non solo cosa hai nel piatto. Quando sposti attenzione da "quanto ho mangiato" a "come sono stata a tavola", il corpo si rilassa e le scelte diventano più semplici.
-
-Non è lassismo. È strategia gentile che dura anche il 16 agosto.
+E questo è il senso di colpa di Ferragosto, che poi ti dura fino al lunedì.
 
 ---
 
@@ -828,28 +783,22 @@ Non è lassismo. È strategia gentile che dura anche il 16 agosto.
 
 ### Azione alimentare – piatto fresco pronto dal mattino
 
-Non partire a digiuno "per tenerti leggera". Metti in frigo qualcosa di salato, freddo, già pronto.
+Al mattino apri il frigo e fai un piatto freddo: i soliti pomodorini, cetrioli, legumi, un po' di stracchino, un filo d'olio. In dieci minuti fai questo. Questo piccolo piatto lo porti dove vai, oppure lo mangi prima se la grigliata è a cena. Non arrivare vuota.
 
-Uno: insalata estiva di ceci, pomodorini, cetriolo, mais, basilico, olio evo e limone. Tieni in borsa frigo se vai fuori.
+Poi l'idratazione: la borraccia Piave lì vicino, e sorseggia fino alle 18. E se fai un aperitivo, facciamo la regola 1 a 1: uno spritz, un bicchiere d'acqua.
 
-Due: panzanella veneta veloce. Pane raffermo, pomodoro cuore di bue, cetriolo, basilico, sale, olio. 10 min, poi riposa.
+### Azione comportamentale – rituale anticaldo serale
 
-Tre: acqua con presa di sale e limone. Bottiglia 1L vicina sempre. Se sudi, se cammini, se stai al sole.
+La sera, un rituale anticaldo: doccia tiepida, piedi in acqua fresca per un paio di minuti, stanza un po' in penombra, via il telefono per una mezz'ora prima di dormire.
 
-Griglia la sera? Parti con verdura e pane, poi carne o pesce, poi se c'è dolceetta una porzione seduta, senza nasconderti.
-
-### Azione comportamentale – rituale dei 5 minuti prima
-
-Prima di sederti a tavola per il pranzo grande: bicchiere d'acqua fresca, 3 respiri, guardati intorno. Chiediti: cosa mi rende questo pranzo bello oltre al cibo? Una persona, un posto, una risata prevista.
-
-Durante: prima forchettata lenta, posata giù, parla. A metà piatto pausa reale. Se sei sazia e vuoi fermarti, puoi. Se vuoi finire perché è buono, puoi anche.
+Se ti svegli per il caldo, non andare al freezer a cercare cose dolci o fresche: fai due bei sorsi di borraccia, tre respiri lenti e riaddormentati. Dormi bene, così domani sicuramente sarai meno gonfia.
 
 ### Cosa evitare a Ferragosto
 
-- Saltare colazione e pranzo "per compensare"
-- Pesarti il 14 e il 16 con caldo e ritenzione
-- Mangiare in piedi di corsa prima della festa "per non esagerare dopo"
-- Frasi tipo "da domani digiuno" che trasformano un giorno bello in punizione
+- Non mangiare niente fino a sera
+- Diuretici fai da te
+- Non bere per non fare pipì
+- Pesarci il 16 agosto: niente bilancia fino al 18, te lo dico da dietista
 
 ---
 
@@ -883,8 +832,6 @@ Sudare non è dimagrire, è perdere acqua. Se non reintegri salato e liquidi, la
 
 In estate parte un perfezionismo silenzioso. Fa caldo, ti senti gonfia, vestiti leggeri, ti dici: stringo, mangio meno. Salti pranzo "tanto fa caldo". Poi sera, stanchezza, cedi. Scatta "ho rovinato tutto". Quella frase è più dannosa del gelato stesso. Trasforma un bisogno fisiologico in fallimento morale. Mangio più in fretta, in piedi, di nascosto, perché tanto ormai.
 
-Lo vedo ogni agosto con le mie pazienti. Si interrompe.
-
 ---
 
 ## Cosa fare oggi, in meno di due minuti
@@ -896,8 +843,6 @@ Anche senza fame: piatto fresco masticabile con sale, proteine, grassi buoni.
 Uno: panzanella veneta veloce. Pane raffermo, pomodoro cuore di bue, cetriolo, basilico, olio evo, sale. 10 min in frigo.
 
 Due: yogurt greco intero, pesche gialle a cubetti, 4 mandorle, pizzico di sale e limone. 2 min.
-
-Tre: piadina fredda arrotolata. Stracchino o primo sale, rucola, pomodoro.
 
 Idratazione: bottiglia 1L vicino sempre, acqua con presa di sale e limone se sudi tanto. Non aspettare sete.
 
@@ -911,10 +856,10 @@ Trucco pratico: non tenere vaschetta da 1 kg "per famiglia" se sai che sera sei 
 
 ### Cosa evitare ad agosto
 
-- Vaschetta gigante solitaria davanti TV
-- Saltare pranzo per compensare sera prima
-- Pesarti con 36 gradi e ritenzione
-- Dirti "da lunedì stringo"
+- Saltare il pranzo per compensare la sera prima: peggiora la fame nervosa, il sonno e anche il gonfiore
+- Sostituire i pasti con frutta e ghiaccioli: la frutta sì, siamo ad agosto, ma da sola non regge, ti serve il salato e le proteine
+- Pesarti ad agosto con afa e ritenzione: il numero in questi giorni misura l'acqua, non te
+- Detox, beveroni, "devo eliminare"
 
 ---
 
@@ -940,15 +885,9 @@ Argomenti: carboidrati, estate, falsi miti, sonno, idratazione
 
 ## 1. Perché togliere i carboidrati la sera ti stanca col caldo — glicogeno e sali
 
-I carboidrati complessi la sera riempiono le scorte epatiche. Un grammo di glicogeno trattiene circa tre grammi d'acqua, con sodio e potassio.
+I carboidrati complessi, pane e pasta, la sera riempiono le scorte epatiche di questo glicogeno. Un grammo di glicogeno trattiene circa tre grammi d'acqua, con sodio e potassio.
 
-Togli pasta e pane la sera: in 24-48 ore svuoti, perdi acqua, perdi sali. In estate perdi già sali col sudore. Meno volume circolante, pressione più bassa, cervello meno perfuso: mal di testa, stanchezza, "testa vuota" alle 17.
-
-Da farmacista aggiungo un dato pratico: con caldo intenso, 35-37°, la perdita di sodio può arrivare facilmente a 1-2 grammi al giorno solo col sudore, senza sport. Se la sera non reintegrai con un pasto completo, la mattina riparti in debito.
-
-L'errore che peggiora tutto con 35 gradi: sostituire la pasta con "niente", o solo verdure crude e un gelato veloce. Zuccheri semplici, zero fibre, zero proteine, glicemia su e giù, poi alle 22 apri la dispensa.
-
-Non è intossicazione. È ipovolemia lieve più ipoglicemia reattiva. Non è forza di volontà. È fisiologia vera, più un po' di quella cultura della dieta che ci dice "la sera i carboidrati fanno ingrassare".
+Togli pasta e pane la sera: in 24-48 ore svuoti questa riserva, perdi acqua, perdi sali. In estate li perdi già col sudore. Meno volume circolante, pressione un po' più bassa, cervello meno perfuso: mal di testa, stanchezza, sensazione di testa vuota. È semplicemente una lieve ipovolemia, cioè ci sono un po' meno liquidi. E se durante il giorno non reintegri bene carboidrati, sali e acqua, il giorno dopo parti già con il debito.
 
 ## 2. Sonno e cervello notturno — il secondo pezzo
 
@@ -956,49 +895,23 @@ Il cervello, di notte, consuma glucosio. Se la cena è "leggera" nel senso di "s
 
 È un loop: tolgo carboidrati → dormo peggio → ho più fame → mi sento in colpa → ritolgo. Non è carattere, è regolazione ormonale.
 
-E qui entra la mia parte da psicologa: la cultura della dieta ci ha insegnato "la sera i carboidrati fanno ingrassare". È un falso mito tenace. L'energia totale della giornata conta, non l'orologio. La sera, un piatto di carboidrati complessi ben costruito migliora triptofano, serotonina, sonno. Togliere per "sgonfiarsi" funziona i primi due giorni, perdi acqua, poi paghi con stanchezza, mal di testa, fame serale.
+Basta con questo falso mito che la sera i carboidrati fanno ingrassare. La sera, un piatto di carboidrati complessi ben costruito migliora la serotonina, migliora il sonno. Togliere per "sgonfiarsi" funziona i primi due giorni, perdi acqua, poi paghi con stanchezza, mal di testa, fame serale.
 
 ---
 
-## Cosa fare oggi, in meno di due minuti
+## La soluzione: una pasta fredda
 
-### Azione alimentare: pasta fredda Musile, 70 grammi
+### Azione alimentare: pasta fredda, 70 grammi
 
-Meno di due minuti, stasera, versione Musile.
+La soluzione è semplicemente una pasta fredda: **70 grammi di pasta** bastano, perché poi aggiungiamo i pomodorini, tutte le verdure che desideriamo, e un po' di proteine: tofu, tonno, mozzarella, feta greca, ceci, fagioli o un altro legume, olio d'oliva, un pizzico di sale, qualche foglia di basilico, e una piccola fetta di pane tostato se ti piace sgranocchiare.
 
-Pasta fredda estiva 70 grammi a crudo, se vuoi pasta di legumi o integrale, cotta al dente, raffreddata. Pomodorini gialli e rossi del mercato, cetriolo a cubetti, mais dolce una manciata, un cucchiaio d'olio evo veneto, sale, limone.
-
-Proteine? se hai fame vera aggiungi 40 grammi di ceci già cotti in vetro, o una scatoletta piccola di tonno al naturale.
-
-E la mia "acqua Piave": brocca in frigo, un litro d'acqua, succo di mezzo limone, un pizzico scarso di sale fino, circa mezzo grammo per litro, menta se ti va. Bevi un bicchiere grande prima di cena, un altro durante. Con questo caldo è più utile di qualunque "detox".
-
-Altre idee fresche senza fornelli per le sere più calde:
-
-### Azione comportamentale: post-it sul frigo, 20 secondi
-
-Stasera fai questo esperimento gentile. Prima di cena scrivi su un post-it: "carboidrati sera = energia domani + sonno migliore". Attaccalo sul frigo. Quando la vocina dice "tolgo", leggi.
-
-Poi mangia seduta, telefono lontano, mastica.
-
-Dopo cena, scala fame 0-10, energia 0-10, e domani mattina come ti sei svegliata. Tre numeri, 20 secondi. Dopo tre sere guarda il pattern. Spesso la pasta serale fa salire sonno e energia, non la pancia.
-
-Se hai bimbi, coinvogli: "quale colore oggi? pomodorino rosso o mais giallo?" — toglie il senso di privazione, aggiunge gioco. È il ponte con [l'episodio sui pranzi bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
-
-## Cosa eviterei
-
-Tre cose, nette.
-
-**Uno: digiuni serali a luglio con ondata 37-38°.** Cena solo frutta o gelato, "acqua e limone" senza sali con caldo forte: rischi crampi, mal di testa, svenimento leggero in bici.
-
-**Due: pesarti ogni mattina dopo aver reintrodotto i carboidrati.** Con caldo più carboidrati rivedi 400-700 grammi di acqua, è glicogeno che torna, non grasso.
-
-**Tre: trasformare "pasta la sera" in nuova regola rigida.** Se una sera è leggera, è leggera. Una sera senza carboidrati non rovina nulla. Sei settimane senza, con 35 gradi, ti lasciano stanca. La differenza è la frequenza, non il singolo pasto.
+E poi prepariamo una bella brocca di acqua fresca, con mezzo limone spremuto dentro, un pizzico di sale, una foglietta di menta: un bel bicchierone prima di cena, un altro mentre ceniamo.
 
 ---
 
 *È un'informazione generale, per il tuo caso personale, allergie, intolleranze, terapie in corso, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
 
-Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare mal di testa e stanchezza. Reintrodurre 60-80 grammi di carboidrati complessi la sera, con acqua e un pizzico di sale, spesso sistema in 48 ore sonno, energia, mal di testa.**
+Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare mal di testa e stanchezza. La soluzione è una pasta fredda, 70 grammi di pasta, con verdure, proteine, olio e un pizzico di sale.**
 
 Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con questo caldo?
 
@@ -1014,11 +927,11 @@ Fonte: https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html
 Data: 2026-07-24
 Argomenti: bambini, pranzo, estate, meal prep, legumi
 
+Oggi approfondisco l'argomento del mio ultimo post su Instagram. Tutto nasce da una telefonata che ho ricevuto.
+
 **"Dottoressa, con i bimbi a casa da scuola sono sempre di corsa tra lavoro e piscina, a pranzo finiamo con piadine, gelato e panini al volo. Come organizzo qualcosa di fresco e veloce senza impazzire?"**
 
-Mamma, due bimbi, lavoro part-time, luglio pieno.
-
-La prima cosa che ti dico: ti capisco. Davvero. Luglio in Veneto, agende piene, spesa fatta alle 19:30 con i bimbi stanchi. **Non è disorganizzazione. È sovraccarico estivo.** Non sei una cattiva mamma. Sei stanca, e stai facendo del tuo meglio con le risorse che hai oggi.
+La prima cosa che ti dico: ti capisco. Davvero. **Non è disorganizzazione. È un sovraccarico di impegni estivi.** È normale che il pranzo diventi quello che c'è, quello che c'è in frigo. Sei stanca, e stai facendo del tuo meglio con le risorse che hai oggi.
 
 > Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
 
@@ -1028,55 +941,29 @@ Piadina bianca + gelato: carboidrati rapidi, pochi grassi buoni, quasi zero prot
 
 Non serve eliminare la piadina. Serve aggiungere proteine e fibre, e abbassare il carico glicemico. Un legume freddo fa esattamente questo: proteine vegetali, fibre, sazietà lunga, niente fornelli.
 
-## 2. Fatica decisionale estiva — perché scegli la cosa più facile
+## 2. La soluzione: non decidere all'ultimo momento
 
-Secondo meccanismo: **fatica decisionale.** Luglio con i bimbi a casa moltiplica le decisioni: orari, piscina, lavoro, spesa. Arrivata a mezzogiorno il cervello ha finito la benzina decisionale. Scegli la cosa più facile: piadina, panino, gelato. Non è pigrizia. È economia cognitiva.
-
-Soluzione: togli la decisione dal pranzo. **Pre-decidi UNA volta sola: il salva-pranzo.** Sempre uguale nella struttura, variabile nei colori. Legume + verdura cruda di stagione + condimento buono.
+La soluzione è **non dover decidere all'ultimo momento che cosa mangiare a pranzo, ma prepararsi un po' prima: il salva-pranzo.** La struttura nutrizionale del piatto sarà sempre quella, ma possiamo variare i colori, la qualità. Legume + verdura di stagione + olio d'oliva, un pizzico di sale, fettine di pane tostate — meglio, sono molto più digeribili.
 
 ---
 
 ## Cosa fare oggi, in meno di due minuti
 
-### Azione alimentare: salva-pranzo Veneto luglio
+### Azione alimentare: il salva-pranzo
 
-Prendi una vaschetta grande. Ceci già cotti in vetro, scolali, sciacquali. Una manciata abbondante a testa. Pomodorini veneti, quelli tondi piccoli, dolci adesso a luglio: tagliali a metà. Cetriolo a cubetti. Se hai mais cotto, un cucchiaio per i bimbi, dà dolcezza. Olio extravergine, limone spremuto, sale. Mescoli.
+Sono sufficienti due minuti. Prendi una vaschetta grande. Ceci già cotti in vetro, scolali, sciacquali. Una manciata abbondante a testa. Pomodorini, quelli nostri tondi piccolini, dolci adesso a luglio: tagliali a metà. Cetriolo a cubetti, carote. Se hai mais cotto, un cucchiaio per i bimbi, dà dolcezza. Olio extravergine, limone spremuto, sale. Mescoli, pane tostato a fianco, per masticare qualcosa di croccante.
 
-**Zero fornelli. Dieci minuti. Tavolo apparecchiato.**
-
-Varianti bimbi-friendly, stessa base:
-
-Spesa utile Veneto luglio: ceci e fagioli in vetro, pomodorini, cetrioli, mais, limoni, pane integrale da freezer. Costa meno delle piadine tutti i giorni, e ti salva 5 decisioni a settimana.
-
-### Azione comportamentale: togli il senso di colpa, un minuto stasera
-
-Il senso di colpa a pranzo da dove viene? Dall’idea “dovrei fare meglio, una mamma brava cucina”. Ma **“meglio” a luglio non è il pranzo perfetto Instagram. È il pranzo possibile, nutriente, sereno.**
-
-Se ogni giorno ti giudichi, il cibo diventa ansia. E i bimbi lo sentono.
-
-Un minuto stasera: apri il frigo. Metti in prima fila, altezza occhi, tre salva-pranzo: legumi cotti, verdura già lavata, limone. Dietro, sposta le piadine: **due di emergenza in freezer, non dieci in dispensa.**
-
-E una frase da dirti, ad alta voce se serve: *“Oggi ho nutrito la mia famiglia in 10 minuti, con cibo vero. È abbastanza. È buono.”* Perché lo è.
-
-## Cosa eviterei
-
-Tre cose. **Uno: comprare piadine “per emergenza” e usarle tutti i giorni per pigrizia decisionale.** Tienine due in freezer. L’emergenza vera esiste. La routine no.
-
-**Due: trasformare il salva-pranzo in religione.** Se un giorno è piadina, è piadina. Una piadina non rovina nulla. Dieci piadine di fila, senza proteine, ti lasciano stanca.
-
-**Tre: imporre i ceci interi a bimbi sotto i 4 anni senza adattare consistenza.** Schiaccia grossolanamente, aggiungi mais, olio. Scelta guidata, non imposizione: “quale colore mettiamo oggi, rosso pomodoro o verde cetriolo?”
-
-> Domanda frequente che ricevo: “I miei bimbi non mangiano i ceci.” Prova la versione schiacciata + mais, oppure parti da fagioli cannellini o lenticchie rosse. Coinvolgi i bimbi nella preparazione — funziona meglio di qualunque “devi mangiare”.
+**Zero fornelli. Due minuti.**
 
 ---
 
 *È un’informazione generale, per il tuo caso personale, allergie, intolleranze, bimbi sotto i 3 anni, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
 
-Allora, ricapitolando: **pranzo bimbi a casa, luglio, 10 minuti. Legume freddo + verdura di stagione + olio e limone. Togli la decisione dal mezzogiorno, prepara il salva-pranzo la sera prima in un minuto. E togli il senso di colpa: nutrirli serenamente è già nutrirli bene.**
+Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdura di stagione + olio e limone. Non decidere all’ultimo momento: preparati un po’ prima con il salva-pranzo.**
 
 Anche a te capita il pranzo salva-giornata? Qual è il tuo salva-pranzo veloce con i bimbi a casa? Scrivimelo nei commenti, leggo tutto, rispondo.
 
-E se ti ritrovi in questa descrizione, scrivimi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Costruiamo insieme il tuo pranzo in 10 minuti, sostenibile per tutta l’estate, per te e per i tuoi bimbi.
+E se ti ritrovi in questa descrizione, scrivimi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Costruiamo insieme il tuo pranzo in due minuti, sostenibile per tutta l’estate, per te e per i tuoi bimbi.
 
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buon pranzo fresco.
 
@@ -1098,13 +985,13 @@ Succedono tre cose, tutte insieme.
 
 ## 1. Disidratazione estiva: confondi sete con fame
 
-**La disidratazione estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
+**La [disidratazione](/2023/01/23/la-forza-dell-acqua.html) estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
 
 > Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”](/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html) — sonno e fame sono collegati, soprattutto d’estate.
 
 ## 2. Sonno spezzato: grelina su, leptina giù
 
-**Il sonno spezzato altera grelina e leptina.** Con le notti calde e la camera che non si rinfresca, ti svegli, ti rigiri, dormi 5 ore spezzate. La grelina, che stimola la fame, sale del 15-20%, e la leptina, che dà sazietà, scende. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
+**Il sonno spezzato altera grelina e leptina.** Con le notti calde e la camera che non si rinfresca, ti svegli, ti rigiri, dormi delle ore spezzettate. La grelina, che stimola la fame, può salire anche del 20%, e la leptina, che dà sazietà, tende a scendere. Risultato: il giorno dopo hai più fame, voglia di zuccheri rapidi, e la sera il controllo è più basso. **Non è carattere. È endocrinologia di base.**
 
 ## 3. Cervello stanco: la corteccia prefrontale rallenta
 
@@ -1120,13 +1007,11 @@ E allora cosa facciamo, concretamente, stasera?
 
 Alle 21 circa: primo, **idratazione intelligente**. Un bicchiere grande, 350-400 ml, acqua fresca, non gelata, con un pizzico di sale fino e qualche goccia di limone. Reintegra sali, spegne la sete scambiata per fame. Aspetta dieci minuti.
 
-Poi, se senti ancora bisogno, prepara la **ciotola estiva** che uso tantissimo a luglio: **150 grammi di yogurt greco intero, fresco di frigo. Una pesca gialla veneta, o metà melone, a cubetti piccoli. Quattro mandorle tritate al coltello. Se ti piace, scorza di limone.** È fredda, cremosa, dolce al punto giusto. Hai proteine che saziano, grassi buoni, fibra, acqua dalla frutta. Niente picco glicemico, niente sensi di colpa alle 23:30.
-
-Se hai cenato leggerissimo perché "con caldo non ho fame", aggiungi due gallette di mais con un cucchiaino di crema di mandorle. Non è "sgarro", è completare la giornata.
+Poi, se senti ancora bisogno, prepara la **ciotola estiva** che uso tantissimo a luglio: **150 grammi di yogurt greco, fresco di frigo. Una bella pesca gialla, o una bella fettina di melone, a cubetti piccolini. Quattro mandorle tritate al coltello. Se ti piace, una scorzettina di limone.** È freddo, cremoso, dolce al punto giusto. Hai proteine che saziano, grassi buoni, fibra, acqua dalla frutta. Niente picco glicemico, niente sensi di colpa poi alla sera tardi.
 
 ### Azione comportamentale: 3 micro-gesti serali
 
-Tre micro-gesti. **Uno:** luci calde e basse dalle 21:30. Il telefono in modalità notte, luminosità giù, notifiche mute. **Due:** camera il più fresca possibile, 24 gradi se hai il condizionatore, altrimenti ventilatore che muove aria, lenzuola di cotone. **Tre:** rituale di chiusura di dieci minuti. Siediti, bicchiere d’acqua in mano, e chiediti: "oggi cosa mi ha stressata? cosa posso lasciare fuori dalla camera?" Scrivere due righe su un foglietto aiuta la testa a mollare.
+Tre micro-gesti. **Uno:** luci calde e basse dalle 21:30. Il telefono in modalità notte, luminosità giù, notifiche mute, così il nostro cervello capisce che sta arrivando il sonno. **Due:** camera il più fresca possibile, intorno ai 24-25 gradi se hai il condizionatore, altrimenti ventilare, lenzuola di cotone e niente pigiama sintetico. **Tre:** qualche minuto di meditazione, in modo da lasciare le cose stressanti fuori dalla camera da letto.
 
 Se alle 23 sei ancora sveglia e hai fame, ripeti: acqua + tre cucchiai di yogurt. **Senza commenti interiori cattivi. Nutrirsi non è fallire.**
 
@@ -1153,8 +1038,6 @@ Io sono Mara, ci sentiamo la prossima settimana con una nuova domanda dal campo.
 Fonte: https://dietista.it/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html
 Data: 2024-03-24
 Argomenti: microbiota, obesità, peso, fibre, probiotici
-
-Quinta puntata di “… e la Pancia non c’è più!”. Oggi rispondiamo a una domanda che mi fate spesso in studio a Musile di Piave: **il microbiota può farci ingrassare? E perché, anche mangiando “bene”, il peso non scende?**
 
 > Se ti sei persa la quarta parte: [FODMAP, additivi e metalli pesanti: come difendere la pancia](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — recuperala, è la base su leaky gut e disbiosi.
 
@@ -1264,7 +1147,7 @@ Quest'ultimo è un enzima prodotto dai batteri, usato per migliorare la consiste
 Terminiamo ora con un argomento più leggero, i FODMAP.<br>
 I FODMAP sono alimenti che contengono zuccheri come fruttosio, lattosio e alcuni dolcificanti che normalmente sono fermentati nell'intestino sano dal microbiota batterico.
 
-**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, cavolo, carciofi, legumi, eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
+**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, [cavolo, carciofi, legumi](/2026/12/09/cavoli-verze-legumi-gonfiore-inverno.html), eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
 
 Andiamo ora alle conclusioni.<br>
 In sintesi: **non colpevolizziamo solo gli alimenti, questo o quello mi gonfia la pancia, ed eliminarlo, ma partire dalla qualità del cibo.**
@@ -1383,7 +1266,7 @@ Volevo così ripetervi quanto sia riduttivo dire, questo o quel cibo, mi gonfia 
 
 È proprio di queste tre cause — alimentazione, farmaci e stress — che parlo in dettaglio nella [terza parte: cause del gonfiore di pancia](/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html).
 
-## Resilienza del microbiota: quando serve il probiotico
+## Resilienza del microbiota
 
 Si dice allora che **il nostro Microbiota è resiliente**, parola ereditata dall’ambito psicologico, e cioè la capacità di recuperare il suo profilo funzionale sano dopo un insulto. Elencheremo questi insulti che portano allo squilibrio o _disbiosi_.
 
@@ -1393,7 +1276,7 @@ Quando il microbiota non è sufficientemente resiliente — dopo antibiotici, st
 
 ---
 
-Ti riconosci? Pancia gonfia dopo i pasti, alternanza intestinale, umore ballerino, frequenti candidosi o cistiti? Non è “normale”, è disbiosi da indagare.
+Ti riconosci? Pancia gonfia dopo i pasti? Non è un segnale da ignorare: è da indagare.
 
 E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto hai la pancia gonfia e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un percorso su microbiota, alimentazione e probiotici mirati.
 
@@ -1463,7 +1346,7 @@ Siamo costituiti da più del 50% d’acqua. Ci serve per regolare la temperatura
 
 Non l’età anagrafica sulla carta d’identità. L’età che il tuo corpo sente davvero, dentro. Quanto sei “vecchia” a livello cellulare.
 
-Bere poco, anche poco, accelera quel contatore. E con l’invecchiamento accelerato aumenta il rischio delle malattie croniche più diffuse: ipertensione, insufficienza cardiaca, diabete tipo 2, malattie polmonari croniche, demenza. Io, in questo elenco, penso subito a mio padre, e a quanto fa male non ritrovarsi più nella propria quotidianità. Ecco perché oggi ne parliamo: **l’acqua, se assunta a sufficienza, può incidere sulla longevità.**
+Bere poco, anche poco, accelera quel contatore. E con l’invecchiamento accelerato aumenta il rischio delle malattie croniche più diffuse: ipertensione, insufficienza cardiaca, diabete, malattie polmonari croniche, demenza. Io, in questo elenco, penso subito a mio padre, e a quanto fa male non ritrovarsi più nella propria quotidianità. Ecco perché oggi ne parliamo: **l’acqua, se assunta a sufficienza, può incidere sulla longevità.**
 
 ## Ipoidratazione subclinica: lo studio su 16.000 persone
 
@@ -1475,7 +1358,7 @@ Questa conservazione fa alzare il sodio sierico, senza però superare i limiti d
 
 Risultato: quando il sodio nel sangue è nella parte alta del range di riferimento, anche restando “normale”, in una persona di mezza età predice un invecchiamento biologico più rapido, e un aumento del carico di malattie croniche tipiche dell’età avanzata. **Praticamente: l’ipoidratazione subclinica ci fa invecchiare più velocemente.**
 
-I numeri sono chiari: **se beviamo poco acceleriamo l’invecchiamento, con circa il 40% in più di rischio di sviluppare le malattie croniche legate all’età.** Mantenere uno stato di idratazione ottimale rallenta il processo, rallenta l’età biologica, e allontana le patologie degenerative che la accompagnano.
+I numeri sono chiari: **se beviamo poco acceleriamo l’invecchiamento, con almeno il 40% in più di rischio di sviluppare le malattie croniche legate all’età.** Mantenere uno stato di idratazione ottimale rallenta il processo, rallenta l’età biologica, e allontana le patologie degenerative che la accompagnano.
 
 Nello studio è stata anche identificata una soglia di sodio serico, rilevabile con le analisi del sangue di routine, utile per identificare persone a rischio che meritano una valutazione clinica più approfondita.
 
@@ -1487,7 +1370,7 @@ L’acqua arriva anche dagli alimenti: frutta, verdura, zuppe, centrifugati, per
 
 Per questo, quando parlo di quantità, parto da un minimo di sicurezza, incrementabile: **bevi almeno 1 litro d’acqua al giorno.** Sono circa 4-5 bicchieri distribuiti nella giornata, a sorsetti.
 
-Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E d’estate, con il caldo di Musile di Piave, aumenta: sudiamo anche ferme, e la sete confusa dal caldo è una delle cause di [fame serale e disidratazione estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E quando il caldo confonde sete e fame, ne parlo anche in [fame serale e disidratazione estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
 
 Il primo segnale che stai andando nella direzione giusta? Il colore delle urine: più chiare, più diluite. È il tuo feedback immediato.
 
@@ -1557,9 +1440,9 @@ Così come il sonno e il buio, _la luce è fonte di vita che regola i nostri rit
 
 Cerchiamo ora di mettere ordine alle cose. La serotonina è il precursore, cioè quella che servirà a costruire, la **melatonina**. Ecco l’ormone che regola il ritmo sonno veglia. Perciò siamo tra virgolette programmati per vivere alla luce del sole di giorno e la notte, tecnicamente, a dormire. [Gli studi](https://doi.org/10.1080/07420528.2018.1527773) ci confermano che **l’esposizione alla luce solare al mattino ci permette una maggiore produzione di melatonina la sera, facilitando così l’addormentamento e migliorando anche la qualità del sonno.**
 
-## Come il sonno regola fame nervosa e peso
+## Come il sonno regola la fame nervosa
 
-Sembra proprio che questi due ormoni si rincorrano, perché la nostra attività di giorno condizionerà la qualità del nostro sonno, che a sua volta regolerà l'asticella del nostro stress e la qualità del nostro appetito. Si, avete sentito bene, la qualità del nostro appetito e della nostra eventuale [fame serale](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Sembra proprio che questi due ormoni si rincorrano, perché la nostra attività di giorno condizionerà la qualità del nostro sonno, che a sua volta regolerà l'asticella del nostro stress e la qualità del nostro appetito. Si, avete sentito bene, la qualità del nostro appetito e della nostra eventuale [fame nervosa](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
 
 _Quindi regolando il sonno, il risultato è anche quello di regolare la produzione di serotonina, renderla sufficiente a controllare il nostro appetito e/o la nostra fame nervosa._ Ecco di nuovo **il cerchio che si chiude, il sonno che può controllare la nostra alimentazione.**
 

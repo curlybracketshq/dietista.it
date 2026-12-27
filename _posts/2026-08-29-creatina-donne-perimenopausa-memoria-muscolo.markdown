@@ -11,19 +11,15 @@ keywords: "creatina donne, perimenopausa, memoria, nebbia mentale, massa magra, 
 tags: [creatina, perimenopausa, memoria, massa magra, integrazione, proteine]
 last_modified_at: 2026-08-29
 recipes:
-  - yogurt-pesche-mandorle
   - insalata-ceci-pomodorini-cetriolo
-  - acqua-sale-limone-idratazione
 faq:
   - q: "La creatina aiuta davvero memoria e nebbia mentale in perimenopausa?"
     a: "Ci sono piccoli studi su donne 40-60 anni che mostrano segnali di lieve supporto su memoria di lavoro e fatica mentale quando si è stanche o si dorme poco, con 3-5g al giorno di creatina monoidrato in studi. Sono studi piccoli, non linee guida, e non dicono che cura la nebbia da menopausa. Può dare un margine, soprattutto con sonno, acqua e proteine a posto. Parlane con il medico prima."
   - q: "La creatina fa ingrassare o crea ritenzione? Cosa succede quando smetto?"
-    a: "Nei primi giorni può aumentare leggermente l'acqua dentro la cellula muscolare, 0,5-1 kg sulla bilancia, non grasso. È un effetto atteso e reversibile. Quando smetti, l'acqua in eccesso torna al basale in 2-4 settimane, senza rimbalzo. Se ti alleni leggero e bevi 1,2-1,5L, il corpo si adatta. Chiedi al medico se hai storia renale o ipertensione."
-  - q: "Posso prendere creatina se ho diabete di tipo 2?"
-    a: "È una domanda da portare al tuo medico con esami e farmaci alla mano. La creatina non è un farmaco per il diabete e non sostituisce alimentazione e movimento. Il medico valuta funzione renale, pressione, farmaci e il tuo percorso. È informazione generale, non prescrizione."
+    a: "La creatina nel muscolo richiama acqua dentro la cellula, che è un segnale blando anabolico di costruzione. Per questo conta bere abbastanza acqua: punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. Se hai storia renale o ipertensione non controllata, parlane prima con il medico."
 ---
 
-Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata, e te la racconto come la spiego in ambulatorio.
+Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata.
 
 > Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html) e di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
 
@@ -39,9 +35,9 @@ In cervello, avere una riserva rapida aiuta quando sei sotto sforzo prolungato o
 
 ## Massa magra dopo i 40: cosa cambia davvero
 
-La creatina nel muscolo aumenta leggermente le riserve di fosfocreatina, quindi ti aiuta a tenere qualche ripetizione in più prima di affaticarti, e a richiamare acqua dentro la cellula, che è un segnale anabolico blando. Tradotto per noi: se fai 2-3 volte a settimana 15-20 minuti di forza leggera – elastico per gambe, rematore con bottiglie, squat al muro, ponte glutei – la creatina può aiutarti a mantenere forza e massa magra meglio che solo camminata. Senza stimolo, da sola, non costruisce muscolo.
+La creatina nel muscolo aumenta leggermente le riserve di fosfocreatina, quindi ti aiuta a tenere qualche ripetizione in più prima di affaticarti, e a richiamare acqua dentro la cellula, che è un segnale anabolico blando. Tradotto per noi: se fai 2-3 volte a settimana 15-20 minuti di forza leggera – elastico per gambe, rematore, squat al muro, ponte glutei – la creatina può aiutarti a mantenere forza e massa magra meglio che solo camminata. Senza stimolo, da sola, non costruisce muscolo.
 
-E qui il punto veneto: tante donne 45+ camminano tanto, ma non fanno mai forza. Camminare è prezioso, ma per tenere tono dopo 40 serve anche spinta e tirata.
+E qui il punto: da noi, tante donne dopo i 45 anni camminano tanto, ma non fanno mai sforzo importante. Camminare è prezioso, ma per tenere tono muscolare dopo i 40 anni serve anche spinta e sforzo.
 
 ## Cosa dice e non dice la ricerca
 
@@ -51,12 +47,7 @@ Dice: sicurezza buona a 3-5g/die in adulti sani che bevono e non hanno problemi 
 
 ### Azione alimentare – proteine distribuite
 
-Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. Distribuire proteine – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a 1,2-1,5 litri nel giorno, più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
-
-Tre idee veloci con 30 gradi:
-- yogurt greco con pesche e 4 mandorle
-- insalata di ceci, pomodorini, cetriolo e mais
-- acqua con presa di sale e limone se sudi tanto
+Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine](/2026/09/27/proteine-dopo-i-50-anni.html) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
 
 ### Azione comportamentale – 8 minuti forza leggera + sonno
 

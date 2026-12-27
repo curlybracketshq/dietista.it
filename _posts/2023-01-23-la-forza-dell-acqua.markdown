@@ -14,9 +14,9 @@ faq:
   - q: "Quanta acqua devo bere al giorno?"
     a: "Almeno 1 litro al giorno, a sorsetti, come base sicura. D’estate o se fai sport aumenta. Controlla il colore delle urine: chiare significa idratazione corretta."
   - q: "Bere poco fa invecchiare?"
-    a: "Sì. Lo studio USA su 16.000 persone per 25 anni mostra che l’ipoidratazione subclinica accelera l’età biologica e aumenta del 40% il rischio di malattie croniche."
+    a: "Sì. Lo studio USA su 16.000 persone per 25 anni mostra che l’ipoidratazione subclinica accelera l’età biologica e aumenta di almeno il 40% il rischio di malattie croniche."
   - q: "Caffè e alcol disidratano?"
-    a: "Sì, se in eccesso. Riducono le riserve d’acqua e concentrano le urine. Alternali sempre con acqua naturale, soprattutto con il caldo di Musile di Piave."
+    a: "Meglio ridurli, spiega Mara: tendono a ridurre le riserve d’acqua e concentrano le urine."
 ---
 
 Quanta acqua bevi davvero? Non le tisane, non il caffè: acqua. Perché quello che stiamo scoprendo oggi cambia il modo in cui guardiamo un semplice bicchiere. L’acqua non è solo sete. È il miglior anti-aging naturale che abbiamo.
@@ -27,7 +27,7 @@ Siamo costituiti da più del 50% d’acqua. Ci serve per regolare la temperatura
 
 Non l’età anagrafica sulla carta d’identità. L’età che il tuo corpo sente davvero, dentro. Quanto sei “vecchia” a livello cellulare.
 
-Bere poco, anche poco, accelera quel contatore. E con l’invecchiamento accelerato aumenta il rischio delle malattie croniche più diffuse: ipertensione, insufficienza cardiaca, diabete tipo 2, malattie polmonari croniche, demenza. Io, in questo elenco, penso subito a mio padre, e a quanto fa male non ritrovarsi più nella propria quotidianità. Ecco perché oggi ne parliamo: **l’acqua, se assunta a sufficienza, può incidere sulla longevità.**
+Bere poco, anche poco, accelera quel contatore. E con l’invecchiamento accelerato aumenta il rischio delle malattie croniche più diffuse: ipertensione, insufficienza cardiaca, diabete, malattie polmonari croniche, demenza. Io, in questo elenco, penso subito a mio padre, e a quanto fa male non ritrovarsi più nella propria quotidianità. Ecco perché oggi ne parliamo: **l’acqua, se assunta a sufficienza, può incidere sulla longevità.**
 
 ## Ipoidratazione subclinica: lo studio su 16.000 persone
 
@@ -39,7 +39,7 @@ Questa conservazione fa alzare il sodio sierico, senza però superare i limiti d
 
 Risultato: quando il sodio nel sangue è nella parte alta del range di riferimento, anche restando “normale”, in una persona di mezza età predice un invecchiamento biologico più rapido, e un aumento del carico di malattie croniche tipiche dell’età avanzata. **Praticamente: l’ipoidratazione subclinica ci fa invecchiare più velocemente.**
 
-I numeri sono chiari: **se beviamo poco acceleriamo l’invecchiamento, con circa il 40% in più di rischio di sviluppare le malattie croniche legate all’età.** Mantenere uno stato di idratazione ottimale rallenta il processo, rallenta l’età biologica, e allontana le patologie degenerative che la accompagnano.
+I numeri sono chiari: **se beviamo poco acceleriamo l’invecchiamento, con almeno il 40% in più di rischio di sviluppare le malattie croniche legate all’età.** Mantenere uno stato di idratazione ottimale rallenta il processo, rallenta l’età biologica, e allontana le patologie degenerative che la accompagnano.
 
 Nello studio è stata anche identificata una soglia di sodio serico, rilevabile con le analisi del sangue di routine, utile per identificare persone a rischio che meritano una valutazione clinica più approfondita.
 
@@ -51,7 +51,7 @@ L’acqua arriva anche dagli alimenti: frutta, verdura, zuppe, centrifugati, per
 
 Per questo, quando parlo di quantità, parto da un minimo di sicurezza, incrementabile: **bevi almeno 1 litro d’acqua al giorno.** Sono circa 4-5 bicchieri distribuiti nella giornata, a sorsetti.
 
-Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E d’estate, con il caldo di Musile di Piave, aumenta: sudiamo anche ferme, e la sete confusa dal caldo è una delle cause di [fame serale e disidratazione estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E quando il caldo confonde sete e fame, ne parlo anche in [fame serale e disidratazione estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
 
 Il primo segnale che stai andando nella direzione giusta? Il colore delle urine: più chiare, più diluite. È il tuo feedback immediato.
 

@@ -95,7 +95,7 @@ E la domanda da farti la sera non è "ho rovinato tutto?". È "cosa mi sono godu
 
 - saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio
 - pesarti ogni mattina: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia
-- i digiuni punitivi il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
+- i [digiuni punitivi](/2026/10/29/digiuno-intermittente.html) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
 - prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre
 
 ---
@@ -105,10 +105,6 @@ Chiudo con la frase che vorrei ti restasse: le feste non si vincono e non si per
 Una fetta di panettone non rovina niente, e il senso di colpa non ti protegge: ti protegge solo la prossima scelta, quella che fai con calma. Decidi prima cosa ti godrai davvero, mangiala seduta, con attenzione, e quando i parenti insistono rispondi con un sorriso: grazie, me lo godo dopo.
 
 Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
-
-Perché l'alimentazione deve rispettarti, non punirti.
-
-E tu, qual è la tua cosa preferita delle feste, quella che vuoi goderti davvero? Scrivimi pure nei commenti.
 
 Se vuoi parlarne con calma, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it: è informazione generale, per il tuo caso personale ne parliamo insieme.
 

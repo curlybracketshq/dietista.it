@@ -20,7 +20,7 @@ faq:
   - q: "Se sto ferma una settimana con 30 gradi perdo muscolo e rallento il metabolismo?"
     a: "Il muscolo non si perde in 7 giorni di caldo. Serve immobilità totale di 2-3 settimane per un calo significativo. Il metabolismo non si spegne: la quota legata al movimento cala un po' quando ti muovi meno, e risale appena torni alla normalità leggera."
   - q: "Cosa posso fare in meno di 2 minuti quando fa troppo caldo per camminare?"
-    a: "Prepara una ciotola Piave fresca con pomodori, cetrioli, mais e ceci, e blocca 10 minuti mattina presto + 10 minuti sera all'ombra. Senza gara, solo aria fresca sul viso e idratazione con verdure di stagione."
+    a: "Prepara una ciotola Piave fresca con pomodori, cetrioli, cose fresche dell'orto, un po' di mais e un filo d'olio, con una pesca o due fettine di melone a fianco. E blocca due finestrine fresche per muoverti: 10 minuti al mattino e 10 minuti alla sera."
 ---
 
 **"Dottoressa, con questi 30 gradi non faccio più i miei 10.000 passi, ho paura di perdere muscolo e rallentare il metabolismo. Se sto ferma una settimana rovino tutto?"**
@@ -51,29 +51,19 @@ Il metabolismo, che è quanto spendi per vivere + digerire + muoverti, non si sp
 
 Non è una dieta, è idratazione + fibra con quello che la stagione già ti dà.
 
-Stasera prepara la ciotola Piave fresca: pomodori a cubetti e cetrioli a rondelle, mais bollito 2 minuti e raffreddato, una manciata di ceci già cotti, filo d'olio. A fianco una pesca o due fette di melone. Acqua, potassio, fresco. Domani mattina lascia una bottiglietta d'acqua in frigo con due fette di cetriolo, così quando rientri dalla passeggiata è già pronta.
-
-Tre idee venete veloci per pranzo con 30 gradi:
-- insalata estiva ceci, pomodorini, cetriolo e mais
-- ceci e pomodorini con cetriolo e basilico
-- panzanella veloce con pane, pomodoro cuore di bue e cetriolo
-
-### Idra: bottiglia 1L vicina, acqua con presa di sale e limone se sudi
-
-Se sudi tanto o cammini nelle finestre fresche, aggiungi un pizzico di sale e qualche goccia di limone. Non è una formula magica, è reintegro semplice.
+Stasera prepara la ciotola Piave fresca: pomodori a cubetti e cetrioli a rondelle, mais bollito 2 minuti e raffreddato, filo d'olio. A fianco una pesca o due fette di melone. Acqua, potassio, fresco. Domani mattina lascia una bottiglietta d'acqua in frigo con due fette di cetriolo, così quando rientri dalla passeggiata è già pronta.
 
 ### Azione comportamentale – due finestre fresche, non un voto
 
 Apri il telefono e scrivi nero su bianco due finestre fresche per muoverti, non un obiettivo di passi. Esempio mio per agosto: 7:40-7:50 camminata lenta sull'argine, senza cuffie, solo per guardare il fiume. E 20:10-20:20 giro del quartiere all'ombra. Solo 10+10.
 
-E aggiungi una frase gentile verso di te da dire quando non chiudi l'anello: "Oggi ho scelto fresco, non pigrizia. Il mio corpo si adatta al caldo e io lo ascolto". Sembra piccolo, ma smonta il perfezionismo dei 10.000 passi.
+Sembra poco, ma smonta il perfezionismo dei 10.000 passi.
 
 ### Cosa evitare questa settimana
 
 - Camminare tra le 12 e le 17 per "recuperare i passi" – ti surriscaldi e poi stai ferma due giorni
 - Togliere pane o pasta la sera per compensare – ti togli energia proprio quando dormi poco per l'afa e il giorno dopo sei più nervosa e con mal di testa
 - Pensare che ti serva eliminare per sempre un cibo o comprare qualcosa di miracoloso per sbloccarti
-- Pesarti ogni giorno con caldo e ritenzione
 
 ---
 

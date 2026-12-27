@@ -12,7 +12,7 @@ faq:
   - q: "Il glutine fa male a tutti?"
     a: "No. Solo chi ha celiachia diagnosticata deve eliminarlo totalmente. Per gli altri, spesso il problema è la qualità industriale del grano, non il glutine in sé. Scegli grani antichi biologici."
   - q: "Come si diagnostica la celiachia?"
-    a: "Con esami del sangue specifici, anticorpi anti-transglutaminasi, confermati da biopsia. Evita test non validati o auto-diete: rischi carenze e aumento di peso."
+    a: "Con test convalidati, come la ricerca nel sangue degli anticorpi anti-transglutaminasi. Evita test privi di valenza scientifica o auto-diete."
   - q: "Eliminare il glutine fa dimagrire?"
     a: "Spesso è il contrario. I prodotti senza glutine sono ricchi di amidi facilmente assorbibili, alzano la glicemia e favoriscono l’accumulo di grasso se non sei celiaco."
 ---

@@ -16,11 +16,11 @@ recipes:
   - acqua-sale-limone-idratazione
 faq:
   - q: "Con 36 gradi non mangio di giorno e la sera mi butto sul gelato, è normale?"
-    a: "Sì. Con 35-37° il corpo sposta sangue alla pelle, stomaco più fermo, salti pranzo. A sera glicemia bassa + stanchezza = voglia di fresco-dolce. Non è mancanza di volontà, è fisiologia + caldo."
+    a: "Sì. Con 35-36° il corpo sposta sangue alla pelle, stomaco più fermo, salti pranzo. A sera glicemia bassa + stanchezza = voglia di fresco-dolce. Non è mancanza di volontà, è fisiologia + caldo."
   - q: "Il gelato la sera fa ingrassare?"
-    a: "Non è l'orario. Conta il bilancio della giornata. Due palline scelte, seduta, consapevoli, idratata prima, spesso sazi di più di una vaschetta mangiata in piedi con senso di colpa."
+    a: "Non sono le calorie, è la pace con cui lo fai. Scegli il gelato che ami davvero: due palline in coppa vera, seduta a tavola, senza telefono, gustatelo piano."
   - q: "Cosa mangio a pranzo con caldo afoso se non ho fame?"
-    a: "Un piatto freddo salato obbligatorio: panzanella veloce (pane, pomodoro cuore di bue, cetriolo, basilico, olio), oppure yogurt greco con pesche e 4 mandorle, oppure piadina fredda stracchino rucola pomodoro. Salato + fresco + proteine."
+    a: "Un piatto freddo salato obbligatorio: panzanella veloce (pane, pomodoro cuore di bue, cetriolo, basilico, olio), oppure yogurt greco con pesche e 4 mandorle. Salato + fresco + proteine."
 ---
 
 **"Dottoressa, con questi 36 gradi non ho voglia di mangiare niente tutto il giorno, poi la sera mi butto sul gelato, e mi sento una frana, è normale?"**
@@ -39,8 +39,6 @@ Sudare non è dimagrire, è perdere acqua. Se non reintegri salato e liquidi, la
 
 In estate parte un perfezionismo silenzioso. Fa caldo, ti senti gonfia, vestiti leggeri, ti dici: stringo, mangio meno. Salti pranzo "tanto fa caldo". Poi sera, stanchezza, cedi. Scatta "ho rovinato tutto". Quella frase è più dannosa del gelato stesso. Trasforma un bisogno fisiologico in fallimento morale. Mangio più in fretta, in piedi, di nascosto, perché tanto ormai.
 
-Lo vedo ogni agosto con le mie pazienti. Si interrompe.
-
 ---
 
 ## Cosa fare oggi, in meno di due minuti
@@ -52,8 +50,6 @@ Anche senza fame: piatto fresco masticabile con sale, proteine, grassi buoni.
 Uno: panzanella veneta veloce. Pane raffermo, pomodoro cuore di bue, cetriolo, basilico, olio evo, sale. 10 min in frigo.
 
 Due: yogurt greco intero, pesche gialle a cubetti, 4 mandorle, pizzico di sale e limone. 2 min.
-
-Tre: piadina fredda arrotolata. Stracchino o primo sale, rucola, pomodoro.
 
 Idratazione: bottiglia 1L vicino sempre, acqua con presa di sale e limone se sudi tanto. Non aspettare sete.
 
@@ -67,10 +63,10 @@ Trucco pratico: non tenere vaschetta da 1 kg "per famiglia" se sai che sera sei 
 
 ### Cosa evitare ad agosto
 
-- Vaschetta gigante solitaria davanti TV
-- Saltare pranzo per compensare sera prima
-- Pesarti con 36 gradi e ritenzione
-- Dirti "da lunedì stringo"
+- Saltare il pranzo per compensare la sera prima: peggiora la fame nervosa, il sonno e anche il gonfiore
+- Sostituire i pasti con frutta e ghiaccioli: la frutta sì, siamo ad agosto, ma da sola non regge, ti serve il salato e le proteine
+- Pesarti ad agosto con afa e ritenzione: il numero in questi giorni misura l'acqua, non te
+- Detox, beveroni, "devo eliminare"
 
 ---
 

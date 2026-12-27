@@ -16,10 +16,10 @@ faq:
   - q: "Cosa sono i FODMAP e perché fanno gonfiare la pancia?"
     a: "I FODMAP sono fibre e zuccheri presenti in cavoli, verze e legumi. Il più famoso è il raffinosio, uno zucchero che il nostro intestino non riesce a digerire da solo, perché ci manca l'enzima per degradarlo. Così arriva intatto ai batteri del colon, che lo fermentano e producono gas: idrogeno, anidride carbonica e metano. Il gas gonfia la pancia, e la pancia si sente. Chi mangia legumi raramente fermenta di più, chi li mangia spesso ha batteri più allenati. E il gas non è l'unico colpevole: quando mangi in fretta ingoi aria, e l'aria resta in pancia come il gas."
   - q: "Come faccio a mangiare legumi senza gonfiarmi?"
-    a: "Tre gesti in cucina e due a tavola. In cucina: l'ammollo di una notte se li cuoci da secchi, buttando l'acqua dell'ammollo; una porzione piccola, con una verdura e un cereale accanto, non il piatto pieno; la cottura lunga, perché i legumi ben cotti, quasi cremosi, fermentano meno di quelli al dente. Se usi quelli in scatola, prendili al naturale e sciacquali sotto l'acqua. A tavola: mastica piano, con la posata giù tra un boccone e l'altro, e dopo cena fai dieci minuti di camminata, anche in casa. Prova per due settimane e osserva cosa cambia."
+    a: "Tre gesti in cucina e due a tavola. In cucina: l'ammollo di una notte se li cuoci da secchi, buttando l'acqua dell'ammollo; una porzione piccola, con una verdura o un cereale accanto, non il piatto pieno; la cottura lunga, perché i legumi ben cotti, quasi cremosi, fermentano meno di quelli al dente. Se usi quelli in scatola, prendili al naturale e sciacquali sotto l'acqua. A tavola: mastica piano, con la posata giù tra un boccone e l'altro, e dopo cena fai dieci minuti di camminata, anche in casa. Prova per due settimane e osserva cosa cambia."
 ---
 
-Oggi parliamo proprio di inverno, di zuppe e di pancia gonfia: cavoli, verze e legumi.
+Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html): cavoli, verze e legumi.
 
 Parto dalla domanda di ieri, una di quelle che sento ogni inverno: **"Dottoressa, con il freddo mangio più cavoli, verze e legumi e mi gonfio tantissimo: devo toglierli?"**
 
@@ -79,7 +79,7 @@ Veniamo all'azione alimentare, quella di stasera, in meno di due minuti di lavor
 
 Primo, l'ammollo. Se cuoci i legumi da secchi, mettili in acqua la sera prima e butta l'acqua dell'ammollo: una parte dei FODMAP se ne va con l'acqua, e la cottura fa il resto.
 
-Secondo, la porzione. Non il piatto pieno di legumi, ma una porzione piccola, con una verdura e un cereale accanto: l'intestino si allena senza sovraccaricarsi.
+Secondo, la porzione. Non il piatto pieno di legumi, ma una porzione piccola, con una verdura o un cereale accanto: l'intestino si allena senza sovraccaricarsi.
 
 Terzo, la cottura lunga. I legumi ben cotti, quasi cremosi, fermentano meno di quelli al dente.
 
@@ -118,9 +118,7 @@ Il gonfiore d'inverno si gestisce con le dosi, l'ammollo, la masticazione e diec
 
 Prova stasera, e osserva cosa cambia senza giudicarti.
 
-Perché l'alimentazione deve rispettarti, non punirti.
-
-E tu, quale cibo invernale ti gonfia di più? Scrivimi pure nei commenti.
+Scrivimi pure nei commenti.
 
 Se vuoi parlarne con calma, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it: è informazione generale, per il tuo caso personale ne parliamo insieme.
 

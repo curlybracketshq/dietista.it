@@ -39,7 +39,7 @@ Qui però ci tengo a essere chiara. Se hai il colesterolo alto, soprattutto fami
 
 ## Il punto vero: le proteine della giornata
 
-Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta quante proteine fai nell'arco della giornata e come le distribuisci.
+Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata](/2026/09/27/proteine-dopo-i-50-anni.html) e come le distribuisci.
 
 Questa quota va divisa in tre o quattro pasti, ognuno con venti o quaranta grammi di proteine, in funzione delle tue caratteristiche. Più o meno ogni tre o quattro ore.
 
@@ -51,9 +51,9 @@ Due uova, una fetta di pane integrale, uno yogurt greco. Oppure una frittata con
 
 C'è un'abitudine che vedo spesso in palestra: si mangiano solo gli albumi e il tuorlo finisce nel lavandino.
 
-Uno studio dell'Università dell'Illinois ha confrontato uova intere e solo albumi, con la stessa quantità di proteine, mangiati subito dopo l'allenamento con i pesi. Le uova intere hanno stimolato di più la sintesi delle proteine muscolari: circa il 40 per cento in più rispetto ai soli albumi, a parità di proteine.
+Uno studio dell'Università dell'Illinois ha confrontato uova intere e solo albumi, con la stessa quantità di proteine, mangiati subito dopo l'allenamento con i pesi. Le uova intere hanno stimolato di più la sintesi delle proteine muscolari.
 
-Era un piccolo studio, dieci giovani uomini allenati, non facciamone una legge universale. Ma il messaggio è bello: il cibo intero, nella sua forma naturale, funziona. E il tuorlo porta anche vitamine, colina e luteina. Il tuorlo non è il nemico.
+Era un piccolo studio, non facciamone una legge universale. Ma il messaggio è bello: il cibo intero, nella sua forma naturale, funziona. E il tuorlo porta anche vitamine, colina e luteina. Il tuorlo non è il nemico.
 
 Lo studio è [Consumption of whole eggs promotes greater stimulation of postexercise muscle protein synthesis than consumption of isonitrogenous amounts of egg whites in young men](https://pubmed.ncbi.nlm.nih.gov/28978542/), van Vliet e colleghi, American Journal of Clinical Nutrition, 2017.
 
@@ -92,8 +92,6 @@ Se sei in salute e ti alleni, da quattro a sette uova intere a settimana sono un
 Se sei in salute e ti alleni, le uova sono un ottimo alleato, anche fino a una al giorno. Il tuorlo non si butta, ma il muscolo lo costruisci con i pasti completi e ben distribuiti, e con l'allenamento che stai già facendo.
 
 Perché l'alimentazione deve rispettarti, non punirti.
-
-E tu, quante uova mangi a settimana? E il tuorlo, lo butti ancora?
 
 Se la palestra è il tuo momento e vuoi capire come organizzare i pasti intorno all'allenamento, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
 
