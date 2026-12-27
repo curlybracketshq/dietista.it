@@ -82,4 +82,6 @@ Se anche tu hai quel dubbio "psillio sì o no, mi gonfierò ancora?", non sei so
 
 Ti ritrovi in questa descrizione? Cosa ti blocca di più, la regolarità o il gonfiore?
 
-Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+Se ti riconosci in questa descrizione.
+
+{% include disclaimer.html %}

@@ -71,7 +71,7 @@ Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davve
 
 Ti lascio con questo: **non sei senza volontà. Sei una persona che sta dormendo poco, con 31 gradi, disidratata, e con un cervello stanco che fa il meglio che può.** Possiamo aiutarlo, con acqua, con cibo fresco e intelligente, con un po' di struttura serale gentile.
 
-*È informazione generale, ovviamente, per il tuo caso personale serve guardarti negli occhi.*
+{% include disclaimer.html %}
 
 Anche a te capita con questa afa? Qual è la tua serata tipo quando non dormi? Scrivimelo, leggo tutto.
 

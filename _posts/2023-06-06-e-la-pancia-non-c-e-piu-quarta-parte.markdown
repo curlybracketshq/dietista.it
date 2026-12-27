@@ -90,4 +90,4 @@ Se ti ritrovi con pancia gonfia, FODMAP che non tolleri, o sospetti di leaky gut
 
 Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?](/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)
 
-*È informazione generale, per il tuo caso personale serve una valutazione individuale.*
+{% include disclaimer.html %}

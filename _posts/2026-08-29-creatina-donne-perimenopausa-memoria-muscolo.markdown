@@ -68,4 +68,6 @@ Se anche tu in queste settimane ti sei sentita più annebbiata o meno tonica e h
 
 Ti ritrovi in questa descrizione? Quale ti pesa di più ora, lucidità o forza?
 
-Se ti riconosci in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+Se ti riconosci in questa descrizione.
+
+{% include disclaimer.html %}

@@ -59,7 +59,7 @@ E poi prepariamo una bella brocca di acqua fresca, con mezzo limone spremuto den
 
 ---
 
-*È un'informazione generale, per il tuo caso personale, allergie, intolleranze, terapie in corso, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
+{% include disclaimer.html %}
 
 Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare mal di testa e stanchezza. La soluzione è una pasta fredda, 70 grammi di pasta, con verdure, proteine, olio e un pizzico di sale.**
 

@@ -111,6 +111,8 @@ Prova stasera il piatto caldo e la pausa calda, e osserva cosa cambia senza giud
 
 E tu, a che ora arriva la tua voglia di dolce la sera?
 
-Se la sera sul divano è il tuo momento difficile, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+Se la sera sul divano è il tuo momento difficile.
+
+{% include disclaimer.html %}
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

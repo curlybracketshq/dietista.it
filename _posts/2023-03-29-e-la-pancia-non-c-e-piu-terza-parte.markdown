@@ -65,7 +65,7 @@ Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la sa
 
 E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}).
 
-*Sono Mara Micolucci, dietista e farmacista. È informazione generale.*
+{% include disclaimer.html %}
 
 ---
 

@@ -71,4 +71,6 @@ Se anche tu in questi giorni da 30 gradi hai saltato la tua passeggiata e ti sei
 
 Ti ritrovi in questa altalena tra afa, passi e paura di rallentare? Quale finestra fresca ti viene più facile, mattina presto o dopo cena?
 
-Se ti ritrovi in questa descrizione, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+Se ti ritrovi in questa descrizione.
+
+{% include disclaimer.html %}

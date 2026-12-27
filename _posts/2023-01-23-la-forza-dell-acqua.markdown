@@ -61,7 +61,7 @@ In sintesi: **almeno 1 litro d’acqua al giorno**, a sorsetti, come fosse un ve
 
 Mantenere un’idratazione ottimale è la strategia di longevità più semplice, più economica e più sottovalutata che abbiamo. Niente integratori miracolosi. Un bicchiere. Poi un altro.
 
-*È informazione generale, ovviamente, per il tuo caso personale serve guardarti negli occhi.*
+{% include disclaimer.html %}
 
 Ti ritrovi a bere meno di un litro? Da domani proviamo insieme a cambiare una cosa sola? Scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami quanta acqua bevi davvero, senza giudizio: leggo tutto, e costruiamo insieme la tua idratazione giusta.
 

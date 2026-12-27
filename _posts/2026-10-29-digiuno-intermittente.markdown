@@ -94,6 +94,8 @@ Moda o strategia utile? Entrambe. È una moda quando viene venduta come soluzion
 
 E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
-Se vuoi capire se fa per te, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it – è informazione generale, per il tuo caso costruiamo insieme.
+Se vuoi capire se fa per te.
+
+{% include disclaimer.html %}
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

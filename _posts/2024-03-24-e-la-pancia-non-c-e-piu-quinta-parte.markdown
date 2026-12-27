@@ -55,7 +55,7 @@ Se ti ritrovi a mangiare “pulito”, tante verdure, eppure il peso non si muov
 
 Io sono Mara Micolucci, dietista e farmacista a Musile di Piave. Ci sentiamo alla prossima puntata: possiamo ancora parlare di peso ideale? Che cos'è in realtà il peso corporeo?
 
-*È informazione generale, per il tuo caso personale serve una valutazione individuale.*
+{% include disclaimer.html %}
 
 ---
 

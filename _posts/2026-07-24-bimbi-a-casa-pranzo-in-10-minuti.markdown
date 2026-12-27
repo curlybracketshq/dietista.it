@@ -54,7 +54,7 @@ Sono sufficienti due minuti. Prendi una vaschetta grande. Ceci già cotti in vet
 
 ---
 
-*È un’informazione generale, per il tuo caso personale, allergie, intolleranze, bimbi sotto i 3 anni, scrivimi su Instagram @dietista.it in DM, oppure via email a info@dietista.it, e costruiamo insieme.*
+{% include disclaimer.html %}
 
 Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdura di stagione + olio e limone. Non decidere all’ultimo momento: preparati un po’ prima con il salva-pranzo.**
 
