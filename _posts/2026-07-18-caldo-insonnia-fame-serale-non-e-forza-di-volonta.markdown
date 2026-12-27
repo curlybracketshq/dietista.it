@@ -73,7 +73,6 @@ Ti lascio con questo: **non sei senza volontà. Sei una persona che sta dormendo
 
 Anche a te capita con questa afa? Qual è la tua serata tipo quando non dormi? Scrivimelo, leggo tutto.
 
-
-{% include cta-post.html message="Anche a te capita con questa afa? Raccontami la tua serata tipo quando non dormi: seguimi su Instagram o scrivimi, e costruiamo insieme un'estate che ti fa dormire meglio." %}
-
 Io sono Mara, ci sentiamo la prossima settimana con una nuova domanda dal campo. Buona estate, idratatevi.
+
+{% include cta-post.html message="Seguimi su Instagram o scrivimi: costruiamo insieme un'estate che ti fa dormire meglio, senza sensi di colpa." %}

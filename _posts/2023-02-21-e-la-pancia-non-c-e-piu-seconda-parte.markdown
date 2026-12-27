@@ -57,9 +57,8 @@ Quando il microbiota non è sufficientemente resiliente — dopo antibiotici, st
 
 ---
 
-
-{% include cta-post.html message="Pancia gonfia dopo i pasti? Raccontami da quanto dura e cosa hai già provato: seguimi su Instagram o scrivimi, e costruiamo insieme un percorso su microbiota e alimentazione." %}
-
 ---
 
 ← [Prima parte: l’intestino grande come un campo da basket](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html) | [Terza parte: stress, farmaci e alimentazione →](/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html)
+
+{% include cta-post.html message="Pancia gonfia dopo i pasti? Raccontami da quanto dura e cosa hai già provato: seguimi su Instagram o scrivimi, e costruiamo insieme un percorso su microbiota e alimentazione." %}

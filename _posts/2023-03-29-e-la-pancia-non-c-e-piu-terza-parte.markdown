@@ -63,9 +63,8 @@ E anche nel caso cambiassimo le nostre abitudini alimentari con l'assunzione di 
 
 Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — e metterò sotto la lente anche additivi alimentari e metalli pesanti.
 
-
-{% include cta-post.html message="Stress, farmaci e alimentazione ti gonfiano la pancia? Seguimi su Instagram per la prossima parte, oppure scrivimi e indaghiamo insieme le cause." %}
-
 ---
 
 ← [Seconda parte: microbiota](/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) | [Quarta parte: FODMAP →](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html)
+
+{% include cta-post.html message="Stress, farmaci e alimentazione ti gonfiano la pancia? Seguimi su Instagram per la prossima parte, oppure scrivimi e indaghiamo insieme le cause." %}

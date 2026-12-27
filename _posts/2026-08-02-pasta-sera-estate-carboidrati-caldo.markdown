@@ -63,7 +63,6 @@ Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare ma
 
 Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con questo caldo?
 
-
-{% include cta-post.html message="Hai tolto pane e pasta la sera e ti senti stanca? Seguimi su Instagram o scrivimi: sul tuo caso ci lavoriamo insieme, piano piano." %}
-
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buona pasta fredda serale.
+
+{% include cta-post.html message="Seguimi su Instagram o scrivimi: sul tuo caso ci lavoriamo insieme, piano piano." %}

@@ -108,4 +108,3 @@ Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
 
 {% include cta-post.html message="Le feste ti lasciano sensi di colpa? Seguimi su Instagram o scrivimi, e parliamone con calma: le feste si vivono, non si vincono." %}
 
-*Se le abbuffate sono frequenti o ti senti male dopo aver mangiato, parlane con il tuo medico o con uno psicologo.*

@@ -61,7 +61,6 @@ In sintesi: **almeno 1 litro d’acqua al giorno**, a sorsetti, come fosse un ve
 
 Mantenere un’idratazione ottimale è la strategia di longevità più semplice, più economica e più sottovalutata che abbiamo. Niente integratori miracolosi. Un bicchiere. Poi un altro.
 
+Io sono Mara, ci sentiamo alla prossima. Il tema sarà [il famigerato gonfiore della pancia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}). Buona acqua.
 
 {% include cta-post.html message="Bevi meno di un litro al giorno? Raccontami quanta acqua bevi davvero: seguimi su Instagram o scrivimi, senza giudizio, e costruiamo insieme la tua idratazione giusta." %}
-
-Io sono Mara, ci sentiamo alla prossima. Il tema sarà [il famigerato gonfiore della pancia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}). Buona acqua.

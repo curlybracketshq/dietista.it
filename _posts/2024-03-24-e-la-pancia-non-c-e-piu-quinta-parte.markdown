@@ -53,9 +53,8 @@ Vi segnalo che la dieta mediterranea ricca di fibre vegetali e povera di protein
 
 Io sono Mara Micolucci, dietista e farmacista a Musile di Piave. Ci sentiamo alla prossima puntata: possiamo ancora parlare di peso ideale? Che cos'è in realtà il peso corporeo?
 
-
-{% include cta-post.html message="Mangi pulito, tante verdure, eppure il peso non si muove? Raccontami da quanto cerchi di dimagrire: seguimi su Instagram o scrivimi, senza giudizio." %}
-
 ---
 
 ← [Quarta parte: FODMAP, additivi e metalli pesanti](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html)
+
+{% include cta-post.html message="Mangi pulito, tante verdure, eppure il peso non si muove? Raccontami da quanto cerchi di dimagrire: seguimi su Instagram o scrivimi, senza giudizio." %}

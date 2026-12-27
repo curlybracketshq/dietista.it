@@ -68,4 +68,4 @@ Se anche tu in queste settimane ti sei sentita più annebbiata o meno tonica e h
 
 Ti ritrovi in questa descrizione? Quale ti pesa di più ora, lucidità o forza?
 
-{% include cta-post.html message="Ti senti più annebbiata o meno tonica e hai visto i video sulla creatina? Seguimi su Instagram o scrivimi, e valutiamo insieme se fa per te." %}
+{% include cta-post.html message="Seguimi su Instagram o scrivimi, e valutiamo insieme se la creatina fa per te." %}

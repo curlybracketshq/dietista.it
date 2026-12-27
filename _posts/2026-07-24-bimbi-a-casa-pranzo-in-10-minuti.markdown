@@ -58,7 +58,6 @@ Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdur
 
 Anche a te capita il pranzo salva-giornata? Qual è il tuo salva-pranzo veloce con i bimbi a casa? Scrivimelo nei commenti, leggo tutto, rispondo.
 
-
-{% include cta-post.html message="Qual è il tuo salva-pranzo veloce con i bimbi a casa? Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti." %}
-
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buon pranzo fresco.
+
+{% include cta-post.html message="Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti." %}

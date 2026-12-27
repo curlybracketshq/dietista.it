@@ -86,7 +86,6 @@ E se ci si gonfia la pancia, leggiamolo come una richiesta di aiuto del nostro c
 
 ---
 
+Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?](/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)
 
 {% include cta-post.html message="Pancia gonfia, FODMAP che non tolleri, sospetti di disbiosi? Raccontami la tua storia: seguimi su Instagram o scrivimi, e costruiamo insieme un piano che calma la pancia." %}
-
-Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?](/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)

@@ -74,4 +74,4 @@ Se con questo caldo ti senti in lotta col cibo la sera, non è colpa tua. È il 
 
 Anche a te capita con questo caldo? Qual è la tua sera difficile?
 
-{% include cta-post.html message="Con questo caldo ti senti in lotta col cibo la sera? Qual è la tua sera difficile? Seguimi su Instagram o scrivimi, non è colpa tua." %}
+{% include cta-post.html message="Seguimi su Instagram o scrivimi, non è colpa tua: troviamo insieme un modo più gentile per la sera." %}

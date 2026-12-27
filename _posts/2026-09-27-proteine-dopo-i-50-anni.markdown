@@ -92,5 +92,5 @@ Dopo i 50 anni non devi mangiare come un'atleta, devi solo dare al tuo muscolo t
 
 Ti riconosci in questa descrizione? Quante proteine mangi a colazione, la verità?
 
-{% include cta-post.html message="Quante proteine mangi a colazione, la verità? Scegli la tua ancora proteica e fammi sapere come va: seguimi su Instagram o scrivimi." %}
+{% include cta-post.html message="Seguimi su Instagram o scrivimi: scegli la tua ancora proteica a colazione e fammi sapere come va." %}
 
