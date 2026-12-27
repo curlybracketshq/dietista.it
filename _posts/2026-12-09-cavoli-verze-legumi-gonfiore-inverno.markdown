@@ -120,8 +120,6 @@ Prova stasera, e osserva cosa cambia senza giudicarti.
 
 Scrivimi pure nei commenti.
 
-Se vuoi parlarne con calma.
-
-{% include disclaimer.html %}
+{% include cta-post.html message="Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni." %}
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

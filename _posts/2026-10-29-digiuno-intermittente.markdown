@@ -94,8 +94,6 @@ Moda o strategia utile? Entrambe. È una moda quando viene venduta come soluzion
 
 E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
-Se vuoi capire se fa per te.
-
-{% include disclaimer.html %}
+{% include cta-post.html message="Hai mai provato il digiuno intermittente? Come ti sei trovata? Seguimi su Instagram o scrivimi, e capiamo insieme se fa per te." %}
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

@@ -59,9 +59,8 @@ Quando il microbiota non è sufficientemente resiliente — dopo antibiotici, st
 
 Ti riconosci? Pancia gonfia dopo i pasti? Non è un segnale da ignorare: è da indagare.
 
-E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami da quanto hai la pancia gonfia e cosa hai già provato: leggo tutto, senza giudizio, e costruiamo insieme un percorso su microbiota, alimentazione e probiotici mirati.
 
-{% include disclaimer.html %}
+{% include cta-post.html message="Pancia gonfia dopo i pasti? Raccontami da quanto dura e cosa hai già provato: seguimi su Instagram o scrivimi, e costruiamo insieme un percorso su microbiota e alimentazione." %}
 
 ---
 

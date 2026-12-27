@@ -71,10 +71,9 @@ Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davve
 
 Ti lascio con questo: **non sei senza volontà. Sei una persona che sta dormendo poco, con 31 gradi, disidratata, e con un cervello stanco che fa il meglio che può.** Possiamo aiutarlo, con acqua, con cibo fresco e intelligente, con un po' di struttura serale gentile.
 
-{% include disclaimer.html %}
-
 Anche a te capita con questa afa? Qual è la tua serata tipo quando non dormi? Scrivimelo, leggo tutto.
 
-E se ti ritrovi in questa descrizione, scrivimi: mi trovi su Instagram [@dietista.it]({{ site.instagram }}) in DM, oppure via email a [info@dietista.it](mailto:{{ site.email }}). Raccontami la tua serata tipo: leggo tutto, senza giudizio, e costruiamo insieme un'estate che ti fa dormire meglio e spegne la fame nervosa.
+
+{% include cta-post.html message="Anche a te capita con questa afa? Raccontami la tua serata tipo quando non dormi: seguimi su Instagram o scrivimi, e costruiamo insieme un'estate che ti fa dormire meglio." %}
 
 Io sono Mara, ci sentiamo la prossima settimana con una nuova domanda dal campo. Buona estate, idratatevi.

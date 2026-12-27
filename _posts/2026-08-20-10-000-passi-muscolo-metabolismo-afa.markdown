@@ -71,6 +71,4 @@ Se anche tu in questi giorni da 30 gradi hai saltato la tua passeggiata e ti sei
 
 Ti ritrovi in questa altalena tra afa, passi e paura di rallentare? Quale finestra fresca ti viene più facile, mattina presto o dopo cena?
 
-Se ti ritrovi in questa descrizione.
-
-{% include disclaimer.html %}
+{% include cta-post.html message="Hai saltato la passeggiata per l'afa e ti senti in colpa? Quale finestra fresca ti viene più facile? Seguimi su Instagram o scrivimi." %}

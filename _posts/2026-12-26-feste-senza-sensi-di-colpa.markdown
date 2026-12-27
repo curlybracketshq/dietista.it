@@ -106,8 +106,6 @@ Una fetta di panettone non rovina niente, e il senso di colpa non ti protegge: t
 
 Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
 
-Se vuoi parlarne con calma.
-
-{% include disclaimer.html %}
+{% include cta-post.html message="Le feste ti lasciano sensi di colpa? Seguimi su Instagram o scrivimi, e parliamone con calma: le feste si vivono, non si vincono." %}
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se le abbuffate sono frequenti o ti senti male dopo aver mangiato, parlane con il tuo medico o con uno psicologo.

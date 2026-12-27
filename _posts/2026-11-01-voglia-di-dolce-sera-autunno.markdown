@@ -113,6 +113,6 @@ E tu, a che ora arriva la tua voglia di dolce la sera?
 
 Se la sera sul divano è il tuo momento difficile.
 
-{% include disclaimer.html %}
+{% include cta-post.html message="A che ora arriva la tua voglia di dolce la sera? Seguimi su Instagram o scrivimi: la sera ha bisogno di calore e riposo, non di rimproveri." %}
 
 Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

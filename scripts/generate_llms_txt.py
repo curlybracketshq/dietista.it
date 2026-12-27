@@ -43,12 +43,16 @@ def parse_file(path):
             m = re.match(r"^([A-Za-z_]+):\s*(.*)$", line.strip())
             if m:
                 fm[m.group(1)] = m.group(2).strip().strip('"').strip("'")
-    body = body.replace(
-        "{% include disclaimer.html %}",
-        "*È un'informazione generale, per il tuo caso personale, allergie, "
-        "intolleranze, terapie in corso, scrivimi su Instagram @dietista.it "
-        "in DM, oppure via email a info@dietista.it, e costruiamo insieme.*",
+    body = re.sub(
+        r'\{% include cta-post\.html(?: message="([^"]*)")? %\}',
+        lambda m: (m.group(1) or "Seguimi su Instagram @dietista.it per i prossimi "
+                   "episodi, oppure scrivimi a info@dietista.it: leggo tutto, "
+                   "senza giudizio.") + " È un'informazione generale: per il tuo "
+        "caso personale, allergie, intolleranze o terapie in corso serve una "
+        "valutazione individuale.",
+        body,
     )
+    body = body.replace("{% include disclaimer.html %}", "")
     return fm, body.strip()
 
 

@@ -70,6 +70,4 @@ Se anche tu senti Ferragosto come un esame, non sei sola. È il giorno che ci in
 
 Ti ritrovi in questa ansia leggera prima delle feste in famiglia?
 
-Se ti ritrovi in questa descrizione.
-
-{% include disclaimer.html %}
+{% include cta-post.html message="Senti Ferragosto come un esame? Seguimi su Instagram o scrivimi: mangiare insieme conta più di mangiare perfetto." %}
