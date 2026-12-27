@@ -97,4 +97,3 @@ Se la palestra è il tuo momento e vuoi capire come organizzare i pasti intorno 
 
 {% include cta-post.html message="La palestra è il tuo momento? Seguimi su Instagram o scrivimi, e organizziamo insieme i pasti intorno all'allenamento." %}
 
-Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

@@ -94,4 +94,3 @@ Ti riconosci in questa descrizione? Quante proteine mangi a colazione, la verit�
 
 {% include cta-post.html message="Quante proteine mangi a colazione, la verità? Scegli la tua ancora proteica e fammi sapere come va: seguimi su Instagram o scrivimi." %}
 
-Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

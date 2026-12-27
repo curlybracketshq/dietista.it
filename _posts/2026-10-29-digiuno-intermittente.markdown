@@ -96,4 +96,3 @@ E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
 {% include cta-post.html message="Hai mai provato il digiuno intermittente? Come ti sei trovata? Seguimi su Instagram o scrivimi, e capiamo insieme se fa per te." %}
 
-Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.

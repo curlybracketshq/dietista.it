@@ -54,7 +54,7 @@ Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridur
 
 {% include cta-post.html message="Psillio sì o no, mi gonfierò ancora? Cosa ti blocca di più, la regolarità o il gonfiore? Seguimi su Instagram o scrivimi." %}
 
-Avvertenze: questo contenuto è a solo scopo informativo e non sostituisce il parere del medico. Lo psillio va assunto sempre con abbondante acqua e a distanza dai farmaci. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di introdurlo.
+*Lo psillio va assunto sempre con abbondante acqua e a distanza dai farmaci.*
 
 ---
 

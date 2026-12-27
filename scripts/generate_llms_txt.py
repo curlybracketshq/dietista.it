@@ -47,9 +47,7 @@ def parse_file(path):
         r'\{% include cta-post\.html(?: message="([^"]*)")? %\}',
         lambda m: (m.group(1) or "Seguimi su Instagram @dietista.it per i prossimi "
                    "episodi, oppure scrivimi a info@dietista.it: leggo tutto, "
-                   "senza giudizio.") + " È un'informazione generale: per il tuo "
-        "caso personale, allergie, intolleranze o terapie in corso serve una "
-        "valutazione individuale.",
+                   "senza giudizio.") + " È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.",
         body,
     )
     body = body.replace("{% include disclaimer.html %}", "")
