@@ -6,11 +6,7 @@ description: Articoli, guide pratiche e riflessioni su nutrizione, benessere e r
 ---
 <div class="blog-grid">
 {% for post in site.posts %}
-  <article class="post-preview">
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <p>{{ post.description | default: post.excerpt | strip_html | truncate: 160 }}</p>
-    <div class="post-meta">{% include date_it.html date=post.date %}</div>
-  </article>
+  {% include post_preview.html post=post %}
 {% endfor %}
 </div>
 {% if site.posts.size == 0 %}
