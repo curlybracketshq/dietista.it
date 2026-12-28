@@ -268,3 +268,14 @@ main:has(>.section-alt:last-child)+.site-footer{border-top:none;margin-top:0}
   .header-actions .btn-primary{padding:8px 11px;font-size:12.5px}
 }
 
+
+/* Consent banner */
+.consent-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+.consent-banner[hidden]{display:none}
+.consent-inner{max-width:760px;margin:0 auto}
+.consent-inner p{margin:0 0 8px}
+.consent-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.consent-actions .btn{flex:1 1 140px;justify-content:center;text-align:center}
+.footer-consent-btn{background:none;border:0;padding:0;font:inherit;color:var(--muted);font-weight:500;cursor:pointer;text-align:left}
+.footer-consent-btn:hover{color:var(--green-700);text-decoration:underline}
+@media(min-width:760px){.consent-banner{left:auto;right:24px;bottom:24px;max-width:460px}}

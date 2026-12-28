@@ -9,6 +9,9 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  {% include consent-banner.html %}
   <script src="{{ '/assets/js/booking.js' | relative_url }}" defer></script>
+<script>window.DIETISTA_GA_ID="{{ site.google_analytics }}";window.DIETISTA_PIXEL_ID="{{ site.meta_pixel_id }}";</script>
+  <script src="{{ '/assets/js/consent.js' | relative_url }}" defer></script>
 </body>
 </html>
