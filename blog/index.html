@@ -1,0 +1,14 @@
+---
+layout: page
+wide: true
+title: Blog
+description: Articoli, guide pratiche e riflessioni su nutrizione, benessere e rapporto con il cibo.
+---
+<div class="blog-grid">
+{% for post in site.posts %}
+  {% include post_preview.html post=post %}
+{% endfor %}
+</div>
+{% if site.posts.size == 0 %}
+<p class="muted">Nessun articolo trovato. Aggiungi file in <code>_posts/</code>.</p>
+{% endif %}

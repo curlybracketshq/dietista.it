@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<div class="page-wrapper">
+  <div class="container">
+    <nav class="breadcrumbs"><a href="{{ '/blog/' | relative_url }}">← Torna al blog</a></nav>
+    <header class="page-header">
+      <h1>#{{ page.tag }}</h1>
+      {% assign tag_posts = site.tags[page.tag] %}
+      <p class="lead muted">{{ tag_posts.size }} {% if tag_posts.size == 1 %}articolo{% else %}articoli{% endif %} su questo argomento</p>
+    </header>
+    <div class="blog-grid">
+      {% assign sorted_posts = tag_posts | sort: 'date' | reverse %}
+      {% for post in sorted_posts %}
+      {% include post_preview.html post=post %}
+      {% endfor %}
+    </div>
+    {{ content }}
+  </div>
+</div>
