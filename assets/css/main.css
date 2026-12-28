@@ -167,7 +167,8 @@ h2{font-size:clamp(1.5rem,3vw,2.1rem)}
   .post-header h1{margin:0 0 8px}
   .embed{margin-left:0;margin-right:0}
 }
-.post-content{font-size:1.02rem}
+.post-content{font-size:1.02rem;max-width:760px}
+.faq,.recipe-grid{max-width:760px}
 .post-content h2,.post-content h3{margin-top:28px}
 .breadcrumbs{margin-bottom:12px}
 .breadcrumbs a{font-weight:500}
@@ -191,6 +192,8 @@ h2{font-size:clamp(1.5rem,3vw,2.1rem)}
 
 /* Footer */
 .site-footer{border-top:1px solid var(--border);background:#FBFFFE;margin-top:24px;padding:36px 0 18px}
+/* Last section already draws the dividing line; avoid a second footer line below it */
+main:has(>.section-alt:last-child)+.site-footer{border-top:none;margin-top:0}
 .footer-grid{display:grid;grid-template-columns:1.4fr .8fr .9fr;gap:28px}
 .footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .footer-brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--green-100)}

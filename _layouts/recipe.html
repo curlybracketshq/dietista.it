@@ -3,7 +3,7 @@ layout: default
 ---
 {% if page.source_post %}{% assign source_post = site.posts | where_exp: "p", "p.path contains page.source_post" | first %}{% endif %}
 <div class="page-wrapper">
-  <div class="container narrow">
+  <div class="container">
     <nav class="breadcrumbs">
       <a href="{{ '/ricette/' | relative_url }}">← Tutte le ricette</a>
       {% if source_post %}
