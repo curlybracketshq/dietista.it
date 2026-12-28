@@ -5,7 +5,7 @@ description: Dietista in Italia? Candidati gratis come dietista fondatore su die
 ---
 
 <style>
-.waitlist{max-width:760px;margin-inline:auto;padding:40px 20px 48px}
+.waitlist{max-width:760px;padding:40px 0 48px}
 .waitlist h1{margin:0 0 8px}
 .waitlist .card{margin-top:24px}
 .waitlist label{display:block;font-weight:600;margin:18px 0 6px}
@@ -15,38 +15,80 @@ description: Dietista in Italia? Candidati gratis come dietista fondatore su die
 .waitlist button{margin-top:22px;border:0;cursor:pointer;font:inherit}
 .waitlist .status{margin-top:16px;font-weight:600}
 .waitlist .hp{position:absolute;left:-9999px}
+.waitlist .required{color:#b3261e}
+.waitlist .field-error{color:#b3261e;font-size:.9em;font-weight:600;margin:6px 0 0}
+.waitlist [aria-invalid="true"]{border-color:#b3261e;outline:2px solid rgba(179,38,30,.25)}
+.waitlist .consent.invalid{color:#b3261e}
+.waitlist .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.waitlist .plan{border:1px solid var(--border,#d8e2dc);border-radius:14px;padding:20px;background:#fff}
+.waitlist .plan.pro{border-color:var(--accent,#1d7a4f);box-shadow:0 0 0 1px var(--accent,#1d7a4f)}
+.waitlist .plan h3{margin:0 0 4px}
+.waitlist .price{font-size:1.8em;font-weight:700;margin:8px 0}
+.waitlist .price small{font-size:.45em;font-weight:400;color:var(--muted,#5a6b62)}
+.waitlist .plan ul{margin:12px 0 0;padding-left:20px}
+.waitlist .badge{display:inline-block;background:var(--accent,#1d7a4f);color:#fff;border-radius:999px;padding:2px 10px;font-size:.8em;font-weight:700}
+@media(max-width:640px){.waitlist .plans{grid-template-columns:1fr}}
 </style>
 
-<div class="waitlist">
+<div class="container"><div class="waitlist">
   <h1>Sei un dietista?</h1>
   <p class="lead muted">Stiamo valutando una directory italiana per aiutare le persone a trovare un dietista nella propria città o online. Cerchiamo i primi dietisti fondatori.</p>
   <ul>
-    <li>Profilo gratuito nella fase di lancio, nessuna commissione sulle consulenze</li>
+    <li><strong>Piano Pro gratuito per 1 anno</strong> per i dietisti fondatori, poi prezzo normale</li>
+    <li>Nessuna commissione sulle consulenze</li>
     <li>Richieste di pazienti in base a città, modalità e specializzazione</li>
     <li>Visibilità dai contenuti di dietista.it: blog, podcast e social</li>
+    <li>Profilo impostato con il nostro aiuto, senza carta di credito</li>
     <li>Nessun impegno: ti contattiamo prima di pubblicare qualsiasi profilo</li>
   </ul>
   <p>Il servizio non è ancora attivo: stiamo raccogliendo le candidature per capire se c'è interesse sufficiente a partire.</p>
 
+  <h2>Piani previsti</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Basic</h3>
+      <p class="price">9&nbsp;€<small>/mese</small></p>
+      <ul>
+        <li>Profilo nella directory con città e specializzazioni</li>
+        <li>Contatto diretto da parte dei pazienti</li>
+        <li>Presenza nei risultati di ricerca per città</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <span class="badge">Gratis 1 anno per i fondatori</span>
+      <h3>Pro</h3>
+      <p class="price">29&nbsp;€<small>/mese</small></p>
+      <ul>
+        <li>Tutto il piano Basic</li>
+        <li>Profilo in evidenza nella tua città</li>
+        <li>Pagina profilo completa con foto, servizi e tariffe</li>
+        <li>Richieste pazienti in anteprima</li>
+        <li>Visibilità nei contenuti di dietista.it</li>
+      </ul>
+    </div>
+  </div>
+  <p class="muted small">Prezzi di lancio indicativi. I dietisti fondatori usano il piano Pro gratis per i primi 12 mesi dal lancio, poi pagano il prezzo normale se decidono di restare. Nessun addebito automatico.</p>
+
   <div class="card">
-    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST">
+    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST" novalidate>
       <input type="hidden" name="_subject" value="Candidatura dietista fondatore dietista.it">
       <input type="hidden" name="tipo" value="dietista">
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="muted small"><span class="required" aria-hidden="true">*</span> Campi obbligatori</p>
 
-      <label for="nome">Nome e cognome</label>
+      <label for="nome">Nome e cognome <span class="required" aria-hidden="true">*</span></label>
       <input id="nome" type="text" name="nome" autocomplete="name" required>
 
-      <label for="email">Email</label>
+      <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
       <input id="email" type="email" name="email" autocomplete="email" required>
 
-      <label for="citta">Città e provincia dello studio</label>
+      <label for="citta">Città e provincia dello studio <span class="required" aria-hidden="true">*</span></label>
       <input id="citta" type="text" name="citta" placeholder="Es. Treviso (TV)" required>
 
-      <label for="albo">Iscrizione all'albo</label>
+      <label for="albo">Iscrizione all'albo <span class="required" aria-hidden="true">*</span></label>
       <input id="albo" type="text" name="albo" placeholder="Es. Ordine TSRM e PSTRP, n. iscrizione" required>
 
-      <label for="specializzazioni">Specializzazioni</label>
+      <label for="specializzazioni">Specializzazioni <span class="required" aria-hidden="true">*</span></label>
       <input id="specializzazioni" type="text" name="specializzazioni" placeholder="Es. perdita di peso, sport, gravidanza" required>
 
       <label for="modalita">Consulenze online?</label>
@@ -63,8 +105,8 @@ description: Dietista in Italia? Candidati gratis come dietista fondatore su die
       <textarea id="messaggio" name="messaggio" rows="3"></textarea>
 
       <label class="consent">
-        <input type="checkbox" name="consenso" value="sì" required>
-        <span>Acconsento a essere ricontattato via email per la candidatura a dietista.it. Ho letto la <a href="/privacy/">privacy</a>.</span>
+        <input id="consenso" type="checkbox" name="consenso" value="sì" required>
+        <span>Acconsento a essere ricontattato via email per la candidatura a dietista.it. Ho letto la <a href="/privacy/">privacy</a>. <span class="required" aria-hidden="true">*</span></span>
       </label>
 
       <button class="btn btn-primary" type="submit">Candidati gratis</button>
@@ -73,23 +115,6 @@ description: Dietista in Italia? Candidati gratis come dietista fondatore su die
   </div>
 
   <p class="muted small" style="margin-top:20px">Cerchi un dietista? <a href="/trova-un-dietista/">Iscriviti alla lista d'attesa pazienti</a>.</p>
-</div>
+</div></div>
 
-<script>
-document.getElementById('waitlist-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var form = e.target, status = document.getElementById('form-status');
-  var btn = form.querySelector('button[type="submit"]');
-  btn.disabled = true; status.textContent = 'Invio in corso…';
-  fetch('https://formsubmit.co/ajax/info@dietista.it', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify(Object.fromEntries(new FormData(form)))
-  }).then(function (r) {
-    if (!r.ok) throw new Error(r.status);
-    form.reset(); status.textContent = 'Grazie per la candidatura. Ti ricontatteremo via email.';
-  }).catch(function () {
-    status.innerHTML = 'Invio non riuscito. Scrivici a <a href="mailto:info@dietista.it?subject=Candidatura%20dietista%20fondatore">info@dietista.it</a>.';
-  }).finally(function () { btn.disabled = false; });
-});
-</script>
+{% include waitlist-form-script.html success="Grazie per la candidatura. Ti ricontatteremo via email." mailto="mailto:info@dietista.it?subject=Candidatura%20dietista%20fondatore" %}

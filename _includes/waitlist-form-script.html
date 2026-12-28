@@ -1,0 +1,87 @@
+<script>
+(function () {
+  var form = document.getElementById('waitlist-form');
+  if (!form) return;
+  var status = document.getElementById('form-status');
+
+  function messageFor(field) {
+    if (field.validity.valueMissing) {
+      return field.type === 'checkbox'
+        ? 'Devi dare il consenso per continuare.'
+        : 'Campo obbligatorio.';
+    }
+    if (field.validity.typeMismatch) {
+      return field.type === 'email'
+        ? 'Inserisci un indirizzo email valido.'
+        : 'Valore non valido.';
+    }
+    return field.validationMessage || 'Valore non valido.';
+  }
+
+  function showError(field) {
+    var err = document.getElementById(field.id + '-error');
+    if (!err) {
+      err = document.createElement('p');
+      err.className = 'field-error';
+      err.id = field.id + '-error';
+      err.setAttribute('role', 'alert');
+      var anchor = field.type === 'checkbox' ? field.closest('label') : field;
+      anchor.parentNode.insertBefore(err, anchor.nextSibling);
+    }
+    err.textContent = messageFor(field);
+    field.setAttribute('aria-invalid', 'true');
+    field.setAttribute('aria-describedby', err.id);
+    if (field.type === 'checkbox') field.closest('label').classList.add('invalid');
+  }
+
+  function clearError(field) {
+    var err = document.getElementById(field.id + '-error');
+    if (err) err.remove();
+    field.removeAttribute('aria-invalid');
+    field.removeAttribute('aria-describedby');
+    if (field.type === 'checkbox') field.closest('label').classList.remove('invalid');
+  }
+
+  function validateField(field) {
+    if (field.checkValidity()) { clearError(field); return true; }
+    showError(field);
+    return false;
+  }
+
+  function revalidateIfInvalid(e) {
+    if (e.target.getAttribute && e.target.getAttribute('aria-invalid') === 'true') {
+      validateField(e.target);
+    }
+  }
+  form.addEventListener('input', revalidateIfInvalid);
+  form.addEventListener('change', revalidateIfInvalid);
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var fields = Array.prototype.slice.call(
+      form.querySelectorAll('input, select, textarea')
+    ).filter(function (f) { return f.type !== 'hidden' && !f.classList.contains('hp'); });
+    var invalid = fields.filter(function (f) { return !validateField(f); });
+    if (invalid.length) {
+      status.textContent = 'Controlla i campi evidenziati.';
+      invalid[0].focus({ preventScroll: true });
+      invalid[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true; status.textContent = 'Invio in corso…';
+    fetch('https://formsubmit.co/ajax/info@dietista.it', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(form)))
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      fields.forEach(clearError);
+      form.reset();
+      status.textContent = {{ include.success | jsonify }};
+    }).catch(function () {
+      status.innerHTML = 'Invio non riuscito. Scrivici a <a href="{{ include.mailto }}">info@dietista.it</a>.';
+    }).finally(function () { btn.disabled = false; });
+  });
+})();
+</script>
