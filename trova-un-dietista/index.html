@@ -15,6 +15,10 @@ description: Lista d'attesa per trovare un dietista in Italia, in presenza o onl
 .waitlist button{margin-top:22px;border:0;cursor:pointer;font:inherit}
 .waitlist .status{margin-top:16px;font-weight:600}
 .waitlist .hp{position:absolute;left:-9999px}
+.waitlist .required{color:#b3261e}
+.waitlist .field-error{color:#b3261e;font-size:.9em;font-weight:600;margin:6px 0 0}
+.waitlist [aria-invalid="true"]{border-color:#b3261e;outline:2px solid rgba(179,38,30,.25)}
+.waitlist .consent.invalid{color:#b3261e}
 </style>
 
 <div class="container"><div class="waitlist">
@@ -23,18 +27,19 @@ description: Lista d'attesa per trovare un dietista in Italia, in presenza o onl
   <p>Il servizio non è ancora attivo. Lascia i tuoi dati nella lista d'attesa: ti scriveremo solo se e quando sarà possibile prenotare, senza impegno.</p>
 
   <div class="card">
-    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST">
+    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST" novalidate>
       <input type="hidden" name="_subject" value="Lista d'attesa pazienti dietista.it">
       <input type="hidden" name="tipo" value="paziente">
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="muted small"><span class="required" aria-hidden="true">*</span> Campi obbligatori</p>
 
-      <label for="nome">Nome</label>
+      <label for="nome">Nome <span class="required" aria-hidden="true">*</span></label>
       <input id="nome" type="text" name="nome" autocomplete="name" required>
 
-      <label for="email">Email</label>
+      <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
       <input id="email" type="email" name="email" autocomplete="email" required>
 
-      <label for="citta">Città</label>
+      <label for="citta">Città <span class="required" aria-hidden="true">*</span></label>
       <input id="citta" type="text" name="citta" autocomplete="address-level2" placeholder="Es. Treviso" required>
 
       <label for="modalita">Come preferisci la consulenza?</label>
@@ -58,8 +63,8 @@ description: Lista d'attesa per trovare un dietista in Italia, in presenza o onl
       <textarea id="messaggio" name="messaggio" rows="3"></textarea>
 
       <label class="consent">
-        <input type="checkbox" name="consenso" value="sì" required>
-        <span>Acconsento a essere ricontattato via email per la lista d'attesa di dietista.it. Ho letto la <a href="/privacy/">privacy</a>.</span>
+        <input id="consenso" type="checkbox" name="consenso" value="sì" required>
+        <span>Acconsento a essere ricontattato via email per la lista d'attesa di dietista.it. Ho letto la <a href="/privacy/">privacy</a>. <span class="required" aria-hidden="true">*</span></span>
       </label>
 
       <button class="btn btn-primary" type="submit">Iscrivimi alla lista d'attesa</button>
@@ -70,21 +75,4 @@ description: Lista d'attesa per trovare un dietista in Italia, in presenza o onl
   <p class="muted small" style="margin-top:20px">Sei un dietista? <a href="/per-dietisti/">Candidati come dietista fondatore</a>.</p>
 </div></div>
 
-<script>
-document.getElementById('waitlist-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var form = e.target, status = document.getElementById('form-status');
-  var btn = form.querySelector('button[type="submit"]');
-  btn.disabled = true; status.textContent = 'Invio in corso…';
-  fetch('https://formsubmit.co/ajax/info@dietista.it', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify(Object.fromEntries(new FormData(form)))
-  }).then(function (r) {
-    if (!r.ok) throw new Error(r.status);
-    form.reset(); status.textContent = 'Grazie, sei in lista d’attesa. Ti scriveremo quando il servizio sarà attivo.';
-  }).catch(function () {
-    status.innerHTML = 'Invio non riuscito. Scrivici a <a href="mailto:info@dietista.it?subject=Lista%20d%27attesa%20pazienti">info@dietista.it</a>.';
-  }).finally(function () { btn.disabled = false; });
-});
-</script>
+{% include waitlist-form-script.html success="Grazie, sei in lista d’attesa. Ti scriveremo quando il servizio sarà attivo." mailto="mailto:info@dietista.it?subject=Lista%20d%27attesa%20pazienti" %}
