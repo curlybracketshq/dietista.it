@@ -1,12 +1,13 @@
 ---
 layout: default
 ---
+{% if page.source_post %}{% assign source_post = site.posts | where_exp: "p", "p.path contains page.source_post" | first %}{% endif %}
 <div class="page-wrapper">
   <div class="container narrow">
     <nav class="breadcrumbs">
       <a href="{{ '/ricette/' | relative_url }}">← Tutte le ricette</a>
-      {% if page.source_post_url %}
-      · <a href="{{ page.source_post_url }}">Vedi nel blog</a>
+      {% if source_post %}
+      · <a href="{{ source_post.url | relative_url }}">Vedi nel blog</a>
       {% endif %}
     </nav>
 
@@ -89,10 +90,10 @@ layout: default
       </footer>
       {% endif %}
 
-      {% if page.source_post_url %}
+      {% if source_post %}
       <div class="card" style="margin-top:24px;padding:16px;background:#F4FAF8;border:1px solid #DDE8E3">
         <strong>Ricetta dal blog</strong><br>
-        <a href="{{ page.source_post_url }}">Leggi l’articolo completo: “{{ page.source_post_title }}” →</a>
+        <a href="{{ source_post.url | relative_url }}">Leggi l’articolo completo: “{{ page.source_post_title }}” →</a>
       </div>
       {% endif %}
     </article>
@@ -136,10 +137,10 @@ layout: default
     "name": "dietista.it",
     "url": "https://dietista.it"
   }
-  {% if page.source_post_url %},
+  {% if source_post %},
   "isBasedOn": {
     "@type": "BlogPosting",
-    "url": {{ page.source_post_url | absolute_url | jsonify }},
+    "url": {{ source_post.url | absolute_url | jsonify }},
     "name": {{ page.source_post_title | jsonify }}
   }
   {% endif %}

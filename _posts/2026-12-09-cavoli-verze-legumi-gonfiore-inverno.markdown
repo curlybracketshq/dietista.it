@@ -19,7 +19,7 @@ faq:
     a: "Tre gesti in cucina e due a tavola. In cucina: l'ammollo di una notte se li cuoci da secchi, buttando l'acqua dell'ammollo; una porzione piccola, con una verdura o un cereale accanto, non il piatto pieno; la cottura lunga, perché i legumi ben cotti, quasi cremosi, fermentano meno di quelli al dente. Se usi quelli in scatola, prendili al naturale e sciacquali sotto l'acqua. A tavola: mastica piano, con la posata giù tra un boccone e l'altro, e dopo cena fai dieci minuti di camminata, anche in casa. Prova per due settimane e osserva cosa cambia."
 ---
 
-Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html): cavoli, verze e legumi.
+Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}): cavoli, verze e legumi.
 
 Parto dalla domanda di ieri, una di quelle che sento ogni inverno: **"Dottoressa, con il freddo mangio più cavoli, verze e legumi e mi gonfio tantissimo: devo toglierli?"**
 
@@ -120,7 +120,7 @@ Prova stasera, e osserva cosa cambia senza giudicarti.
 
 
 
-Per approfondire: [psillio e regolarità](/2026/09/11/psillio-fibra-regolarita.html).
+Per approfondire: [psillio e regolarità]({% post_url 2026-09-11-psillio-fibra-regolarita %}).
 
 {% include cta-post.html message="Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni." %}
 

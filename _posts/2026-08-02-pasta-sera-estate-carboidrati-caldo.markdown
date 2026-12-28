@@ -31,7 +31,7 @@ faq:
 
 È una domanda che sento da giugno in tante varianti. La prima cosa che ti dico: ti capisco, davvero. È estate, ti guardi allo specchio, ti senti gonfia, la prima idea è "tolgo i carboidrati la sera". È un pensiero comunissimo. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi a caldo più meno energia serale. Hai fatto una scelta logica, con quello che sapevi. Ora ti aggiungo un pezzo di fisiologia, così capiamo insieme.
 
-> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html), e due settimane fa di [caldo, insonnia e fame serale](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
+> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}), e due settimane fa di [caldo, insonnia e fame serale]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
 
 ## 1. Perché togliere i carboidrati la sera ti stanca col caldo — glicogeno e sali
 

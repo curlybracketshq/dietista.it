@@ -28,11 +28,11 @@ tips:
   - "Non usare bibite zero ghiacciate: non idratano davvero e mantengono alto il gusto dolce."
   - "Evita alcol la sera: frammenta il sonno, ti svegli alle 3."
 tags: [idratazione, estate, fame serale, sonno, acqua]
-source_post_url: /2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html
+source_post: 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta
 source_post_title: "Caldo, insonnia e fame serale: non è forza di volontà"
 seo_title: "Acqua sale limone – idratazione anti fame serale"
 ---
 
 Il primo passo serale quando arriva la fame nervosa con il caldo: idratazione intelligente. Acqua, sale, limone. Dieci minuti di attesa. Poi decidi se mangiare davvero.
 
-Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).

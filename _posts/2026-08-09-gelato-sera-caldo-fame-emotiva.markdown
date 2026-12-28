@@ -27,7 +27,7 @@ faq:
 
 Domanda arrivata ieri sera tardi. Se ti è successo anche una volta sola questa settimana, fermati un secondo. Non sei una frana. Sei stanca, accaldata, disidratata, e il tuo corpo sta cercando di sopravvivere.
 
-> Collegato: la scorsa settimana parlavo di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e prima ancora di [pranzo bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo estate: caldo, sonno, senso di colpa.
+> Collegato: la scorsa settimana parlavo di [pasta la sera d'estate]({% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}), e prima ancora di [pranzo bimbi in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}) – stesso filo estate: caldo, sonno, senso di colpa.
 
 ## 1. Perché con 36 gradi salti pranzo e la sera vuoi solo gelato
 

@@ -30,7 +30,7 @@ Oggi approfondisco l'argomento del mio ultimo post su Instagram. Tutto nasce da 
 
 La prima cosa che ti dico: ti capisco. Davvero. **Non è disorganizzazione. È un sovraccarico di impegni estivi.** È normale che il pranzo diventi quello che c'è, quello che c'è in frigo. Sei stanca, e stai facendo del tuo meglio con le risorse che hai oggi.
 
-> Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
+> Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
 
 ## 1. Perché piadina e gelato a pranzo non bastano — glicemia
 
@@ -62,6 +62,6 @@ Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona es
 
 
 
-Per approfondire: [insalata di ceci, pomodorini e cetriolo](/ricette/insalata-ceci-pomodorini-cetriolo/), [pasta la sera in estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html).
+Per approfondire: [insalata di ceci, pomodorini e cetriolo](/ricette/insalata-ceci-pomodorini-cetriolo/), [pasta la sera in estate]({% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}).
 
 {% include cta-post.html message="Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti." %}

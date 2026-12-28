@@ -39,7 +39,7 @@ Qui però ci tengo a essere chiara. Se hai il colesterolo alto, soprattutto fami
 
 ## Il punto vero: le proteine della giornata
 
-Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata](/2026/09/27/proteine-dopo-i-50-anni.html) e come le distribuisci.
+Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata]({% post_url 2026-09-27-proteine-dopo-i-50-anni %}) e come le distribuisci.
 
 Questa quota va divisa in tre o quattro pasti, ognuno con venti o quaranta grammi di proteine, in funzione delle tue caratteristiche. Più o meno ogni tre o quattro ore.
 
@@ -95,7 +95,7 @@ Perché l'alimentazione deve rispettarti, non punirti.
 
 
 
-Per approfondire: [creatina per donne in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html).
+Per approfondire: [creatina per donne in perimenopausa]({% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}).
 
 {% include cta-post.html message="La palestra è il tuo momento? Seguimi su Instagram o scrivimi, e organizziamo insieme i pasti intorno all'allenamento." %}
 

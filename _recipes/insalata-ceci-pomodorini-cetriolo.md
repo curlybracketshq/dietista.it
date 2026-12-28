@@ -42,11 +42,11 @@ variants:
   - name: "Lenticchie + carota julienne + limone"
     desc: "Lenticchie rosse già cotte, piccole, facili da masticare."
 tags: [pranzo veloce, bimbi, estate, ceci, meal prep, senza fornelli]
-source_post_url: /blog/
-source_post_title: "Bimbi a casa, pranzo in 10 minuti — in arrivo"
+source_post: 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti
+source_post_title: "Bimbi a casa, pranzo in 10 minuti"
 seo_title: "Insalata ceci pomodorini cetriolo – pranzo bimbi 10 min"
 ---
 
 Il salva-pranzo di luglio firmato Mara Micolucci: ceci, pomodorini veneti, cetriolo. Zero fornelli, 10 minuti, bimbi sazi senza picco glicemico. Dal podcast “Bimbi a casa, pranzo in 10 minuti”.
 
-Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).

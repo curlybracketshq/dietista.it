@@ -27,7 +27,7 @@ faq:
 
 Messaggio arrivato ieri. Ti dico subito: è normale avere paura. Ferragosto in Veneto è molto caldo, è un caldo che non molla, poi ci sono le lunghe tavolate, gli spritz che girano e in più ti vedi in costume, ti senti gonfia e pensi: devo essere brava. Io sono qui per togliere un po' di pressione e non aggiungere regole.
 
-> Collegato: la scorsa settimana parlavo di [gelato la sera con 36 gradi](/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e prima di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e di [pranzo bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo d'estate: caldo, fame che cambia, bisogno di leggerezza.
+> Collegato: la scorsa settimana parlavo di [gelato la sera con 36 gradi]({% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}), e prima di [pasta la sera d'estate]({% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}), e di [pranzo bimbi in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}) – stesso filo d'estate: caldo, fame che cambia, bisogno di leggerezza.
 
 ## 1. Perché a Ferragosto ci sentiamo sotto esame
 

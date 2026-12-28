@@ -31,7 +31,7 @@ _Se l'intestino si carica di gas più del dovuto, è il segnale che il nostro mi
 
 Una delle capacità caratteristiche del nostro microbiota è quella della **resilienza**, e cioè la sua _capacità di tornare in equilibrio_ dopo una delle cause tra alimentazione, farmaci, stress, che lo ha squilibrato ed impoverito. Quando questo non è possibile, e cioè il nostro microbiota non è sufficientemente resiliente e fatica a tornare ricco come prima, allora questo è il momento di integrare con l'apporto di probiotici mirati. Pensate che se il nostro microbiota non è sufficientemente resiliente, può impiegare _sino a due anni per ripristinare l'eubiosi_, dopo ad esempio l'uso di antibiotici.
 
-Abbiamo già visto — nella [seconda parte sul microbiota](/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) — che il microbiota disbiotico, in squilibrio, non sarà di grande aiuto per il nostro sistema immunitario, per il nostro umore e per la nostra digestione.
+Abbiamo già visto — nella [seconda parte sul microbiota]({% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) — che il microbiota disbiotico, in squilibrio, non sarà di grande aiuto per il nostro sistema immunitario, per il nostro umore e per la nostra digestione.
 
 ## Stress e asse intestino-cervello
 
@@ -63,10 +63,10 @@ E anche nel caso cambiassimo le nostre abitudini alimentari con l'assunzione di 
 
 ---
 
-Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — e metterò sotto la lente anche additivi alimentari e metalli pesanti.
+Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui]({% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %}) — e metterò sotto la lente anche additivi alimentari e metalli pesanti.
 
 ---
 
-← [Seconda parte: microbiota](/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) | [Quarta parte: FODMAP →](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html)
+← [Seconda parte: microbiota]({% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) | [Quarta parte: FODMAP →]({% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %})
 
 {% include cta-post.html message="Stress, farmaci e alimentazione ti gonfiano la pancia? Seguimi su Instagram per la prossima parte, oppure scrivimi e indaghiamo insieme le cause." %}

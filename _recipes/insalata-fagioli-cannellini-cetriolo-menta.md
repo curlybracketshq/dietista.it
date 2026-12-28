@@ -32,11 +32,11 @@ nutrition_note: "Fagioli cannellini più neutri dei ceci: accettazione bimbi pi�
 tips:
   - "Coinvolgi i bimbi: 'quale verde mettiamo oggi, cetriolo o menta?' Scelta guidata, non imposizione."
 tags: [pranzo veloce, bimbi, estate, fagioli, senza fornelli]
-source_post_url: /blog/
-source_post_title: "Bimbi a casa, pranzo in 10 minuti — in arrivo"
+source_post: 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti
+source_post_title: "Bimbi a casa, pranzo in 10 minuti"
 seo_title: "Fagioli cannellini cetriolo menta – insalata bimbi"
 ---
 
 Variante neutra del salva-pranzo Mara Micolucci: cannellini al posto dei ceci, menta fresca. Perfetta per bimbi che non amano i ceci.
 
-Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).

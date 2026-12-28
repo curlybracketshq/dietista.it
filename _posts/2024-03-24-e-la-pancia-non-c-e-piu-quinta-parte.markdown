@@ -19,7 +19,7 @@ faq:
     a: "Dieta scelta con un professionista, fibre e verdure in quantità ragionevole e commisurata, e probiotici mirati secondo un protocollo personalizzato, per cercare l’eubiosi e permettere il giusto calo ponderale. La dieta mediterranea, segnala Mara, sembra promuovere generi batterici favorevoli a preservare l’eubiosi."
 ---
 
-> Se ti sei persa la quarta parte: [FODMAP, additivi e metalli pesanti: come difendere la pancia](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — recuperala, è la base su leaky gut e disbiosi.
+> Se ti sei persa la quarta parte: [FODMAP, additivi e metalli pesanti: come difendere la pancia]({% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %}) — recuperala, è la base su leaky gut e disbiosi.
 
 Buongiorno a tutti, buongiorno a tutte. Eccomi qui a rispondere alle domande lanciate con l'ultimo podcast.
 
@@ -57,6 +57,6 @@ Io sono Mara Micolucci, dietista e farmacista a Musile di Piave. Ci sentiamo all
 
 ---
 
-← [Quarta parte: FODMAP, additivi e metalli pesanti](/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html)
+← [Quarta parte: FODMAP, additivi e metalli pesanti]({% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %})
 
 {% include cta-post.html message="Mangi pulito, tante verdure, eppure il peso non si muove? Raccontami da quanto cerchi di dimagrire: seguimi su Instagram o scrivimi, senza giudizio." %}

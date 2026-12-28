@@ -29,11 +29,11 @@ instructions:
   - "Assaggia, aggiusta sale. Mangia seduta, lentamente."
 nutrition_note: "Carboidrati da pane + fibre, acqua e potassio da pomodoro e cetriolo + grassi buoni olio. Ti tiene fino a sera senza appesantire con il caldo."
 tags: [estate, pranzo freddo, panzanella, pomodoro, caldo]
-source_post_url: /2026/08/09/gelato-sera-caldo-fame-emotiva.html
+source_post: 2026-08-09-gelato-sera-caldo-fame-emotiva
 source_post_title: "Gelato la sera con 36 gradi: fame, caldo o senso di colpa?"
 seo_title: "Panzanella veloce pomodoro cetriolo – pranzo freddo estivo"
 ---
 
 Pane, pomodoro e cetriolo: il pranzo freddo che ti salva quando a mezzogiorno con 36 gradi non vuoi accendere nulla ma solo anguria non basta.
 
-Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](/2026/08/09/gelato-sera-caldo-fame-emotiva.html).
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?]({% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}).

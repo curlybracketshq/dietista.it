@@ -21,7 +21,7 @@ faq:
 
 Quarta puntata di “… e la Pancia non c’è più!”. Oggi parliamo di **FODMAP**, **additivi alimentari** e **metalli pesanti**, e del loro legame con gonfiore, disbiosi e leaky gut.
 
-> Se ti sei persa la terza parte: [stress, farmaci e alimentazione: le tre cause del gonfiore](/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html) — recuperala, è la base per capire quello che segue.
+> Se ti sei persa la terza parte: [stress, farmaci e alimentazione: le tre cause del gonfiore]({% post_url 2023-03-29-e-la-pancia-non-c-e-piu-terza-parte %}) — recuperala, è la base per capire quello che segue.
 
 Eccoci qua, questi sono gli argomenti che tratterò, e cioè **<abbr>FODMAP</abbr>** (fermentable oligosaccharides, disaccharides, monosaccharides, and polyols), **additivi alimentari**, **metalli pesanti** e il loro legame con il **gonfiore di pancia**.
 
@@ -75,7 +75,7 @@ Quest'ultimo è un enzima prodotto dai batteri, usato per migliorare la consiste
 Terminiamo ora con un argomento più leggero, i FODMAP.<br>
 I FODMAP sono alimenti che contengono zuccheri come fruttosio, lattosio e alcuni dolcificanti che normalmente sono fermentati nell'intestino sano dal microbiota batterico.
 
-**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, [cavolo, carciofi, legumi](/2026/12/09/cavoli-verze-legumi-gonfiore-inverno.html), eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
+**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, [cavolo, carciofi, legumi]({% post_url 2026-12-09-cavoli-verze-legumi-gonfiore-inverno %}), eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
 
 Andiamo ora alle conclusioni.<br>
 In sintesi: **non colpevolizziamo solo gli alimenti, questo o quello mi gonfia la pancia, ed eliminarlo, ma partire dalla qualità del cibo.**
@@ -88,6 +88,6 @@ E se ci si gonfia la pancia, leggiamolo come una richiesta di aiuto del nostro c
 
 ---
 
-Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?](/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)
+Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?]({% post_url 2024-03-24-e-la-pancia-non-c-e-piu-quinta-parte %})
 
 {% include cta-post.html message="Pancia gonfia, FODMAP che non tolleri, sospetti di disbiosi? Raccontami la tua storia: seguimi su Instagram o scrivimi, e costruiamo insieme un piano che calma la pancia." %}

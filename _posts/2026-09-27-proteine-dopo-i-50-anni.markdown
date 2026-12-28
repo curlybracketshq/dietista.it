@@ -27,7 +27,7 @@ La domanda di oggi è quella che avete anche seguito nel reel di Instagram: "Dot
 
 Se ti riconosci, resta con me: oggi ti do i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica.
 
-> Collegato: qualche settimana fa parlavo di [creatina in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html), stesso tema, il muscolo, oggi visto dal lato dell'alimentazione.
+> Collegato: qualche settimana fa parlavo di [creatina in perimenopausa]({% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}), stesso tema, il muscolo, oggi visto dal lato dell'alimentazione.
 
 ## Il muscolo dopo i 50: quello che quasi nessuno dice
 
@@ -65,7 +65,7 @@ Due: isolati proteici, glicerina, sucralosio, aromi. Per la classificazione NOVA
 
 Tre: parte di quelle proteine a volte è collagene, che da solo è una proteina incompleta, manca di un aminoacido essenziale.
 
-Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con [due uova](/2026/11/12/uova-e-palestra.html), un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
+Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con [due uova]({% post_url 2026-11-12-uova-e-palestra %}), un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
 
 ---
 

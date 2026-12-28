@@ -28,7 +28,7 @@ Oggi parliamo di un tema che mi chiedete spessissimo: **il digiuno intermittente
 
 Se te lo sei chiesta anche tu, resta con me: oggi ti spiego cosa dice davvero la ricerca, quali sono i pro e i contro onesti, e da dove cominciare se vuoi provarlo senza stress.
 
-> Collegato: un mese fa parlavo di [proteine dopo i 50 anni](/2026/09/27/proteine-dopo-i-50-anni.html), perché con una finestra di tempo ristretta distribuire bene le proteine diventa ancora più importante, soprattutto per le donne over 45.
+> Collegato: un mese fa parlavo di [proteine dopo i 50 anni]({% post_url 2026-09-27-proteine-dopo-i-50-anni %}), perché con una finestra di tempo ristretta distribuire bene le proteine diventa ancora più importante, soprattutto per le donne over 45.
 
 ## Non esiste un solo digiuno intermittente
 
@@ -79,7 +79,7 @@ Se già fai il 16:8, controlla il tuo primo pasto di oggi: è completo e mangiat
 
 ### Azione comportamentale: prova il 12:12
 
-Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena](/2026/11/01/voglia-di-dolce-sera-autunno.html). Spesso basta già questo.
+Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena]({% post_url 2026-11-01-voglia-di-dolce-sera-autunno %}). Spesso basta già questo.
 
 ### Cosa evitare questa settimana
 
@@ -96,7 +96,7 @@ E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
 
 
-Per approfondire: [forza dell'acqua](/2023/01/23/la-forza-dell-acqua.html).
+Per approfondire: [forza dell'acqua]({% post_url 2023-01-23-la-forza-dell-acqua %}).
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi, e capiamo insieme se il digiuno intermittente fa per te." %}
 

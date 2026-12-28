@@ -24,7 +24,7 @@ faq:
 
 Apro con la domanda di Silvia: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".
 
-> Collegato: nelle scorse settimane parlavo di [creatina in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html) e di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html), stesso filo: piccoli aiuti concreti, nessuna bacchetta magica.
+> Collegato: nelle scorse settimane parlavo di [creatina in perimenopausa]({% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}) e di [10.000 passi non obbligatori]({% post_url 2026-08-20-10-000-passi-muscolo-metabolismo-afa %}), stesso filo: piccoli aiuti concreti, nessuna bacchetta magica.
 
 ## Cos'è lo psillio, e perché non è un lassativo irritante
 
@@ -48,7 +48,7 @@ Non dice: che fa dimagrire da solo, che sgonfia la pancia in due giorni, che sos
 
 ## Sicurezza: acqua e farmaci, le due regole
 
-Prima regola, [l'acqua](/2023/01/23/la-forza-dell-acqua.html). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
+Prima regola, [l'acqua]({% post_url 2023-01-23-la-forza-dell-acqua %}). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
 
 Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento.
 

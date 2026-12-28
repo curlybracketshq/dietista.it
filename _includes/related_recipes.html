@@ -1,4 +1,4 @@
-{% comment %}Related recipes - sourced directly from _recipes collection. Usage: frontmatter recipes: [slug1, slug2] or auto via source_post_url{% endcomment %}
+{% comment %}Related recipes - sourced directly from _recipes collection. Usage: frontmatter recipes: [slug1, slug2] or auto via source_post{% endcomment %}
 {% assign recipes_to_show = "" | split: "" %}
 
 {%- if include.recipes -%}
@@ -12,7 +12,7 @@
     {%- if r -%}{%- assign recipes_to_show = recipes_to_show | push: r -%}{%- endif -%}
   {%- endfor -%}
 {%- else -%}
-  {%- assign recipes_to_show = site.recipes | where: "source_post_url", page.url -%}
+  {%- for r in site.recipes -%}{%- if r.source_post and page.path contains r.source_post -%}{%- assign recipes_to_show = recipes_to_show | push: r -%}{%- endif -%}{%- endfor -%}
 {%- endif -%}
 
 {%- if recipes_to_show.size > 0 -%}

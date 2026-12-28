@@ -33,9 +33,9 @@ Succedono tre cose, tutte insieme.
 
 ## 1. Disidratazione estiva: confondi sete con fame
 
-**La [disidratazione](/2023/01/23/la-forza-dell-acqua.html) estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
+**La [disidratazione]({% post_url 2023-01-23-la-forza-dell-acqua %}) estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
 
-> Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”](/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html) — sonno e fame sono collegati, soprattutto d’estate.
+> Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”]({% post_url 2023-01-01-sonno-il-primo-regolatore-della-nostra-alimentazione %}) — sonno e fame sono collegati, soprattutto d’estate.
 
 ## 2. Sonno spezzato: grelina su, leptina giù
 
@@ -65,7 +65,7 @@ Se alle 23 sei ancora sveglia e hai fame, ripeti: acqua + tre cucchiai di yogurt
 
 ## Cosa eviterei in queste serate afose
 
-Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davvero, tengono il gusto dolce alto. **Due: un bicchiere di vino o spritz "per rilassarmi".** L'alcol frammenta ancora di più il sonno, ti svegli alle 3. **Tre: saltare il pranzo perché fa caldo.** Se salti, la sera il corpo presenta il conto con gli interessi. Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone — ne parliamo proprio nella prossima puntata: [“Bimbi a casa, pranzo in 10 minuti” — in arrivo](/blog/).
+Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davvero, tengono il gusto dolce alto. **Due: un bicchiere di vino o spritz "per rilassarmi".** L'alcol frammenta ancora di più il sonno, ti svegli alle 3. **Tre: saltare il pranzo perché fa caldo.** Se salti, la sera il corpo presenta il conto con gli interessi. Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone — ne parliamo proprio nella prossima puntata: [“Bimbi a casa, pranzo in 10 minuti”]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).
 
 ---
 
