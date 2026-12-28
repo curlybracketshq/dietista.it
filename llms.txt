@@ -1,3 +1,6 @@
+---
+sitemap: false
+---
 # dietista.it
 
 > Il sito della Dott.ssa Mara Micolucci, dietista, farmacista e dottoressa in Scienze e Tecniche Psicologiche. Articoli di nutrizione basati su evidenze, ricette pratiche e trascrizioni del podcast Briciole di Nutrizione. Contenuti in italiano, da Musile di Piave (VE).

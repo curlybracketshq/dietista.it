@@ -1,3 +1,6 @@
+---
+sitemap: false
+---
 # dietista.it — testo integrale
 
 > Testo completo degli articoli del blog e delle ricette di https://dietista.it, generato il 2026-12-28 da scripts/generate_llms_txt.py. Per l'indice ragionato vedi /llms.txt. I contenuti sono informazione generale e non sostituiscono il parere del medico.
@@ -86,7 +89,7 @@ E la domanda da farti la sera non è "ho rovinato tutto?". È "cosa mi sono godu
 
 - saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio
 - pesarti ogni mattina: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia
-- i [digiuni punitivi](https://dietista.it/2026/10/29/digiuno-intermittente.html) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
+- i [digiuni punitivi]({{ site.url }}{% post_url 2026-10-29-digiuno-intermittente %}) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
 - prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre
 
 ---
@@ -99,7 +102,7 @@ Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
 
 
 
-Per approfondire: [voglia di dolce la sera](https://dietista.it/2026/11/01/voglia-di-dolce-sera-autunno.html).
+Per approfondire: [voglia di dolce la sera]({{ site.url }}{% post_url 2026-11-01-voglia-di-dolce-sera-autunno %}).
 
 Le feste ti lasciano sensi di colpa? Seguimi su Instagram o scrivimi, e parliamone con calma: le feste si vivono, non si vincono. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -111,7 +114,7 @@ Fonte: https://dietista.it/2026/12/09/cavoli-verze-legumi-gonfiore-inverno.html
 Data: 2026-12-09
 Argomenti: pancia gonfia, microbiota, FODMAP, intestino, legumi
 
-Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia](https://dietista.it/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html): cavoli, verze e legumi.
+Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia]({{ site.url }}{% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}): cavoli, verze e legumi.
 
 Parto dalla domanda di ieri, una di quelle che sento ogni inverno: **"Dottoressa, con il freddo mangio più cavoli, verze e legumi e mi gonfio tantissimo: devo toglierli?"**
 
@@ -212,7 +215,7 @@ Prova stasera, e osserva cosa cambia senza giudicarti.
 
 
 
-Per approfondire: [psillio e regolarità](https://dietista.it/2026/09/11/psillio-fibra-regolarita.html).
+Per approfondire: [psillio e regolarità]({{ site.url }}{% post_url 2026-09-11-psillio-fibra-regolarita %}).
 
 Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -244,7 +247,7 @@ Qui però ci tengo a essere chiara. Se hai il colesterolo alto, soprattutto fami
 
 ## Il punto vero: le proteine della giornata
 
-Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata](https://dietista.it/2026/09/27/proteine-dopo-i-50-anni.html) e come le distribuisci.
+Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata]({{ site.url }}{% post_url 2026-09-27-proteine-dopo-i-50-anni %}) e come le distribuisci.
 
 Questa quota va divisa in tre o quattro pasti, ognuno con venti o quaranta grammi di proteine, in funzione delle tue caratteristiche. Più o meno ogni tre o quattro ore.
 
@@ -300,7 +303,7 @@ Perché l'alimentazione deve rispettarti, non punirti.
 
 
 
-Per approfondire: [creatina per donne in perimenopausa](https://dietista.it/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html).
+Per approfondire: [creatina per donne in perimenopausa]({{ site.url }}{% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}).
 
 La palestra è il tuo momento? Seguimi su Instagram o scrivimi, e organizziamo insieme i pasti intorno all'allenamento. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -316,7 +319,7 @@ Prima settimana con l'ora solare, e si sente: alle 5 è già buio, le sere sono 
 
 Ti rispondo subito con la parte più importante: no, non è mancanza di volontà, e no, non sei l'unica. Oggi ti spiego cosa cambia nel corpo quando manca la luce, così la voglia di dolce smette di sembrarti un difetto di carattere.
 
-> Collegato: del rapporto tra riposo e fame ho parlato in [Sonno, il primo regolatore della nostra alimentazione](https://dietista.it/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html), perché dormire poco o male cambia anche quello che ci va di mangiare.
+> Collegato: del rapporto tra riposo e fame ho parlato in [Sonno, il primo regolatore della nostra alimentazione]({{ site.url }}{% post_url 2023-01-01-sonno-il-primo-regolatore-della-nostra-alimentazione %}), perché dormire poco o male cambia anche quello che ci va di mangiare.
 
 ## Con l'autunno succedono tre cose assieme
 
@@ -403,7 +406,7 @@ E tu, a che ora arriva la tua voglia di dolce la sera?
 
 
 
-Per approfondire: [insalata di lenticchie, carota e limone](/ricette/insalata-lenticchie-carota-limone/), [fame serale in estate](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Per approfondire: [insalata di lenticchie, carota e limone](/ricette/insalata-lenticchie-carota-limone/), [fame serale in estate]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 Seguimi su Instagram o scrivimi: la sera ha bisogno di calore e riposo, non di rimproveri. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -419,7 +422,7 @@ Oggi parliamo di un tema che mi chiedete spessissimo: **il digiuno intermittente
 
 Se te lo sei chiesta anche tu, resta con me: oggi ti spiego cosa dice davvero la ricerca, quali sono i pro e i contro onesti, e da dove cominciare se vuoi provarlo senza stress.
 
-> Collegato: un mese fa parlavo di [proteine dopo i 50 anni](https://dietista.it/2026/09/27/proteine-dopo-i-50-anni.html), perché con una finestra di tempo ristretta distribuire bene le proteine diventa ancora più importante, soprattutto per le donne over 45.
+> Collegato: un mese fa parlavo di [proteine dopo i 50 anni]({{ site.url }}{% post_url 2026-09-27-proteine-dopo-i-50-anni %}), perché con una finestra di tempo ristretta distribuire bene le proteine diventa ancora più importante, soprattutto per le donne over 45.
 
 ## Non esiste un solo digiuno intermittente
 
@@ -470,7 +473,7 @@ Se già fai il 16:8, controlla il tuo primo pasto di oggi: è completo e mangiat
 
 ### Azione comportamentale: prova il 12:12
 
-Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena](https://dietista.it/2026/11/01/voglia-di-dolce-sera-autunno.html). Spesso basta già questo.
+Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 e fai colazione alle 8 (oppure cena alle 19, colazione alle 7). Le ore di digiuno sono quasi tutte quelle del sonno: in pratica significa solo niente [spuntini dopo cena]({{ site.url }}{% post_url 2026-11-01-voglia-di-dolce-sera-autunno %}). Spesso basta già questo.
 
 ### Cosa evitare questa settimana
 
@@ -487,7 +490,7 @@ E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
 
 
-Per approfondire: [forza dell'acqua](https://dietista.it/2023/01/23/la-forza-dell-acqua.html).
+Per approfondire: [forza dell'acqua]({{ site.url }}{% post_url 2023-01-23-la-forza-dell-acqua %}).
 
 Seguimi su Instagram o scrivimi, e capiamo insieme se il digiuno intermittente fa per te. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -503,7 +506,7 @@ La domanda di oggi è quella che avete anche seguito nel reel di Instagram: "Dot
 
 Se ti riconosci, resta con me: oggi ti do i numeri veri, quelli delle linee guida e quelli della ricerca, ti spiego perché la distribuzione conta più della quantità totale, e ti porto con me al supermercato a leggere l'etichetta di una barretta proteica.
 
-> Collegato: qualche settimana fa parlavo di [creatina in perimenopausa](https://dietista.it/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html), stesso tema, il muscolo, oggi visto dal lato dell'alimentazione.
+> Collegato: qualche settimana fa parlavo di [creatina in perimenopausa]({{ site.url }}{% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}), stesso tema, il muscolo, oggi visto dal lato dell'alimentazione.
 
 ## Il muscolo dopo i 50: quello che quasi nessuno dice
 
@@ -541,7 +544,7 @@ Due: isolati proteici, glicerina, sucralosio, aromi. Per la classificazione NOVA
 
 Tre: parte di quelle proteine a volte è collagene, che da solo è una proteina incompleta, manca di un aminoacido essenziale.
 
-Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con [due uova](https://dietista.it/2026/11/12/uova-e-palestra.html), un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
+Morale: la barretta non è veleno, in emergenza è meglio di saltare il pasto. Ma come abitudine quotidiana, circa 20 grammi di proteine li prendi anche con [due uova]({{ site.url }}{% post_url 2026-11-12-uova-e-palestra %}), un vasetto di yogurt greco, del tofu, una ricotta. Ingredienti che conosciamo, senza sorprese.
 
 ---
 
@@ -584,7 +587,7 @@ Argomenti: psillio, fibra solubile, regolarità, colesterolo, sazietà
 
 Apro con la domanda di Silvia: "Dottoressa, sento parlare di psillio per andare più regolare e per colesterolo e glicemia, ma ho paura di gonfiarmi ancora di più. Ha senso per me?" Se te lo sei chiesto anche tu, voglio dirti subito che ha senso chiederselo. Se hai provato la crusca e ti sei sentita un palloncino, è normale pensare "questo non fa per me".
 
-> Collegato: nelle scorse settimane parlavo di [creatina in perimenopausa](https://dietista.it/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html) e di [10.000 passi non obbligatori](https://dietista.it/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html), stesso filo: piccoli aiuti concreti, nessuna bacchetta magica.
+> Collegato: nelle scorse settimane parlavo di [creatina in perimenopausa]({{ site.url }}{% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}) e di [10.000 passi non obbligatori]({{ site.url }}{% post_url 2026-08-20-10-000-passi-muscolo-metabolismo-afa %}), stesso filo: piccoli aiuti concreti, nessuna bacchetta magica.
 
 ## Cos'è lo psillio, e perché non è un lassativo irritante
 
@@ -608,7 +611,7 @@ Non dice: che fa dimagrire da solo, che sgonfia la pancia in due giorni, che sos
 
 ## Sicurezza: acqua e farmaci, le due regole
 
-Prima regola, [l'acqua](https://dietista.it/2023/01/23/la-forza-dell-acqua.html). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
+Prima regola, [l'acqua]({{ site.url }}{% post_url 2023-01-23-la-forza-dell-acqua %}). Ogni dose va presa con almeno 200-250 ml d'acqua, mescolato e bevuto subito. Si parte sempre con una punta di cucchiaino, fino ad arrivare al dosaggio consigliato dal medico. Senza acqua può dare ostruzione.
 
 Seconda regola, i farmaci: va utilizzato lontano dai farmaci, perché può ridurne l'assorbimento.
 
@@ -654,7 +657,7 @@ Argomenti: creatina, perimenopausa, memoria, massa magra, integrazione, proteine
 
 Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata.
 
-> Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori](https://dietista.it/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html) e di [Ferragosto senza pensieri](https://dietista.it/2026/08/14/ferragosto-senza-pensieri.html) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
+> Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori]({{ site.url }}{% post_url 2026-08-20-10-000-passi-muscolo-metabolismo-afa %}) e di [Ferragosto senza pensieri]({{ site.url }}{% post_url 2026-08-14-ferragosto-senza-pensieri %}) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
 
 ## Ha senso sentirsi annebbiata in perimenopausa
 
@@ -680,7 +683,7 @@ Dice: sicurezza buona a 3-5g/die in adulti sani che bevono e non hanno problemi 
 
 ### Azione alimentare – proteine distribuite
 
-Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine](https://dietista.it/2026/09/27/proteine-dopo-i-50-anni.html) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
+Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine]({{ site.url }}{% post_url 2026-09-27-proteine-dopo-i-50-anni %}) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
 
 ### Azione comportamentale – 8 minuti forza leggera + sonno
 
@@ -715,7 +718,7 @@ Argomenti: movimento, estate, metabolismo, NEAT, camminata
 
 Se te lo sei chiesta anche tu, voglio dirti subito che ha senso sentirsi così. Quando salta la tua routine, quando sei più gonfia per il caldo, quando il sonno è leggero, il cervello va veloce e ti dice che stai buttando via i risultati. Non è mancanza di volontà. È che il caldo cambia tutto, e il corpo te lo sta comunicando.
 
-> Collegato: la scorsa settimana parlavo di [Ferragosto senza pensieri](https://dietista.it/2026/08/14/ferragosto-senza-pensieri.html), e prima di [gelato la sera con 36 gradi](https://dietista.it/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e di [pasta la sera d'estate](https://dietista.it/2026/08/02/pasta-sera-estate-carboidrati-caldo.html) – stesso filo d'estate: caldo che cambia fame e movimento, bisogno di gesti semplici.
+> Collegato: la scorsa settimana parlavo di [Ferragosto senza pensieri]({{ site.url }}{% post_url 2026-08-14-ferragosto-senza-pensieri %}), e prima di [gelato la sera con 36 gradi]({{ site.url }}{% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}), e di [pasta la sera d'estate]({{ site.url }}{% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}) – stesso filo d'estate: caldo che cambia fame e movimento, bisogno di gesti semplici.
 
 ## 1. Il NEAT: perché con 30 gradi ti muovi meno senza accorgertene
 
@@ -773,7 +776,7 @@ Argomenti: Ferragosto, estate, convivialità, stagionalità, idratazione
 
 Messaggio arrivato ieri. Ti dico subito: è normale avere paura. Ferragosto in Veneto è molto caldo, è un caldo che non molla, poi ci sono le lunghe tavolate, gli spritz che girano e in più ti vedi in costume, ti senti gonfia e pensi: devo essere brava. Io sono qui per togliere un po' di pressione e non aggiungere regole.
 
-> Collegato: la scorsa settimana parlavo di [gelato la sera con 36 gradi](https://dietista.it/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e prima di [pasta la sera d'estate](https://dietista.it/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e di [pranzo bimbi in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo d'estate: caldo, fame che cambia, bisogno di leggerezza.
+> Collegato: la scorsa settimana parlavo di [gelato la sera con 36 gradi]({{ site.url }}{% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}), e prima di [pasta la sera d'estate]({{ site.url }}{% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}), e di [pranzo bimbi in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}) – stesso filo d'estate: caldo, fame che cambia, bisogno di leggerezza.
 
 ## 1. Perché a Ferragosto ci sentiamo sotto esame
 
@@ -830,7 +833,7 @@ Argomenti: estate, fame emotiva, gelato, psicologia, idratazione, caldo
 
 Domanda arrivata ieri sera tardi. Se ti è successo anche una volta sola questa settimana, fermati un secondo. Non sei una frana. Sei stanca, accaldata, disidratata, e il tuo corpo sta cercando di sopravvivere.
 
-> Collegato: la scorsa settimana parlavo di [pasta la sera d'estate](https://dietista.it/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e prima ancora di [pranzo bimbi in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo estate: caldo, sonno, senso di colpa.
+> Collegato: la scorsa settimana parlavo di [pasta la sera d'estate]({{ site.url }}{% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}), e prima ancora di [pranzo bimbi in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}) – stesso filo estate: caldo, sonno, senso di colpa.
 
 ## 1. Perché con 36 gradi salti pranzo e la sera vuoi solo gelato
 
@@ -895,7 +898,7 @@ Argomenti: carboidrati, estate, falsi miti, sonno, idratazione
 
 È una domanda che sento da giugno in tante varianti. La prima cosa che ti dico: ti capisco, davvero. È estate, ti guardi allo specchio, ti senti gonfia, la prima idea è "tolgo i carboidrati la sera". È un pensiero comunissimo. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi a caldo più meno energia serale. Hai fatto una scelta logica, con quello che sapevi. Ora ti aggiungo un pezzo di fisiologia, così capiamo insieme.
 
-> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html), e due settimane fa di [caldo, insonnia e fame serale](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
+> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}), e due settimane fa di [caldo, insonnia e fame serale]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
 
 ## 1. Perché togliere i carboidrati la sera ti stanca col caldo — glicogeno e sali
 
@@ -949,7 +952,7 @@ Oggi approfondisco l'argomento del mio ultimo post su Instagram. Tutto nasce da 
 
 La prima cosa che ti dico: ti capisco. Davvero. **Non è disorganizzazione. È un sovraccarico di impegni estivi.** È normale che il pranzo diventi quello che c'è, quello che c'è in frigo. Sei stanca, e stai facendo del tuo meglio con le risorse che hai oggi.
 
-> Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
+> Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
 
 ## 1. Perché piadina e gelato a pranzo non bastano — glicemia
 
@@ -981,7 +984,7 @@ Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona es
 
 
 
-Per approfondire: [insalata di ceci, pomodorini e cetriolo](/ricette/insalata-ceci-pomodorini-cetriolo/), [pasta la sera in estate](https://dietista.it/2026/08/02/pasta-sera-estate-carboidrati-caldo.html).
+Per approfondire: [insalata di ceci, pomodorini e cetriolo](/ricette/insalata-ceci-pomodorini-cetriolo/), [pasta la sera in estate]({{ site.url }}{% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}).
 
 Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1003,9 +1006,9 @@ Succedono tre cose, tutte insieme.
 
 ## 1. Disidratazione estiva: confondi sete con fame
 
-**La [disidratazione](https://dietista.it/2023/01/23/la-forza-dell-acqua.html) estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
+**La [disidratazione]({{ site.url }}{% post_url 2023-01-23-la-forza-dell-acqua %}) estiva confonde sete con fame.** Sudiamo anche ferme in ufficio con l'aria condizionata che va e viene. Perdiamo acqua e sali, soprattutto sodio e magnesio. Quando sei anche solo lievemente disidratata, il segnale di sete arriva confuso, e il cervello lo legge come "ho bisogno di energia".
 
-> Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”](https://dietista.it/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html) — sonno e fame sono collegati, soprattutto d’estate.
+> Approfondimento: ne ho parlato anche in [“Sonno, il primo regolatore della nostra alimentazione”]({{ site.url }}{% post_url 2023-01-01-sonno-il-primo-regolatore-della-nostra-alimentazione %}) — sonno e fame sono collegati, soprattutto d’estate.
 
 ## 2. Sonno spezzato: grelina su, leptina giù
 
@@ -1035,7 +1038,7 @@ Se alle 23 sei ancora sveglia e hai fame, ripeti: acqua + tre cucchiai di yogurt
 
 ## Cosa eviterei in queste serate afose
 
-Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davvero, tengono il gusto dolce alto. **Due: un bicchiere di vino o spritz "per rilassarmi".** L'alcol frammenta ancora di più il sonno, ti svegli alle 3. **Tre: saltare il pranzo perché fa caldo.** Se salti, la sera il corpo presenta il conto con gli interessi. Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone — ne parliamo proprio nella prossima puntata: [“Bimbi a casa, pranzo in 10 minuti”](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
+Tre cose. **Uno: le bibite "zero" ghiacciate a ripetizione.** Non idratano davvero, tengono il gusto dolce alto. **Due: un bicchiere di vino o spritz "per rilassarmi".** L'alcol frammenta ancora di più il sonno, ti svegli alle 3. **Tre: saltare il pranzo perché fa caldo.** Se salti, la sera il corpo presenta il conto con gli interessi. Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone — ne parliamo proprio nella prossima puntata: [“Bimbi a casa, pranzo in 10 minuti”]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).
 
 ---
 
@@ -1055,7 +1058,7 @@ Fonte: https://dietista.it/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html
 Data: 2024-03-24
 Argomenti: microbiota, obesità, peso, fibre, probiotici
 
-> Se ti sei persa la quarta parte: [FODMAP, additivi e metalli pesanti: come difendere la pancia](https://dietista.it/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — recuperala, è la base su leaky gut e disbiosi.
+> Se ti sei persa la quarta parte: [FODMAP, additivi e metalli pesanti: come difendere la pancia]({{ site.url }}{% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %}) — recuperala, è la base su leaky gut e disbiosi.
 
 Buongiorno a tutti, buongiorno a tutte. Eccomi qui a rispondere alle domande lanciate con l'ultimo podcast.
 
@@ -1093,7 +1096,7 @@ Io sono Mara Micolucci, dietista e farmacista a Musile di Piave. Ci sentiamo all
 
 ---
 
-← [Quarta parte: FODMAP, additivi e metalli pesanti](https://dietista.it/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html)
+← [Quarta parte: FODMAP, additivi e metalli pesanti]({{ site.url }}{% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %})
 
 Mangi pulito, tante verdure, eppure il peso non si muove? Raccontami da quanto cerchi di dimagrire: seguimi su Instagram o scrivimi, senza giudizio. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1107,7 +1110,7 @@ Argomenti: FODMAP, leaky gut, additivi, metalli pesanti, microbiota
 
 Quarta puntata di “… e la Pancia non c’è più!”. Oggi parliamo di **FODMAP**, **additivi alimentari** e **metalli pesanti**, e del loro legame con gonfiore, disbiosi e leaky gut.
 
-> Se ti sei persa la terza parte: [stress, farmaci e alimentazione: le tre cause del gonfiore](https://dietista.it/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html) — recuperala, è la base per capire quello che segue.
+> Se ti sei persa la terza parte: [stress, farmaci e alimentazione: le tre cause del gonfiore]({{ site.url }}{% post_url 2023-03-29-e-la-pancia-non-c-e-piu-terza-parte %}) — recuperala, è la base per capire quello che segue.
 
 Eccoci qua, questi sono gli argomenti che tratterò, e cioè **<abbr>FODMAP</abbr>** (fermentable oligosaccharides, disaccharides, monosaccharides, and polyols), **additivi alimentari**, **metalli pesanti** e il loro legame con il **gonfiore di pancia**.
 
@@ -1161,7 +1164,7 @@ Quest'ultimo è un enzima prodotto dai batteri, usato per migliorare la consiste
 Terminiamo ora con un argomento più leggero, i FODMAP.<br>
 I FODMAP sono alimenti che contengono zuccheri come fruttosio, lattosio e alcuni dolcificanti che normalmente sono fermentati nell'intestino sano dal microbiota batterico.
 
-**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, [cavolo, carciofi, legumi](https://dietista.it/2026/12/09/cavoli-verze-legumi-gonfiore-inverno.html), eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
+**La dieta senza FODMAP è nata in Australia ed è utilizzata come una delle soluzioni al problema dell'intestino irritabile.** Questa dieta prevede l'eliminazione di alimenti come funghi, [cavolo, carciofi, legumi]({{ site.url }}{% post_url 2026-12-09-cavoli-verze-legumi-gonfiore-inverno %}), eccetera. Ma come capirete *è molto pericoloso avventurarsi da soli ad eliminare dei cibi essenziali come i legumi*. Ma si può fare se aiutati da un o una professionista a fare una cernita alimentare per un breve periodo e accompagnati anche dall'integrazione dei giusti probiotici per ridare al nostro intestino la capacità di digerire nuovamente quell'alimento.
 
 Andiamo ora alle conclusioni.<br>
 In sintesi: **non colpevolizziamo solo gli alimenti, questo o quello mi gonfia la pancia, ed eliminarlo, ma partire dalla qualità del cibo.**
@@ -1174,7 +1177,7 @@ E se ci si gonfia la pancia, leggiamolo come una richiesta di aiuto del nostro c
 
 ---
 
-Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?](https://dietista.it/2024/03/24/e-la-pancia-non-c-e-piu-quinta-parte.html)
+Io sono Mara. Ci sentiamo nella [quinta parte: il microbiota può farci ingrassare?]({{ site.url }}{% post_url 2024-03-24-e-la-pancia-non-c-e-piu-quinta-parte %})
 
 Pancia gonfia, FODMAP che non tolleri, sospetti di disbiosi? Raccontami la tua storia: seguimi su Instagram o scrivimi, e costruiamo insieme un piano che calma la pancia. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1198,7 +1201,7 @@ _Se l'intestino si carica di gas più del dovuto, è il segnale che il nostro mi
 
 Una delle capacità caratteristiche del nostro microbiota è quella della **resilienza**, e cioè la sua _capacità di tornare in equilibrio_ dopo una delle cause tra alimentazione, farmaci, stress, che lo ha squilibrato ed impoverito. Quando questo non è possibile, e cioè il nostro microbiota non è sufficientemente resiliente e fatica a tornare ricco come prima, allora questo è il momento di integrare con l'apporto di probiotici mirati. Pensate che se il nostro microbiota non è sufficientemente resiliente, può impiegare _sino a due anni per ripristinare l'eubiosi_, dopo ad esempio l'uso di antibiotici.
 
-Abbiamo già visto — nella [seconda parte sul microbiota](https://dietista.it/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) — che il microbiota disbiotico, in squilibrio, non sarà di grande aiuto per il nostro sistema immunitario, per il nostro umore e per la nostra digestione.
+Abbiamo già visto — nella [seconda parte sul microbiota]({{ site.url }}{% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) — che il microbiota disbiotico, in squilibrio, non sarà di grande aiuto per il nostro sistema immunitario, per il nostro umore e per la nostra digestione.
 
 ## Stress e asse intestino-cervello
 
@@ -1230,11 +1233,11 @@ E anche nel caso cambiassimo le nostre abitudini alimentari con l'assunzione di 
 
 ---
 
-Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui](https://dietista.it/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html) — e metterò sotto la lente anche additivi alimentari e metalli pesanti.
+Nel prossimo podcast vi parlerò di come i <abbr>FODMAP</abbr> influenzano la salute del nostro microbiota — [quarta parte qui]({{ site.url }}{% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %}) — e metterò sotto la lente anche additivi alimentari e metalli pesanti.
 
 ---
 
-← [Seconda parte: microbiota](https://dietista.it/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) | [Quarta parte: FODMAP →](https://dietista.it/2023/06/06/e-la-pancia-non-c-e-piu-quarta-parte.html)
+← [Seconda parte: microbiota]({{ site.url }}{% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) | [Quarta parte: FODMAP →]({{ site.url }}{% post_url 2023-06-06-e-la-pancia-non-c-e-piu-quarta-parte %})
 
 Stress, farmaci e alimentazione ti gonfiano la pancia? Seguimi su Instagram per la prossima parte, oppure scrivimi e indaghiamo insieme le cause. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1248,7 +1251,7 @@ Argomenti: microbiota, eubiosi, probiotici, pancia gonfia, intestino
 
 In questa seconda parte vi accompagnerò alla scoperta del **Microbiota**, una comunità di microrganismi che vivono in simbiosi con il corpo ospite, come il nostro, ma anche in quello animale e vegetale.
 
-Se vi siete persi la [prima parte sul gonfiore addominale](https://dietista.it/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html), recuperatela: lì spiego perché l’intestino è grande quanto un campo da basket e perché la pancia gonfia è un segnale da ascoltare.
+Se vi siete persi la [prima parte sul gonfiore addominale]({{ site.url }}{% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}), recuperatela: lì spiego perché l’intestino è grande quanto un campo da basket e perché la pancia gonfia è un segnale da ascoltare.
 
 ## Cos’è il microbiota: un organo dimenticato
 
@@ -1274,7 +1277,7 @@ Vi anticipo ora le principali cause di disbiosi. Esse sono: **l’alimentazione*
 
 Volevo così ripetervi quanto sia riduttivo dire, questo o quel cibo, mi gonfia la pancia.
 
-È proprio di queste tre cause — alimentazione, farmaci e stress — che parlo in dettaglio nella [terza parte: cause del gonfiore di pancia](https://dietista.it/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html).
+È proprio di queste tre cause — alimentazione, farmaci e stress — che parlo in dettaglio nella [terza parte: cause del gonfiore di pancia]({{ site.url }}{% post_url 2023-03-29-e-la-pancia-non-c-e-piu-terza-parte %}).
 
 ## Resilienza del microbiota
 
@@ -1288,7 +1291,7 @@ Quando il microbiota non è sufficientemente resiliente — dopo antibiotici, st
 
 ---
 
-← [Prima parte: l’intestino grande come un campo da basket](https://dietista.it/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html) | [Terza parte: stress, farmaci e alimentazione →](https://dietista.it/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html)
+← [Prima parte: l’intestino grande come un campo da basket]({{ site.url }}{% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}) | [Terza parte: stress, farmaci e alimentazione →]({{ site.url }}{% post_url 2023-03-29-e-la-pancia-non-c-e-piu-terza-parte %})
 
 Pancia gonfia dopo i pasti? Raccontami da quanto dura e cosa hai già provato: seguimi su Instagram o scrivimi, e costruiamo insieme un percorso su microbiota e alimentazione. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1326,9 +1329,9 @@ A dimostrare questo lavoro incessante di disinfezione c'è il fatto che _un gran
 
 Quindi possiamo dire che _se il gonfiore va oltre la norma è sicuramente un grido di aiuto da parte di questo organo meraviglioso_, che ci avvisa di una qualche alterazione, che non sarà necessariamente, o solo, di natura alimentare.
 
-Continua in [seconda parte sul microbiota](https://dietista.it/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html), dove entriamo nella flora batterica intestinale.
+Continua in [seconda parte sul microbiota]({{ site.url }}{% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}), dove entriamo nella flora batterica intestinale.
 
-Per la [soluzione a questo problema](https://dietista.it/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) ci sentiamo nella seconda parte del prossimo podcast.
+Per la [soluzione a questo problema]({{ site.url }}{% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) ci sentiamo nella seconda parte del prossimo podcast.
 
 ---
 
@@ -1374,7 +1377,7 @@ L’acqua arriva anche dagli alimenti: frutta, verdura, zuppe, centrifugati, per
 
 Per questo, quando parlo di quantità, parto da un minimo di sicurezza, incrementabile: **bevi almeno 1 litro d’acqua al giorno.** Sono circa 4-5 bicchieri distribuiti nella giornata, a sorsetti.
 
-Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E quando il caldo confonde sete e fame, ne parlo anche in [fame serale e disidratazione estiva](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Se puoi, riduci caffè e alcolici in eccesso: tendono a ridurre le riserve d’acqua e concentrano le urine. E quando il caldo confonde sete e fame, ne parlo anche in [fame serale e disidratazione estiva]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 Il primo segnale che stai andando nella direzione giusta? Il colore delle urine: più chiare, più diluite. È il tuo feedback immediato.
 
@@ -1384,7 +1387,7 @@ In sintesi: **almeno 1 litro d’acqua al giorno**, a sorsetti, come fosse un ve
 
 Mantenere un’idratazione ottimale è la strategia di longevità più semplice, più economica e più sottovalutata che abbiamo. Niente integratori miracolosi. Un bicchiere. Poi un altro.
 
-Io sono Mara, ci sentiamo alla prossima. Il tema sarà [il famigerato gonfiore della pancia](https://dietista.it/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html). Buona acqua.
+Io sono Mara, ci sentiamo alla prossima. Il tema sarà [il famigerato gonfiore della pancia]({{ site.url }}{% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}). Buona acqua.
 
 Bevi meno di un litro al giorno? Raccontami quanta acqua bevi davvero: seguimi su Instagram o scrivimi, senza giudizio, e costruiamo insieme la tua idratazione giusta. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1404,7 +1407,7 @@ Cerchiamo prima di tutto di capire meglio che cos’è. Allora vi farò un esemp
 
 ## Celiachia vs sensibilità: facciamo chiarezza
 
-Mi permetto di affrontare l’argomento sul glutine per aiutare a fare un po’ di chiarezza. _L’intolleranza vera al glutine è una condizione che va trattata seguendo una alimentazione seriamente priva di glutine e questa è la celiachia._ Ora c’è invece chi, per passa parola o per disperazione, ha deciso in autonomia di evitare alimenti come pasta, pane, o altri prodotti da forno a base di grano, semplicemente perché consigliati a farlo oppure perché diagnosticato, tra virgolette, da test privi di valenza scientifica, che andrebbero confermati eventualmente con test convalidati come ad esempio la ricerca nel sangue degli anticorpi anti-transglutaminasi. In questo caso c’è la convinzione che evitando alimenti con glutine si possano risolvere condizioni come il [gonfiore di pancia](https://dietista.it/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html) oppure un transitorio aumento di peso.
+Mi permetto di affrontare l’argomento sul glutine per aiutare a fare un po’ di chiarezza. _L’intolleranza vera al glutine è una condizione che va trattata seguendo una alimentazione seriamente priva di glutine e questa è la celiachia._ Ora c’è invece chi, per passa parola o per disperazione, ha deciso in autonomia di evitare alimenti come pasta, pane, o altri prodotti da forno a base di grano, semplicemente perché consigliati a farlo oppure perché diagnosticato, tra virgolette, da test privi di valenza scientifica, che andrebbero confermati eventualmente con test convalidati come ad esempio la ricerca nel sangue degli anticorpi anti-transglutaminasi. In questo caso c’è la convinzione che evitando alimenti con glutine si possano risolvere condizioni come il [gonfiore di pancia]({{ site.url }}{% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}) oppure un transitorio aumento di peso.
 
 ## Grani antichi e qualità: quando il glutine cambia
 
@@ -1418,7 +1421,7 @@ Dovete sapere che utilizzando alimenti senza glutine, e soprattutto senza una mo
 
 Quindi, perdonatemi se mi ripeto, **per chi non è realmente intollerante al glutine e non ha dimestichezza con questo tipo di dieta, evitarlo diventa solo un boomerang, specie se lo si fa per ritrovare la propria forma fisica.**
 
-Il nostro incontro termina qui ci sentiamo alla prossima, il tema sarà [l’acqua e l’idratazione](https://dietista.it/2023/01/23/la-forza-dell-acqua.html).
+Il nostro incontro termina qui ci sentiamo alla prossima, il tema sarà [l’acqua e l’idratazione]({{ site.url }}{% post_url 2023-01-23-la-forza-dell-acqua %}).
 
 Ti ritrovi a evitare il glutine senza una diagnosi? Seguimi su Instagram, oppure scrivimi e vediamo insieme se ha senso per te. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1444,7 +1447,7 @@ Cerchiamo ora di mettere ordine alle cose. La serotonina è il precursore, cioè
 
 ## Come il sonno regola la fame nervosa
 
-Sembra proprio che questi due ormoni si rincorrano, perché la nostra attività di giorno condizionerà la qualità del nostro sonno, che a sua volta regolerà l'asticella del nostro stress e la qualità del nostro appetito. Si, avete sentito bene, la qualità del nostro appetito e della nostra eventuale [fame nervosa](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Sembra proprio che questi due ormoni si rincorrano, perché la nostra attività di giorno condizionerà la qualità del nostro sonno, che a sua volta regolerà l'asticella del nostro stress e la qualità del nostro appetito. Si, avete sentito bene, la qualità del nostro appetito e della nostra eventuale [fame nervosa]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 _Quindi regolando il sonno, il risultato è anche quello di regolare la produzione di serotonina, renderla sufficiente a controllare il nostro appetito e/o la nostra fame nervosa._ Ecco di nuovo **il cerchio che si chiude, il sonno che può controllare la nostra alimentazione.**
 
@@ -1454,7 +1457,7 @@ Perciò possiamo aiutarci, migliorando la qualità del sonno con **prodotti natu
 
 Oppure possiamo aiutarci migliorando la qualità del giorno, con i **precursori naturali della serotonina, come grifonia, oppure alimenti come le ciliegie**, se fosse stagione, o qualche pezzetto di banana. In ogni caso **è buona abitudine fare una cena di facile digestione, evitare il caffè, e anche gli alcolici.**
 
-Bene, questo primo incontro termina qui. Sono felice di essere stata in vostra compagnia e per il prossimo argomento, cosa ne dite se [facciamo un po’ di chiarezza sul tema glutine](https://dietista.it/2023/01/08/glutine-facciamo-un-po-di-chiarezza.html)?
+Bene, questo primo incontro termina qui. Sono felice di essere stata in vostra compagnia e per il prossimo argomento, cosa ne dite se [facciamo un po’ di chiarezza sul tema glutine]({{ site.url }}{% post_url 2023-01-08-glutine-facciamo-un-po-di-chiarezza %})?
 
 A presto,
 Mara.
@@ -1473,7 +1476,7 @@ Argomenti: estate, pranzo freddo, panzanella, pomodoro, caldo
 
 Pane, pomodoro e cetriolo: il pranzo freddo che ti salva quando a mezzogiorno con 36 gradi non vuoi accendere nulla ma solo anguria non basta.
 
-Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](https://dietista.it/2026/08/09/gelato-sera-caldo-fame-emotiva.html).
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?]({{ site.url }}{% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}).
 
 ---
 
@@ -1485,7 +1488,7 @@ Argomenti: estate, yogurt, pesca, fame serale, snack
 
 Ciotola fresca di 2 minuti, perfetta quando con 36 gradi hai voglia di fresco ma vuoi restare leggera senza picco di zuccheri.
 
-Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](https://dietista.it/2026/08/09/gelato-sera-caldo-fame-emotiva.html).
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?]({{ site.url }}{% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}).
 
 ---
 
@@ -1497,7 +1500,7 @@ Argomenti: bimbi, ceci, senza glutine, pappa, estate
 
 Variante morbida per bimbi che rifiutano i legumi interi: crema rustica di ceci e mais, pronta in 5 minuti.
 
-Articolo collegato: [Bimbi a casa, pranzo in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).
 
 ---
 
@@ -1509,7 +1512,7 @@ Argomenti: pranzo veloce, bimbi, estate, ceci, meal prep, senza fornelli
 
 Il salva-pranzo di luglio firmato Mara Micolucci: ceci, pomodorini veneti, cetriolo. Zero fornelli, 10 minuti, bimbi sazi senza picco glicemico. Dal podcast “Bimbi a casa, pranzo in 10 minuti”.
 
-Articolo collegato: [Bimbi a casa, pranzo in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).
 
 ---
 
@@ -1521,7 +1524,7 @@ Argomenti: pranzo veloce, bimbi, estate, fagioli, senza fornelli
 
 Variante neutra del salva-pranzo Mara Micolucci: cannellini al posto dei ceci, menta fresca. Perfetta per bimbi che non amano i ceci.
 
-Articolo collegato: [Bimbi a casa, pranzo in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).
 
 ---
 
@@ -1533,7 +1536,7 @@ Argomenti: pranzo veloce, bimbi, estate, lenticchie, senza fornelli
 
 Terza variante salva-pranzo Mara Micolucci: lenticchie rosse + carota julienne + limone. Sempre freddo, sempre 10 minuti, sempre senza fornelli.
 
-Articolo collegato: [Bimbi a casa, pranzo in 10 minuti](https://dietista.it/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html).
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({{ site.url }}{% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).
 
 ---
 
@@ -1545,7 +1548,7 @@ Argomenti: idratazione, estate, fame serale, sonno, acqua
 
 Il primo passo serale quando arriva la fame nervosa con il caldo: idratazione intelligente. Acqua, sale, limone. Dieci minuti di attesa. Poi decidi se mangiare davvero.
 
-Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 ---
 
@@ -1559,7 +1562,7 @@ Una ciotola fresca, cremosa, dolce al punto giusto — la soluzione serale che u
 
 Non è mancanza di forza di volontà. È disidratazione, sonno spezzato, cervello stanco. Questa ciotola aiuta tutti e tre i meccanismi, in meno di due minuti.
 
-Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 ---
 
@@ -1571,6 +1574,6 @@ Argomenti: pranzo, estate, ceci, senza fornelli, meal prep
 
 Citata nel post fame serale 18 luglio: “Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone”. Ecco la scheda completa.
 
-Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](https://dietista.it/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà]({{ site.url }}{% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 ---
