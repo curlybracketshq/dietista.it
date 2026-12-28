@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/glutine-2023.jpg
+image_alt: "Pane e cereali senza glutine su tavolo di legno"
 layout: post
 title: Glutine, facciamo un po’ di chiarezza...
 seo_title: "Glutine: quando eliminarlo davvero?"
@@ -25,7 +27,7 @@ Cerchiamo prima di tutto di capire meglio che cos’è. Allora vi farò un esemp
 
 ## Celiachia vs sensibilità: facciamo chiarezza
 
-Mi permetto di affrontare l’argomento sul glutine per aiutare a fare un po’ di chiarezza. _L’intolleranza vera al glutine è una condizione che va trattata seguendo una alimentazione seriamente priva di glutine e questa è la celiachia._ Ora c’è invece chi, per passa parola o per disperazione, ha deciso in autonomia di evitare alimenti come pasta, pane, o altri prodotti da forno a base di grano, semplicemente perché consigliati a farlo oppure perché diagnosticato, tra virgolette, da test privi di valenza scientifica, che andrebbero confermati eventualmente con test convalidati come ad esempio la ricerca nel sangue degli anticorpi anti-transglutaminasi. In questo caso c’è la convinzione che evitando alimenti con glutine si possano risolvere condizioni come il [gonfiore di pancia](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html) oppure un transitorio aumento di peso.
+Mi permetto di affrontare l’argomento sul glutine per aiutare a fare un po’ di chiarezza. _L’intolleranza vera al glutine è una condizione che va trattata seguendo una alimentazione seriamente priva di glutine e questa è la celiachia._ Ora c’è invece chi, per passa parola o per disperazione, ha deciso in autonomia di evitare alimenti come pasta, pane, o altri prodotti da forno a base di grano, semplicemente perché consigliati a farlo oppure perché diagnosticato, tra virgolette, da test privi di valenza scientifica, che andrebbero confermati eventualmente con test convalidati come ad esempio la ricerca nel sangue degli anticorpi anti-transglutaminasi. In questo caso c’è la convinzione che evitando alimenti con glutine si possano risolvere condizioni come il [gonfiore di pancia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}) oppure un transitorio aumento di peso.
 
 ## Grani antichi e qualità: quando il glutine cambia
 

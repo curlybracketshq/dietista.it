@@ -2,7 +2,7 @@
 layout: post
 title: "Le feste senza sensi di colpa: quando il cibo è ovunque"
 seo_title: "Feste senza sensi di colpa: panettone, parenti che insistono e fame emotiva"
-description: "Panettone ovunque, cenoni e parenti che insistono: il controllo non si perde a tavola, si perde prima nella testa. Stress, cortisolo, effetto che importa e due gesti semplici per goderti le feste senza sensi di colpa."
+description: "Feste senza sensi di colpa: panettone, cenoni e abbuffate serali. Come goderti la tavola senza controllo punitivo né digiuni a gennaio."
 image: /assets/images/posts/panettone-feste-senza-sensi-di-colpa.jpg
 image_alt: "Una fetta di panettone su un piatto, accanto a una tazza di tè, mandarini e noci su una tavola natalizia"
 episode_id: 4H0IvLJym5t6nVVD2I3jnX
@@ -95,7 +95,7 @@ E la domanda da farti la sera non è "ho rovinato tutto?". È "cosa mi sono godu
 
 - saltare i pasti per risparmiare calorie prima della festa: arrivi affamata e mangi il doppio
 - pesarti ogni mattina: il peso oscilla con l'acqua e il sale, e il numero ti mette solo ansia
-- i [digiuni punitivi](/2026/10/29/digiuno-intermittente.html) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
+- i [digiuni punitivi]({% post_url 2026-10-29-digiuno-intermittente %}) il giorno dopo: il corpo non funziona a compensazioni, funziona a regolarità
 - prometterti diete ferree a gennaio: la promessa di gennaio è la scusa per mollare a dicembre
 
 ---
@@ -105,6 +105,10 @@ Chiudo con la frase che vorrei ti restasse: le feste non si vincono e non si per
 Una fetta di panettone non rovina niente, e il senso di colpa non ti protegge: ti protegge solo la prossima scelta, quella che fai con calma. Decidi prima cosa ti godrai davvero, mangiala seduta, con attenzione, e quando i parenti insistono rispondi con un sorriso: grazie, me lo godo dopo.
 
 Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
+
+
+
+Per approfondire: [voglia di dolce la sera]({% post_url 2026-11-01-voglia-di-dolce-sera-autunno %}).
 
 {% include cta-post.html message="Le feste ti lasciano sensi di colpa? Seguimi su Instagram o scrivimi, e parliamone con calma: le feste si vivono, non si vincono." %}
 

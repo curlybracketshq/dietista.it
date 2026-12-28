@@ -26,9 +26,11 @@ instructions:
   - "Spolvera mandorle e scorza di limone. Servi subito."
 nutrition_note: "Proteine che tengono, grassi buoni dalle mandorle, fibre dalla pesca. Evita il picco glicemico del gelato serale mangiato in piedi."
 tags: [estate, yogurt, pesca, fame serale, snack]
-source_post_url: /2026/08/09/gelato-sera-caldo-fame-emotiva.html
+source_post: 2026-08-09-gelato-sera-caldo-fame-emotiva
 source_post_title: "Gelato la sera con 36 gradi: fame, caldo o senso di colpa?"
 seo_title: "Yogurt greco pesca mandorle – ricetta estiva 2 min"
 ---
 
 Ciotola fresca di 2 minuti, perfetta quando con 36 gradi hai voglia di fresco ma vuoi restare leggera senza picco di zuccheri.
+
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?]({% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}).

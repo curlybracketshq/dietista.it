@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-seconda-2023.jpg
+image_alt: "Alimenti fermentati, kefir e yogurt in vasetti"
 layout: post
 title: ... e la Pancia non c'è più! (Seconda Parte)
 seo_title: "Microbiota intestinale: cos’è, eubiosi e disbiosi"
@@ -19,7 +21,7 @@ faq:
 
 In questa seconda parte vi accompagnerò alla scoperta del **Microbiota**, una comunità di microrganismi che vivono in simbiosi con il corpo ospite, come il nostro, ma anche in quello animale e vegetale.
 
-Se vi siete persi la [prima parte sul gonfiore addominale](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html), recuperatela: lì spiego perché l’intestino è grande quanto un campo da basket e perché la pancia gonfia è un segnale da ascoltare.
+Se vi siete persi la [prima parte sul gonfiore addominale]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}), recuperatela: lì spiego perché l’intestino è grande quanto un campo da basket e perché la pancia gonfia è un segnale da ascoltare.
 
 ## Cos’è il microbiota: un organo dimenticato
 
@@ -45,7 +47,7 @@ Vi anticipo ora le principali cause di disbiosi. Esse sono: **l’alimentazione*
 
 Volevo così ripetervi quanto sia riduttivo dire, questo o quel cibo, mi gonfia la pancia.
 
-È proprio di queste tre cause — alimentazione, farmaci e stress — che parlo in dettaglio nella [terza parte: cause del gonfiore di pancia](/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html).
+È proprio di queste tre cause — alimentazione, farmaci e stress — che parlo in dettaglio nella [terza parte: cause del gonfiore di pancia]({% post_url 2023-03-29-e-la-pancia-non-c-e-piu-terza-parte %}).
 
 ## Resilienza del microbiota
 
@@ -59,6 +61,6 @@ Quando il microbiota non è sufficientemente resiliente — dopo antibiotici, st
 
 ---
 
-← [Prima parte: l’intestino grande come un campo da basket](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html) | [Terza parte: stress, farmaci e alimentazione →](/2023/03/29/e-la-pancia-non-c-e-piu-terza-parte.html)
+← [Prima parte: l’intestino grande come un campo da basket]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}) | [Terza parte: stress, farmaci e alimentazione →]({% post_url 2023-03-29-e-la-pancia-non-c-e-piu-terza-parte %})
 
 {% include cta-post.html message="Pancia gonfia dopo i pasti? Raccontami da quanto dura e cosa hai già provato: seguimi su Instagram o scrivimi, e costruiamo insieme un percorso su microbiota e alimentazione." %}

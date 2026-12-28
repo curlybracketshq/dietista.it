@@ -2,9 +2,9 @@
 layout: post
 title: "Ognuno di noi è particolare: non devi fare 10.000 passi per stare meglio"
 seo_title: "10.000 passi non obbligatori: muscolo, metabolismo e NEAT con il caldo a Musile"
-description: "Ognuno di noi è particolare e speciale, non è necessario uniformarsi all'usanza di dover fare 10.000 passi al giorno per stare meglio. Cosa succede davvero con il caldo."
-image: /assets/images/recipes/insalata-estiva-ceci-cetrioli-pomodori-mais.jpg
-image_alt: "Insalata estiva con ceci, cetrioli, pomodorini e mais – fresca per caldo e NEAT"
+description: "10.000 passi, muscolo e metabolismo con l'afa: muoversi in estate senza perdere massa muscolare né arrivare esausta."
+image: /assets/images/posts/passi-muscolo-2026.jpg
+image_alt: "Scarpe da camminata su sentiero al mattino"
 episode_id: 7w36Ippr4vOCRWEHUxmMZq
 author: Mara Micolucci
 keywords: "10.000 passi, metabolismo lento, NEAT caldo, muscolo estate, camminata estate Veneto, dietista Musile di Piave, afa"
@@ -27,7 +27,7 @@ faq:
 
 Se te lo sei chiesta anche tu, voglio dirti subito che ha senso sentirsi così. Quando salta la tua routine, quando sei più gonfia per il caldo, quando il sonno è leggero, il cervello va veloce e ti dice che stai buttando via i risultati. Non è mancanza di volontà. È che il caldo cambia tutto, e il corpo te lo sta comunicando.
 
-> Collegato: la scorsa settimana parlavo di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html), e prima di [gelato la sera con 36 gradi](/2026/08/09/gelato-sera-caldo-fame-emotiva.html), e di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html) – stesso filo d'estate: caldo che cambia fame e movimento, bisogno di gesti semplici.
+> Collegato: la scorsa settimana parlavo di [Ferragosto senza pensieri]({% post_url 2026-08-14-ferragosto-senza-pensieri %}), e prima di [gelato la sera con 36 gradi]({% post_url 2026-08-09-gelato-sera-caldo-fame-emotiva %}), e di [pasta la sera d'estate]({% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}) – stesso filo d'estate: caldo che cambia fame e movimento, bisogno di gesti semplici.
 
 ## 1. Il NEAT: perché con 30 gradi ti muovi meno senza accorgertene
 

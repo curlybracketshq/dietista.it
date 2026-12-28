@@ -2,7 +2,7 @@
 layout: post
 title: "Uova e palestra: quante, come e perché non buttare il tuorlo"
 seo_title: "Uova e palestra: quante uova a settimana e perché il tuorlo non si butta"
-description: "Ti alleni cinque o sei ore a settimana e ti chiedi quante uova puoi mangiare? Le linee guida CREA, il range da quattro a sette per chi si allena e perché l'uovo intero batte l'albume."
+description: "Uova e palestra: proteine, colesterolo e pasti intorno all'allenamento. Cosa conta davvero per muscolo e recupero."
 image: /assets/images/posts/uova-in-camicia-avocado.jpg
 image_alt: "Due uova in camicia su pane integrale con avocado, il brunch del sabato della settimana tipo"
 episode_id: 5UnVWk4zqfRxEkfYjI9dZR
@@ -39,7 +39,7 @@ Qui però ci tengo a essere chiara. Se hai il colesterolo alto, soprattutto fami
 
 ## Il punto vero: le proteine della giornata
 
-Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata](/2026/09/27/proteine-dopo-i-50-anni.html) e come le distribuisci.
+Adesso la cosa più importante. Per conservare la massa muscolare non conta quante uova mangi, conta [quante proteine fai nell'arco della giornata]({% post_url 2026-09-27-proteine-dopo-i-50-anni %}) e come le distribuisci.
 
 Questa quota va divisa in tre o quattro pasti, ognuno con venti o quaranta grammi di proteine, in funzione delle tue caratteristiche. Più o meno ogni tre o quattro ore.
 
@@ -92,6 +92,10 @@ Se sei in salute e ti alleni, da quattro a sette uova intere a settimana sono un
 Se sei in salute e ti alleni, le uova sono un ottimo alleato, anche fino a una al giorno. Il tuorlo non si butta, ma il muscolo lo costruisci con i pasti completi e ben distribuiti, e con l'allenamento che stai già facendo.
 
 Perché l'alimentazione deve rispettarti, non punirti.
+
+
+
+Per approfondire: [creatina per donne in perimenopausa]({% post_url 2026-08-29-creatina-donne-perimenopausa-memoria-muscolo %}).
 
 {% include cta-post.html message="La palestra è il tuo momento? Seguimi su Instagram o scrivimi, e organizziamo insieme i pasti intorno all'allenamento." %}
 

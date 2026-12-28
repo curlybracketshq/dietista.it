@@ -1,4 +1,6 @@
 ---
+robots: "noindex,follow"
+sitemap: false
 layout: tag
 tag: meal prep
 title: "#meal prep"

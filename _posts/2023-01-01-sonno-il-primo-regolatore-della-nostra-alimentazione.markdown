@@ -33,7 +33,7 @@ Cerchiamo ora di mettere ordine alle cose. La serotonina è il precursore, cioè
 
 ## Come il sonno regola la fame nervosa
 
-Sembra proprio che questi due ormoni si rincorrano, perché la nostra attività di giorno condizionerà la qualità del nostro sonno, che a sua volta regolerà l'asticella del nostro stress e la qualità del nostro appetito. Si, avete sentito bene, la qualità del nostro appetito e della nostra eventuale [fame nervosa](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+Sembra proprio che questi due ormoni si rincorrano, perché la nostra attività di giorno condizionerà la qualità del nostro sonno, che a sua volta regolerà l'asticella del nostro stress e la qualità del nostro appetito. Si, avete sentito bene, la qualità del nostro appetito e della nostra eventuale [fame nervosa]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 _Quindi regolando il sonno, il risultato è anche quello di regolare la produzione di serotonina, renderla sufficiente a controllare il nostro appetito e/o la nostra fame nervosa._ Ecco di nuovo **il cerchio che si chiude, il sonno che può controllare la nostra alimentazione.**
 

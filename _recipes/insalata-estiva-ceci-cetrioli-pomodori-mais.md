@@ -31,9 +31,11 @@ nutrition_note: "Se salti il pranzo con il caldo, la sera il corpo presenta il c
 tips:
   - "Perfetto da portare in spiaggia / piscina in vaschetta ermetica con ghiaccino."
 tags: [pranzo, estate, ceci, senza fornelli, meal prep]
-source_post_url: /2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html
+source_post: 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta
 source_post_title: "Caldo, insonnia e fame serale: non è forza di volontà"
 seo_title: "Insalata estiva ceci pomodori mais – ricetta fresca"
 ---
 
 Citata nel post fame serale 18 luglio: “Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone”. Ecco la scheda completa.
+
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).

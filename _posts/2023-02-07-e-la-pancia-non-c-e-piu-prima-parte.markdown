@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-prima-2023.jpg
+image_alt: "Pasto leggero con verdure cotte, riso e tisana"
 layout: post
 title: ... e la Pancia non c'è più! (Prima Parte)
 seo_title: "Pancia gonfia: perché succede davvero"
@@ -43,7 +45,7 @@ A dimostrare questo lavoro incessante di disinfezione c'è il fatto che _un gran
 
 Quindi possiamo dire che _se il gonfiore va oltre la norma è sicuramente un grido di aiuto da parte di questo organo meraviglioso_, che ci avvisa di una qualche alterazione, che non sarà necessariamente, o solo, di natura alimentare.
 
-Continua in [seconda parte sul microbiota](/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html), dove entriamo nella flora batterica intestinale.
+Continua in [seconda parte sul microbiota]({% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}), dove entriamo nella flora batterica intestinale.
 
 Per la [soluzione a questo problema]({% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) ci sentiamo nella seconda parte del prossimo podcast.
 

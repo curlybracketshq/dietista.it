@@ -1,4 +1,6 @@
 ---
+robots: "noindex,follow"
+sitemap: false
 layout: recipe_tag
 tag: sonno
 title: "#sonno"

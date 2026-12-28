@@ -1,4 +1,6 @@
 ---
+robots: "noindex,follow"
+sitemap: false
 layout: tag
 tag: senso di colpa
 title: "#senso di colpa"

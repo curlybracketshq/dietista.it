@@ -2,9 +2,9 @@
 layout: post
 title: "Creatina per donne 45+: memoria, nebbia mentale e muscolo in perimenopausa — cosa dice davvero la scienza"
 seo_title: "Creatina donne 45+ perimenopausa: memoria, nebbia mentale e muscolo"
-description: "Creatina per donne in perimenopausa: cosa dice davvero la scienza su memoria, fatica mentale e massa magra, cosa non fa, e come parlarne con il medico in modo sicuro. Con 2 azioni semplici <2 min."
-image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
-image_alt: "Yogurt greco con pesche e mandorle – proteine distribuite per supporto muscolo e sazietà in perimenopausa"
+description: "Creatina per donne in perimenopausa: muscolo, memoria e stanchezza. Cosa dice la ricerca e come usarla con criterio."
+image: /assets/images/posts/creatina-2026.jpg
+image_alt: "Allenamento con manubri a casa e bicchiere d acqua"
 episode_id: 2FVIaUNUMViTM7JUtAeqsJ
 author: Mara Micolucci
 keywords: "creatina donne, perimenopausa, memoria, nebbia mentale, massa magra, sarcopenia femminile, integrazione consapevole, proteine distribuite, forza leggera, dietista Musile di Piave"
@@ -21,7 +21,7 @@ faq:
 
 Lucia mi scrive su Instagram: "Ho letto di uno studio che la creatina per la donna migliora la memoria e la funzione del cervello, riduce la fatica mentale e aiuta a mantenere massa magra invecchiando, cosa ne pensi?" Se te lo sei chiesta anche tu, voglio dirti subito che ha senso chiederselo. Sui social la creatina è presentata come soluzione unica per nebbia mentale e perdita di tono. La realtà è più sfumata.
 
-> Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori](/2026/08/20/10-000-passi-muscolo-metabolismo-afa.html) e di [Ferragosto senza pensieri](/2026/08/14/ferragosto-senza-pensieri.html) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
+> Collegato: la scorsa settimana parlavo di [10.000 passi non obbligatori]({% post_url 2026-08-20-10-000-passi-muscolo-metabolismo-afa %}) e di [Ferragosto senza pensieri]({% post_url 2026-08-14-ferragosto-senza-pensieri %}) – stesso filo d'estate: come mantenere muscolo e lucidità senza inseguire numeri perfetti.
 
 ## Ha senso sentirsi annebbiata in perimenopausa
 
@@ -47,7 +47,7 @@ Dice: sicurezza buona a 3-5g/die in adulti sani che bevono e non hanno problemi 
 
 ### Azione alimentare – proteine distribuite
 
-Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine](/2026/09/27/proteine-dopo-i-50-anni.html) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
+Oggi a pranzo fai il piatto proteine + fresco: 120g ceci già cotti o 80g sgombro o 2 uova, più pomodori e cetrioli, filo d'olio, pane piccolo se ti va. [Distribuire le proteine]({% post_url 2026-09-27-proteine-dopo-i-50-anni %}) – 20-30g a pasto – è più utile che fare tutto la sera. E bevi. Punta a un litro e mezzo al giorno, di più se fa caldo o ti alleni. La creatina senza acqua e proteine rende meno.
 
 ### Azione comportamentale – 8 minuti forza leggera + sonno
 

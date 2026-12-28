@@ -27,9 +27,11 @@ nutrition_note: "Consistenza morbida, gusto naturalmente dolce grazie al mais. S
 tips:
   - "Coinvolgi i bimbi nella scelta colore: 'rosso pomodoro o verde cetriolo?' Scelta guidata, non imposizione."
 tags: [bimbi, ceci, senza glutine, pappa, estate]
-source_post_url: /blog/bimbi-a-casa-pranzo-in-10-minuti/
+source_post: 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti
 source_post_title: "Bimbi a casa, pranzo in 10 minuti"
 seo_title: "Ceci schiacciati bimbi – crema mais Mara"
 ---
 
 Variante morbida per bimbi che rifiutano i legumi interi: crema rustica di ceci e mais, pronta in 5 minuti.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).

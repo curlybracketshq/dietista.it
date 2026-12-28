@@ -30,9 +30,11 @@ nutrition_note: "Lenticchie rosse piccole e dolci, ottima accettazione bimbi. Fe
 tips:
   - "Usa lenticchie in vetro già cotte: zero cottura, zero pensieri."
 tags: [pranzo veloce, bimbi, estate, lenticchie, senza fornelli]
-source_post_url: /blog/
-source_post_title: "Bimbi a casa, pranzo in 10 minuti — in arrivo"
+source_post: 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti
+source_post_title: "Bimbi a casa, pranzo in 10 minuti"
 seo_title: "Lenticchie carota limone – insalata bimbi 10 min"
 ---
 
 Terza variante salva-pranzo Mara Micolucci: lenticchie rosse + carota julienne + limone. Sempre freddo, sempre 10 minuti, sempre senza fornelli.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}).

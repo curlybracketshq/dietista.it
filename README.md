@@ -37,7 +37,7 @@ Sito Jekyll su `gh-pages` — `https://dietista.it` — repo `curlybracketshq/di
 - `_layouts/post.html` include già `{% include related_recipes.html %}` dopo `{{ content }}`.
 - `_includes/related_recipes.html` fa:
   - se `page.recipes` esiste → cerca ogni slug in `site.recipes` (`rec.path contains slug`) e renderizza card con immagine, titolo, tempo.
-  - altrimenti fallback: `site.recipes | where: "source_post_url", page.url` (auto-link via `source_post_url` nelle ricette).
+  - altrimenti fallback: ricette il cui `source_post` (basename del post, es. `2026-07-24-bimbi-a-casa-pranzo-in-10-minuti`) è contenuto in `page.path`. Nei link nel corpo usare `{% post_url <basename> %}`, mai URL scritti a mano.
 - Risultato: aggiorni la ricetta in `_recipes/*.md` e si aggiorna ovunque è citata.
 - Esempio vivo: posts estate 2026 (`2026-07-18`, `2026-07-24`, `2026-08-02`, `2026-08-09`, `2026-08-14`) già migrati a questo sistema.
 

@@ -29,7 +29,7 @@ tips:
   - "Se hai cenato leggerissimo, aggiungi 2 gallette di mais con un cucchiaino di crema di mandorle."
   - "Alle 23 ancora sveglia? Ripeti: acqua + tre cucchiai di yogurt. Senza commenti interiori cattivi."
 tags: [fame serale, estate, snack, yogurt, sonno]
-source_post_url: /2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html
+source_post: 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta
 source_post_title: "Caldo, insonnia e fame serale: non è forza di volontà"
 seo_title: "Ciotola estiva yogurt e pesca – ricetta anti fame serale"
 ---
@@ -37,3 +37,5 @@ seo_title: "Ciotola estiva yogurt e pesca – ricetta anti fame serale"
 Una ciotola fresca, cremosa, dolce al punto giusto — la soluzione serale che uso tantissimo a luglio con le pazienti a Musile di Piave quando arrivano le notti tropicali.
 
 Non è mancanza di forza di volontà. È disidratazione, sonno spezzato, cervello stanco. Questa ciotola aiuta tutti e tre i meccanismi, in meno di due minuti.
+
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).

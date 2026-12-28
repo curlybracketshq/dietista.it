@@ -2,7 +2,7 @@
 layout: post
 title: "Cavoli, verze e legumi: il gonfiore d'inverno"
 seo_title: "Cavoli e legumi ti gonfiano? FODMAP, fermentazione e perché non devi toglierli"
-description: "Con il freddo mangi più cavoli, verze e legumi e la pancia si gonfia? Non devi toglierli: fermentano, ed è un lavoro normale dell'intestino. FODMAP, adattamento del microbiota, ammollo, porzione piccola e dieci minuti di camminata."
+description: "Cavoli, verze e legumi in inverno: perché gonfiano e come mangiarli senza rinunciare a fibre, sazietà e intestino sereno."
 image: /assets/images/posts/verza-cavolfiore-legumi-inverno.jpg
 image_alt: "Verza, cavolfiore e broccoli su un tavolo di legno, accanto a una ciotola di lenticchie e fagioli borlotti"
 episode_id: 4moVFWGE7UEPMjO5mAhhfY
@@ -19,7 +19,7 @@ faq:
     a: "Tre gesti in cucina e due a tavola. In cucina: l'ammollo di una notte se li cuoci da secchi, buttando l'acqua dell'ammollo; una porzione piccola, con una verdura o un cereale accanto, non il piatto pieno; la cottura lunga, perché i legumi ben cotti, quasi cremosi, fermentano meno di quelli al dente. Se usi quelli in scatola, prendili al naturale e sciacquali sotto l'acqua. A tavola: mastica piano, con la posata giù tra un boccone e l'altro, e dopo cena fai dieci minuti di camminata, anche in casa. Prova per due settimane e osserva cosa cambia."
 ---
 
-Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia](/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html): cavoli, verze e legumi.
+Oggi parliamo proprio di inverno, di zuppe e di [pancia gonfia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}): cavoli, verze e legumi.
 
 Parto dalla domanda di ieri, una di quelle che sento ogni inverno: **"Dottoressa, con il freddo mangio più cavoli, verze e legumi e mi gonfio tantissimo: devo toglierli?"**
 
@@ -117,6 +117,10 @@ Chiudo con la frase che vorrei ti restasse: cavoli, verze e legumi non sono il p
 Il gonfiore d'inverno si gestisce con le dosi, l'ammollo, la masticazione e dieci minuti di camminata, non con le eliminazioni. Tieni i legumi nel piatto, in porzione piccola, e lascia che l'intestino si alleni: tra due settimane la stessa zuppa ti gonfierà di meno.
 
 Prova stasera, e osserva cosa cambia senza giudicarti.
+
+
+
+Per approfondire: [psillio e regolarità]({% post_url 2026-09-11-psillio-fibra-regolarita %}).
 
 {% include cta-post.html message="Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni." %}
 

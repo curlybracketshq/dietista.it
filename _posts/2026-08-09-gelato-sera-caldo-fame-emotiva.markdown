@@ -3,8 +3,8 @@ layout: post
 title: "Gelato la sera con 36 gradi: fame, caldo o senso di colpa?"
 seo_title: "Gelato sera caldo: fame emotiva estiva e cosa fare in 2 minuti"
 description: "Con 36 gradi non hai fame di giorno e la sera ti butti sul gelato? È normale: caldo, zuccheri bassi e perfezionismo estivo. Cosa fare in 2 minuti."
-image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
-image_alt: "Yogurt greco con pesche e mandorle – alternativa fresca serale"
+image: /assets/images/posts/gelato-sera-2026.jpg
+image_alt: "Coppetta di gelato al tramonto in estate"
 episode_id: 1ZQUt9n44yOvjE80lAywVV
 author: Mara Micolucci
 keywords: "gelato sera, fame emotiva caldo, senso di colpa estate, alimentazione emotiva, dietista Musile di Piave, afa 36 gradi"
@@ -27,7 +27,7 @@ faq:
 
 Domanda arrivata ieri sera tardi. Se ti è successo anche una volta sola questa settimana, fermati un secondo. Non sei una frana. Sei stanca, accaldata, disidratata, e il tuo corpo sta cercando di sopravvivere.
 
-> Collegato: la scorsa settimana parlavo di [pasta la sera d'estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html), e prima ancora di [pranzo bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html) – stesso filo estate: caldo, sonno, senso di colpa.
+> Collegato: la scorsa settimana parlavo di [pasta la sera d'estate]({% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}), e prima ancora di [pranzo bimbi in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}) – stesso filo estate: caldo, sonno, senso di colpa.
 
 ## 1. Perché con 36 gradi salti pranzo e la sera vuoi solo gelato
 
@@ -73,5 +73,9 @@ Trucco pratico: non tenere vaschetta da 1 kg "per famiglia" se sai che sera sei 
 Se con questo caldo ti senti in lotta col cibo la sera, non è colpa tua. È il corpo che chiede aiuto nel modo che conosce. Possiamo insegnargli un modo più gentile.
 
 Anche a te capita con questo caldo? Qual è la tua sera difficile?
+
+
+
+Per approfondire: [ciotola yogurt, pesca e mandorle](/ricette/ciotola-estiva-yogurt-pesca-mandorle/).
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi, non è colpa tua: troviamo insieme un modo più gentile per la sera." %}

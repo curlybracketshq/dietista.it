@@ -1,7 +1,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- assign _seo_title = page.seo_title | default: page.title -%}
-<title>{% if _seo_title %}{{ _seo_title | escape }} | {% endif %}{{ site.title | default: "Dott.ssa Mara Micolucci - Dietista" }}</title>
+<title>{% if page.url == "/" %}{{ _seo_title | escape }}{% elsif _seo_title %}{{ _seo_title | escape }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+{% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
 <meta name="description" content="{{ page.description | default: site.description | default: 'Dietista, Farmacista, Dott.ssa in Scienze e Tecniche Psicologiche. Consulenze online e in presenza.' }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="alternate" type="text/plain" title="Guida per assistenti AI (llms.txt)" href="{{ '/llms.txt' | relative_url }}">
@@ -45,7 +46,6 @@
 <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
 <meta property="article:author" content="Mara Micolucci">
 <meta property="article:section" content="Nutrizione">
-{% if page.keywords %}<meta name="keywords" content="{{ page.keywords }}">{% endif %}
 {% endif %}
 
 {%- if page.url == "/" -%}

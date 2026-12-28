@@ -25,9 +25,10 @@ permalink: /ricette/
       <a href="{{ r.url | relative_url }}"><img src="{{ r.image | relative_url }}" alt="" style="width:120px;height:90px;object-fit:cover;border-radius:10px"></a>
       {% endif %}
     </div>
-    {% if r.source_post_url %}
+    {% assign r_source_post = nil %}{% if r.source_post %}{% assign r_source_post = site.posts | where_exp: "p", "p.path contains r.source_post" | first %}{% endif %}
+    {% if r_source_post %}
     <div style="margin-top:10px;font-size:.85em">
-      <a href="{{ r.source_post_url | relative_url }}">Vedi nel blog →</a>
+      <a href="{{ r_source_post.url | relative_url }}">Vedi nel blog →</a>
     </div>
     {% endif %}
   </article>

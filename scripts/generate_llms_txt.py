@@ -7,8 +7,10 @@ Reads _posts/ (*.markdown, *.md) and _recipes/*.md, and writes llms.txt
 Run after adding or updating a post or a recipe:
     python3 scripts/generate_llms_txt.py
 
-Both files are plain text with no front matter, so Jekyll copies them to the
-live site as-is. Do not edit the generated files by hand.
+Both files start with empty front matter, so Jekyll processes them as Liquid
+templates: {% post_url %} tags copied from post bodies expand at build time
+(prefixed with {{ site.url }} for absolute links), and the front matter itself
+is stripped from the output. Do not edit the generated files by hand.
 """
 
 import re
@@ -51,6 +53,15 @@ def parse_file(path):
         body,
     )
     body = body.replace("{% include disclaimer.html %}", "")
+    # Leave {% post_url %} for Jekyll to expand (empty front matter on the
+    # generated files); prefix {{ site.url }} so llms links stay absolute.
+    body = re.sub(r"\{%\s*post_url\s", "{{ site.url }}{% post_url ", body)
+    # Anything else Liquid-shaped would be executed by Jekyll at build time:
+    # fail loudly instead of leaking it into llms-full.txt.
+    leftover = [t for t in re.findall(r"\{%.*?%\}|\{\{.*?\}\}", body)
+                if not t.startswith("{% post_url ") and t != "{{ site.url }}"]
+    if leftover:
+        raise SystemExit(f"{path}: unhandled Liquid in body: {leftover}")
     return fm, body.strip()
 
 
@@ -216,7 +227,7 @@ def build_llms_txt(posts, recipes):
         f"- [Mappa del sito]({SITE_URL}/sitemap.xml): elenco completo delle pagine del sito."
     )
     lines.append("")
-    return "\n".join(lines) + "\n"
+    return "---\nsitemap: false\n---\n" + "\n".join(lines) + "\n"
 
 
 def build_llms_full_txt(posts, recipes):
@@ -260,7 +271,7 @@ def build_llms_full_txt(posts, recipes):
         lines.append("")
         lines.append("---")
         lines.append("")
-    return "\n".join(lines)
+    return "---\nsitemap: false\n---\n" + "\n".join(lines)
 
 
 def main():

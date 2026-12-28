@@ -3,8 +3,8 @@ layout: post
 title: "Pasta la sera d'estate: perché toglierla ti stanca"
 seo_title: "Pasta sera estate: carboidrati, caldo, mal di testa"
 description: "Con questo caldo togliere pane e pasta la sera può spiegare mal di testa e stanchezza estiva. Glicogeno, sali, sonno e la pasta fredda da 70 grammi."
-image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
-image_alt: "Pasta fredda estiva con pomodorini, cetriolo e olio – piatto serale veloce"
+image: /assets/images/posts/pasta-sera-2026.jpg
+image_alt: "Piatto di pasta con pomodori e basilico la sera"
 episode_id: 3G9rHd5KST3FUnu57xevBR
 author: Mara Micolucci
 keywords: "pasta sera, carboidrati estivi, mal di testa caldo, glicogeno, dietista Musile di Piave"
@@ -31,7 +31,7 @@ faq:
 
 È una domanda che sento da giugno in tante varianti. La prima cosa che ti dico: ti capisco, davvero. È estate, ti guardi allo specchio, ti senti gonfia, la prima idea è "tolgo i carboidrati la sera". È un pensiero comunissimo. Non sei pigra, non ti manca la volontà. Sei stanca perché il corpo sta cercando di adattarsi a caldo più meno energia serale. Hai fatto una scelta logica, con quello che sapevi. Ora ti aggiungo un pezzo di fisiologia, così capiamo insieme.
 
-> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti](/2026/07/24/bimbi-a-casa-pranzo-in-10-minuti.html), e due settimane fa di [caldo, insonnia e fame serale](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
+> Approfondimento collegato: la scorsa settimana parlavo di [pranzi bimbi in 10 minuti]({% post_url 2026-07-24-bimbi-a-casa-pranzo-in-10-minuti %}), e due settimane fa di [caldo, insonnia e fame serale]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}) — stesso fil rouge estate: sonno, energia, e senso di colpa alimentare. Oggi guardiamo i carboidrati serali.
 
 ## 1. Perché togliere i carboidrati la sera ti stanca col caldo — glicogeno e sali
 
@@ -64,5 +64,9 @@ Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare ma
 Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con questo caldo?
 
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buona pasta fredda serale.
+
+
+
+Per approfondire: [insalata estiva di ceci](/ricette/insalata-estiva-ceci-cetrioli-pomodori-mais/).
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi: sul tuo caso ci lavoriamo insieme, piano piano." %}

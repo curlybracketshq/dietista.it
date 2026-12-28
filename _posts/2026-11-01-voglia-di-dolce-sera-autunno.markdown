@@ -2,9 +2,9 @@
 layout: post
 title: "Voglia di dolce la sera in autunno: luce, sonno e piatto caldo"
 seo_title: "Voglia di dolce la sera in autunno: perché succede e cosa fare"
-description: "Con l'ora solare la voglia di dolce arriva sul divano ogni sera: non è mancanza di volontà, sono luce, stanchezza e abitudine. Il piatto caldo e la pausa calda che cambiano la serata."
-image: /assets/images/recipes/insalata-lenticchie-carota-limone.jpg
-image_alt: "Insalata di lenticchie, carote e limone: i legumi del piatto caldo serale che sazia davvero"
+description: "Voglia di dolce la sera in autunno: perché arriva, cosa la alimenta e come gestirla senza sensi di colpa."
+image: /assets/images/posts/dolce-sera-2026.jpg
+image_alt: "Dolce serale autunnale con cioccolato e yogurt"
 episode_id: 1S9iXt8XX77wkcoJQRV5Kp
 author: Mara Micolucci
 keywords: "voglia di dolce sera, autunno voglia dolce, ora solare stanchezza, piatto caldo sera, tisana sera, luce mattina ritmo sonno"
@@ -26,7 +26,7 @@ Prima settimana con l'ora solare, e si sente: alle 5 è già buio, le sere sono 
 
 Ti rispondo subito con la parte più importante: no, non è mancanza di volontà, e no, non sei l'unica. Oggi ti spiego cosa cambia nel corpo quando manca la luce, così la voglia di dolce smette di sembrarti un difetto di carattere.
 
-> Collegato: del rapporto tra riposo e fame ho parlato in [Sonno, il primo regolatore della nostra alimentazione](/2023/01/01/sonno-il-primo-regolatore-della-nostra-alimentazione.html), perché dormire poco o male cambia anche quello che ci va di mangiare.
+> Collegato: del rapporto tra riposo e fame ho parlato in [Sonno, il primo regolatore della nostra alimentazione]({% post_url 2023-01-01-sonno-il-primo-regolatore-della-nostra-alimentazione %}), perché dormire poco o male cambia anche quello che ci va di mangiare.
 
 ## Con l'autunno succedono tre cose assieme
 
@@ -110,6 +110,10 @@ La voglia di dolce la sera in autunno non dice niente di brutto su di te. Dice c
 Prova stasera il piatto caldo e la pausa calda, e osserva cosa cambia senza giudicarti.
 
 E tu, a che ora arriva la tua voglia di dolce la sera?
+
+
+
+Per approfondire: [insalata di lenticchie, carota e limone](/ricette/insalata-lenticchie-carota-limone/), [fame serale in estate]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}).
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi: la sera ha bisogno di calore e riposo, non di rimproveri." %}
 

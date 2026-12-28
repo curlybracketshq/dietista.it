@@ -3,8 +3,8 @@ layout: post
 title: "Bimbi a casa, pranzo in 10 minuti — senza impazzire"
 seo_title: "Pranzo bimbi estate: 10 minuti, senza sensi di colpa"
 description: "Bimbi a casa da scuola: come organizzare un pranzo fresco in due minuti, senza fornelli. Glicemia e salva-pranzo con ceci, pomodorini e cetriolo."
-image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
-image_alt: "Insalata ceci, pomodorini e cetriolo – salva-pranzo estivo"
+image: /assets/images/posts/bimbi-pranzo-2026.jpg
+image_alt: "Pranzo per bimbi con ceci, mais e verdure"
 episode_id: 2jDfDfowYTEVYvTG81fkuP
 author: Mara Micolucci
 keywords: "pranzo bimbi estate, meal prep famiglia, insalata ceci, pranzo veloce 10 minuti, dietista Musile di Piave, senso di colpa cibo"
@@ -30,7 +30,7 @@ Oggi approfondisco l'argomento del mio ultimo post su Instagram. Tutto nasce da 
 
 La prima cosa che ti dico: ti capisco. Davvero. **Non è disorganizzazione. È un sovraccarico di impegni estivi.** È normale che il pranzo diventi quello che c'è, quello che c'è in frigo. Sei stanca, e stai facendo del tuo meglio con le risorse che hai oggi.
 
-> Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
+> Approfondimento: la scorsa settimana parlavo di [fame serale e insonnia estiva]({% post_url 2026-07-18-caldo-insonnia-fame-serale-non-e-forza-di-volonta %}) — sonno e fame sono collegati. Oggi guardiamo il pranzo diurno con i bimbi, stessa empatia, azione diversa.
 
 ## 1. Perché piadina e gelato a pranzo non bastano — glicemia
 
@@ -59,5 +59,9 @@ Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdur
 Anche a te capita il pranzo salva-giornata? Qual è il tuo salva-pranzo veloce con i bimbi a casa? Scrivimelo nei commenti, leggo tutto, rispondo.
 
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buon pranzo fresco.
+
+
+
+Per approfondire: [insalata di ceci, pomodorini e cetriolo](/ricette/insalata-ceci-pomodorini-cetriolo/), [pasta la sera in estate]({% post_url 2026-08-02-pasta-sera-estate-carboidrati-caldo %}).
 
 {% include cta-post.html message="Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti." %}
