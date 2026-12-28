@@ -1,0 +1,95 @@
+---
+layout: default
+title: Per i dietisti
+description: Dietista in Italia? Candidati gratis come dietista fondatore su dietista.it e ricevi richieste di pazienti nella tua città o online.
+---
+
+<style>
+.waitlist{max-width:760px;margin-inline:auto;padding:40px 20px 48px}
+.waitlist h1{margin:0 0 8px}
+.waitlist .card{margin-top:24px}
+.waitlist label{display:block;font-weight:600;margin:18px 0 6px}
+.waitlist input[type="text"],.waitlist input[type="email"],.waitlist select,.waitlist textarea{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--border,#d8e2dc);border-radius:10px;font:inherit;background:#fff}
+.waitlist .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-top:20px}
+.waitlist .consent input{margin-top:4px}
+.waitlist button{margin-top:22px;border:0;cursor:pointer;font:inherit}
+.waitlist .status{margin-top:16px;font-weight:600}
+.waitlist .hp{position:absolute;left:-9999px}
+</style>
+
+<div class="waitlist">
+  <h1>Sei un dietista?</h1>
+  <p class="lead muted">Stiamo valutando una directory italiana per aiutare le persone a trovare un dietista nella propria città o online. Cerchiamo i primi dietisti fondatori.</p>
+  <ul>
+    <li>Profilo gratuito nella fase di lancio, nessuna commissione sulle consulenze</li>
+    <li>Richieste di pazienti in base a città, modalità e specializzazione</li>
+    <li>Visibilità dai contenuti di dietista.it: blog, podcast e social</li>
+    <li>Nessun impegno: ti contattiamo prima di pubblicare qualsiasi profilo</li>
+  </ul>
+  <p>Il servizio non è ancora attivo: stiamo raccogliendo le candidature per capire se c'è interesse sufficiente a partire.</p>
+
+  <div class="card">
+    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST">
+      <input type="hidden" name="_subject" value="Candidatura dietista fondatore dietista.it">
+      <input type="hidden" name="tipo" value="dietista">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <label for="nome">Nome e cognome</label>
+      <input id="nome" type="text" name="nome" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" autocomplete="email" required>
+
+      <label for="citta">Città e provincia dello studio</label>
+      <input id="citta" type="text" name="citta" placeholder="Es. Treviso (TV)" required>
+
+      <label for="albo">Iscrizione all'albo</label>
+      <input id="albo" type="text" name="albo" placeholder="Es. Ordine TSRM e PSTRP, n. iscrizione" required>
+
+      <label for="specializzazioni">Specializzazioni</label>
+      <input id="specializzazioni" type="text" name="specializzazioni" placeholder="Es. perdita di peso, sport, gravidanza" required>
+
+      <label for="modalita">Consulenze online?</label>
+      <select id="modalita" name="modalita">
+        <option value="presenza e online">Sì, in presenza e online</option>
+        <option value="solo presenza">Solo in presenza</option>
+        <option value="solo online">Solo online</option>
+      </select>
+
+      <label for="sito">Sito web o Instagram <span class="muted small">(facoltativo)</span></label>
+      <input id="sito" type="text" name="sito" placeholder="Es. instagram.com/nome">
+
+      <label for="messaggio">Vuoi aggiungere qualcosa? <span class="muted small">(facoltativo)</span></label>
+      <textarea id="messaggio" name="messaggio" rows="3"></textarea>
+
+      <label class="consent">
+        <input type="checkbox" name="consenso" value="sì" required>
+        <span>Acconsento a essere ricontattato via email per la candidatura a dietista.it. Ho letto la <a href="/privacy/">privacy</a>.</span>
+      </label>
+
+      <button class="btn btn-primary" type="submit">Candidati gratis</button>
+      <p class="status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <p class="muted small" style="margin-top:20px">Cerchi un dietista? <a href="/trova-un-dietista/">Iscriviti alla lista d'attesa pazienti</a>.</p>
+</div>
+
+<script>
+document.getElementById('waitlist-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.target, status = document.getElementById('form-status');
+  var btn = form.querySelector('button[type="submit"]');
+  btn.disabled = true; status.textContent = 'Invio in corso…';
+  fetch('https://formsubmit.co/ajax/info@dietista.it', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(Object.fromEntries(new FormData(form)))
+  }).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    form.reset(); status.textContent = 'Grazie per la candidatura. Ti ricontatteremo via email.';
+  }).catch(function () {
+    status.innerHTML = 'Invio non riuscito. Scrivici a <a href="mailto:info@dietista.it?subject=Candidatura%20dietista%20fondatore">info@dietista.it</a>.';
+  }).finally(function () { btn.disabled = false; });
+});
+</script>
