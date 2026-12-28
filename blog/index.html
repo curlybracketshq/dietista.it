@@ -4,9 +4,9 @@ wide: true
 title: Blog
 description: Articoli, guide pratiche e riflessioni su nutrizione, benessere e rapporto con il cibo.
 ---
-<div class="blog-grid">
+<div class="list-stack">
 {% for post in site.posts %}
-  {% include post_preview.html post=post %}
+  {% include post_preview.html post=post layout="row" %}
 {% endfor %}
 </div>
 {% if site.posts.size == 0 %}
