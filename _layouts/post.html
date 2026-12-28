@@ -1,0 +1,107 @@
+---
+layout: default
+---
+<div class="page-wrapper">
+  <div class="container">
+    <nav class="breadcrumbs"><a href="{{ '/blog/' | relative_url }}">← Torna al blog</a></nav>
+    <article class="post-card post-article" itemscope itemtype="https://schema.org/BlogPosting">
+      <header class="post-header">
+        <h1 itemprop="headline">{{ page.title }}</h1>
+        <div class="post-meta muted small">
+          {% if page.date %}<time itemprop="datePublished" datetime="{{ page.date | date_to_xmlschema }}">Pubblicato il {% include date_it.html date=page.date %}</time>{% endif %}
+          {% if page.author %} · <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">{{ page.author }}</span></span>{% else %} · <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Mara Micolucci</span></span>{% endif %}
+        </div>
+        {% if page.description %}<p class="visually-hidden" itemprop="description">{{ page.description | escape }}</p>{% endif %}
+      </header>
+      {% if page.image %}
+      <figure class="post-hero">
+        {% assign _webp = page.image | replace: ".jpg", ".webp" %}<picture><source srcset="{{ _webp | relative_url }}" type="image/webp"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="675" fetchpriority="high" decoding="async" itemprop="image"></picture>
+      </figure>
+      {% endif %}
+      {% if page.episode_id %}
+      <div class="embed">
+        {% include embed.html episode_id=page.episode_id %}
+      </div>
+      {% endif %}
+      <div class="post-content" itemprop="articleBody">
+        {{ content }}
+      </div>
+      {% include related_recipes.html %}
+      {% if page.tags %}
+      <footer class="post-footer" style="margin-top:24px; font-size:0.9em; color:#666; display:flex; flex-wrap:wrap; gap:6px 8px; align-items:center">
+        <span>Argomenti:</span>
+        {% for tag in page.tags %}<a href="{{ '/blog/tag/' | relative_url }}{{ tag | slugify }}/">#{{ tag }}</a>{% endfor %}
+      </footer>
+      {% endif %}
+    </article>
+    {% if page.faq %}<section class="faq" aria-label="Domande frequenti"><h2>Domande frequenti</h2>{% for item in page.faq %}<h3>{{ item.q }}</h3><p>{{ item.a }}</p>{% endfor %}</section>{% endif %}
+    {% include related-posts.html %}
+  </div>
+</div>
+
+{%- if page.image -%}
+{%- capture _jsonld_image -%}{{ page.image | absolute_url }}{%- endcapture -%}
+{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ page.url | absolute_url }}#post",
+      "headline": "{{ page.title | escape }}",
+      "description": "{{ page.description | strip_newlines | escape }}",
+{% if _jsonld_image %}      "image": "{{ _jsonld_image }}",
+{% endif %}      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+      "author": {
+        "@type": "Person",
+        "name": "Mara Micolucci",
+        "url": "https://dietista.it",
+        "jobTitle": "Dietista, Farmacista",
+        "sameAs": ["{{ site.instagram }}", "{{ site.facebook }}"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "dietista.it",
+        "url": "https://dietista.it"
+      },
+      "mainEntityOfPage": "{{ page.url | absolute_url }}",
+      "inLanguage": "it-IT",
+      "isPartOf": { "@id": "https://dietista.it/#website" }
+    }{% if page.episode_id %},
+    {
+      "@type": "PodcastEpisode",
+      "@id": "{{ page.url | absolute_url }}#podcast",
+      "name": "{{ page.title | escape }}",
+      "description": "{{ page.description | strip_newlines | escape }}",
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "associatedMedia": {
+        "@type": "MediaObject",
+        "contentUrl": "https://open.spotify.com/episode/{{ page.episode_id }}"
+      },
+      "partOfSeries": {
+        "@type": "PodcastSeries",
+        "name": "Briciole di Nutrizione",
+        "url": "{{ site.podcast_spotify }}"
+      }
+    }{% endif %}{% if page.faq %},
+    {
+      "@type": "FAQPage",
+      "@id": "{{ page.url | absolute_url }}#faq",
+      "mainEntity": [
+        {% for item in page.faq %}
+        {
+          "@type": "Question",
+          "name": {{ item.q | jsonify }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ item.a | jsonify }}
+          }
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }{% endif %}
+  ]
+}
+</script>
