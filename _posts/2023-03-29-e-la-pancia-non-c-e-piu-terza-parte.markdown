@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-terza-2023.jpg
+image_alt: "Ciotola ricca di fibre con legumi e verdure"
 layout: post
 title: "... e la Pancia non c'è più! (Terza Parte)"
 seo_title: "Gonfiore di pancia: stress, farmaci e cibo"

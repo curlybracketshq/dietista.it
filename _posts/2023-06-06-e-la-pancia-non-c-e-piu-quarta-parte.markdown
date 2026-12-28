@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-quarta-2023.jpg
+image_alt: "Piatto piccolo di verdure in un pasto tranquillo"
 layout: post
 title: ... e la Pancia non c'è più! (Quarta Parte)
 seo_title: "FODMAP, additivi e metalli pesanti: pancia"

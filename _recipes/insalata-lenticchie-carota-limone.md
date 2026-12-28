@@ -36,3 +36,5 @@ seo_title: "Lenticchie carota limone – insalata bimbi 10 min"
 ---
 
 Terza variante salva-pranzo Mara Micolucci: lenticchie rosse + carota julienne + limone. Sempre freddo, sempre 10 minuti, sempre senza fornelli.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).

@@ -3,8 +3,8 @@ layout: post
 title: "Psillio, regolarità e colesterolo: cosa dice la scienza e come usarlo in sicurezza"
 seo_title: "Psillio per regolarità, colesterolo e glicemia: guida sicura"
 description: "Psillio e paura di gonfiarti? Cos'è, perché regolarizza l'intestino, cosa dice la ricerca su colesterolo e glicemia, e come usarlo in sicurezza."
-image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
-image_alt: "Insalata di ceci con pomodorini e cetriolo – fibra da legumi e verdure, la base prima di valutare lo psillio"
+image: /assets/images/posts/psillio-2026.jpg
+image_alt: "Cucchiaio di bucce di psillio e bicchiere d acqua"
 episode_id: 75c0e3s0KjV6FLdAFJrVyr
 author: Mara Micolucci
 keywords: "psillio, psyllium, fibra solubile, regolarità intestinale, gonfiore, colesterolo LDL, glicemia, sazietà, Plantago ovata, dietista Musile di Piave"

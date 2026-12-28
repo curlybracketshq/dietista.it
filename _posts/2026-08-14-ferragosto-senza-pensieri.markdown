@@ -3,8 +3,8 @@ layout: post
 title: "Ferragosto senza pensieri!"
 seo_title: "Ferragosto senza pensieri: consigli non regole per serenità e convivialità"
 description: "Per Ferragosto consigli, non regole, serenità e convivialità sono le parole d'ordine. Come goderti pranzo, mare e famiglia senza sensi di colpa."
-image: /assets/images/recipes/insalata-estiva-ceci-cetrioli-pomodori-mais.jpg
-image_alt: "Insalata estiva con ceci, cetrioli, pomodorini e mais – fresca per Ferragosto"
+image: /assets/images/posts/ferragosto-2026.jpg
+image_alt: "Tavola estiva di Ferragosto con anguria e insalata"
 episode_id: 5TzC3fIv3G9Ni7zXP3Q4Y5
 author: Mara Micolucci
 keywords: "Ferragosto alimentazione, consigli Ferragosto, convivialità, serenità a tavola, dietista Musile di Piave, pranzo Ferragosto leggero"

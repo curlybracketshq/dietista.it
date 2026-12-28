@@ -33,3 +33,5 @@ seo_title: "Ceci schiacciati bimbi – crema mais Mara"
 ---
 
 Variante morbida per bimbi che rifiutano i legumi interi: crema rustica di ceci e mais, pronta in 5 minuti.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti](/blog/bimbi-a-casa-pranzo-in-10-minuti/).

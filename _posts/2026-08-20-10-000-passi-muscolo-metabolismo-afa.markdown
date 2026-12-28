@@ -2,9 +2,9 @@
 layout: post
 title: "Ognuno di noi è particolare: non devi fare 10.000 passi per stare meglio"
 seo_title: "10.000 passi non obbligatori: muscolo, metabolismo e NEAT con il caldo a Musile"
-description: "Ognuno di noi è particolare e speciale, non è necessario uniformarsi all'usanza di dover fare 10.000 passi al giorno per stare meglio. Cosa succede davvero con il caldo."
-image: /assets/images/recipes/insalata-estiva-ceci-cetrioli-pomodori-mais.jpg
-image_alt: "Insalata estiva con ceci, cetrioli, pomodorini e mais – fresca per caldo e NEAT"
+description: "10.000 passi, muscolo e metabolismo con l'afa: muoversi in estate senza perdere massa muscolare né arrivare esausta."
+image: /assets/images/posts/passi-muscolo-2026.jpg
+image_alt: "Scarpe da camminata su sentiero al mattino"
 episode_id: 7w36Ippr4vOCRWEHUxmMZq
 author: Mara Micolucci
 keywords: "10.000 passi, metabolismo lento, NEAT caldo, muscolo estate, camminata estate Veneto, dietista Musile di Piave, afa"

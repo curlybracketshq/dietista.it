@@ -2,7 +2,7 @@
 layout: post
 title: "Cavoli, verze e legumi: il gonfiore d'inverno"
 seo_title: "Cavoli e legumi ti gonfiano? FODMAP, fermentazione e perché non devi toglierli"
-description: "Con il freddo mangi più cavoli, verze e legumi e la pancia si gonfia? Non devi toglierli: fermentano, ed è un lavoro normale dell'intestino. FODMAP, adattamento del microbiota, ammollo, porzione piccola e dieci minuti di camminata."
+description: "Cavoli, verze e legumi in inverno: perché gonfiano e come mangiarli senza rinunciare a fibre, sazietà e intestino sereno."
 image: /assets/images/posts/verza-cavolfiore-legumi-inverno.jpg
 image_alt: "Verza, cavolfiore e broccoli su un tavolo di legno, accanto a una ciotola di lenticchie e fagioli borlotti"
 episode_id: 4moVFWGE7UEPMjO5mAhhfY
@@ -117,6 +117,10 @@ Chiudo con la frase che vorrei ti restasse: cavoli, verze e legumi non sono il p
 Il gonfiore d'inverno si gestisce con le dosi, l'ammollo, la masticazione e dieci minuti di camminata, non con le eliminazioni. Tieni i legumi nel piatto, in porzione piccola, e lascia che l'intestino si alleni: tra due settimane la stessa zuppa ti gonfierà di meno.
 
 Prova stasera, e osserva cosa cambia senza giudicarti.
+
+
+
+Per approfondire: [psillio e regolarità](/2026/09/11/psillio-fibra-regolarita.html).
 
 {% include cta-post.html message="Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni." %}
 

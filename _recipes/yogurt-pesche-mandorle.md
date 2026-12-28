@@ -32,3 +32,5 @@ seo_title: "Yogurt greco pesca mandorle – ricetta estiva 2 min"
 ---
 
 Ciotola fresca di 2 minuti, perfetta quando con 36 gradi hai voglia di fresco ma vuoi restare leggera senza picco di zuccheri.
+
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](/2026/08/09/gelato-sera-caldo-fame-emotiva.html).

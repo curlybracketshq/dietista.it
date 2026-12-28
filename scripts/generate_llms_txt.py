@@ -51,6 +51,11 @@ def parse_file(path):
         body,
     )
     body = body.replace("{% include disclaimer.html %}", "")
+    def _expand_post_url(m):
+        name = m.group(1)
+        d = re.match(r"(\d{4})-(\d{2})-(\d{2})-(.+)", name)
+        return f"{SITE_URL}/{d.group(1)}/{d.group(2)}/{d.group(3)}/{d.group(4)}.html" if d else m.group(0)
+    body = re.sub(r"\{%\s*post_url\s+([^\s%]+)\s*%\}", _expand_post_url, body)
     return fm, body.strip()
 
 

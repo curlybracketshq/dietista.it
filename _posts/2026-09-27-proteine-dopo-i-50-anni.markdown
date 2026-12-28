@@ -2,9 +2,9 @@
 layout: post
 title: "Proteine dopo i 50 anni: quante te ne servono davvero (e la verità sulle barrette)"
 seo_title: "Proteine dopo i 50 anni: fabbisogno, distribuzione e barrette proteiche"
-description: "Perdi tono alle braccia dopo i 50? Quante proteine servono davvero, perché distribuirle nei tre pasti conta più di aumentarle, e cosa dice davvero l'etichetta delle barrette proteiche."
-image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
-image_alt: "Yogurt greco con pesche e mandorle – l'ancora proteica della colazione, alternativa vera alle barrette"
+description: "Proteine dopo i 50 anni: quante servono davvero per muscolo e sazietà, e come distribuirle nella giornata senza esagerare."
+image: /assets/images/posts/proteine-50-2026.jpg
+image_alt: "Alimenti proteici: uova, yogurt, legumi e pesce"
 episode_id: 37Ne4hGjB45CsjbPCLl1Ci
 author: Mara Micolucci
 keywords: "proteine donne 50 anni, fabbisogno proteico, sarcopenia, tono muscolare, proteine a colazione, barrette proteiche, distribuire proteine, perdita muscolo menopausa"
@@ -91,6 +91,10 @@ Per tre giorni, a ogni pasto, chiediti solo: ci sono circa 25 grammi di proteine
 Dopo i 50 anni non devi mangiare come un'atleta, devi solo dare al tuo muscolo tre stimoli al giorno, a colazione, a pranzo e a cena. Il muscolo non chiede la perfezione, chiede costanza. Scegli domani la tua ancora proteica della colazione e fammi sapere come va.
 
 Ti riconosci in questa descrizione? Quante proteine mangi a colazione, la verità?
+
+
+
+Per approfondire: .
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi: scegli la tua ancora proteica a colazione e fammi sapere come va." %}
 

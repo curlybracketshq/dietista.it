@@ -7,7 +7,7 @@ layout: default
     <article class="post-card" itemscope itemtype="https://schema.org/BlogPosting">
       {% if page.image %}
       <figure class="post-hero" style="margin:0 0 20px">
-        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" style="width:100%;height:auto;border-radius:14px;display:block" itemprop="image">
+        {% assign _webp = page.image | replace: ".jpg", ".webp" %}<picture><source srcset="{{ _webp | relative_url }}" type="image/webp"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="675" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:14px;display:block" itemprop="image"></picture>
       </figure>
       {% endif %}
       <header class="post-header">
@@ -34,6 +34,7 @@ layout: default
       </footer>
       {% endif %}
     </article>
+    {% if page.faq %}<section class="faq" aria-label="Domande frequenti"><h2>Domande frequenti</h2>{% for item in page.faq %}<h3>{{ item.q }}</h3><p>{{ item.a }}</p>{% endfor %}</section>{% endif %}
     {% include related-posts.html %}
   </div>
 </div>

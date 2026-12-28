@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-quinta-2024.jpg
+image_alt: "Insalata colorata mangiata con calma"
 layout: post
 title: ... e la Pancia non c'è più! (Quinta parte)
 seo_title: "Microbiota e peso: perché non dimagrisci"

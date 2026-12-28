@@ -1,4 +1,6 @@
 ---
+robots: "noindex,follow"
+sitemap: false
 layout: tag
 tag: falsi miti
 title: "#falsi miti"

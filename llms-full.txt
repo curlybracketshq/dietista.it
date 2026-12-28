@@ -1,6 +1,6 @@
 # dietista.it — testo integrale
 
-> Testo completo degli articoli del blog e delle ricette di https://dietista.it, generato il 2026-12-27 da scripts/generate_llms_txt.py. Per l'indice ragionato vedi /llms.txt. I contenuti sono informazione generale e non sostituiscono il parere del medico.
+> Testo completo degli articoli del blog e delle ricette di https://dietista.it, generato il 2026-12-28 da scripts/generate_llms_txt.py. Per l'indice ragionato vedi /llms.txt. I contenuti sono informazione generale e non sostituiscono il parere del medico.
 
 ## Articoli del blog
 
@@ -96,6 +96,10 @@ Chiudo con la frase che vorrei ti restasse: le feste non si vincono e non si per
 Una fetta di panettone non rovina niente, e il senso di colpa non ti protegge: ti protegge solo la prossima scelta, quella che fai con calma. Decidi prima cosa ti godrai davvero, mangiala seduta, con attenzione, e quando i parenti insistono rispondi con un sorriso: grazie, me lo godo dopo.
 
 Prova alla prossima festa, e osserva cosa cambia senza giudicarti.
+
+
+
+Per approfondire: [voglia di dolce la sera](/2026/11/01/voglia-di-dolce-sera-autunno.html).
 
 Le feste ti lasciano sensi di colpa? Seguimi su Instagram o scrivimi, e parliamone con calma: le feste si vivono, non si vincono. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -206,6 +210,10 @@ Il gonfiore d'inverno si gestisce con le dosi, l'ammollo, la masticazione e diec
 
 Prova stasera, e osserva cosa cambia senza giudicarti.
 
+
+
+Per approfondire: [psillio e regolarità](/2026/09/11/psillio-fibra-regolarita.html).
+
 Il gonfiore d'inverno ti blocca con legumi e cavoli? Seguimi su Instagram o scrivimi, e lo gestiamo insieme con dosi e ammollo, senza eliminazioni. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
 ---
@@ -289,6 +297,10 @@ Se sei in salute e ti alleni, da quattro a sette uova intere a settimana sono un
 Se sei in salute e ti alleni, le uova sono un ottimo alleato, anche fino a una al giorno. Il tuorlo non si butta, ma il muscolo lo costruisci con i pasti completi e ben distribuiti, e con l'allenamento che stai già facendo.
 
 Perché l'alimentazione deve rispettarti, non punirti.
+
+
+
+Per approfondire: [creatina per donne in perimenopausa](/2026/08/29/creatina-donne-perimenopausa-memoria-muscolo.html).
 
 La palestra è il tuo momento? Seguimi su Instagram o scrivimi, e organizziamo insieme i pasti intorno all'allenamento. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -389,6 +401,10 @@ Prova stasera il piatto caldo e la pausa calda, e osserva cosa cambia senza giud
 
 E tu, a che ora arriva la tua voglia di dolce la sera?
 
+
+
+Per approfondire: [insalata di lenticchie, carota e limone](/ricette/insalata-lenticchie-carota-limone/), [fame serale in estate](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+
 Seguimi su Instagram o scrivimi: la sera ha bisogno di calore e riposo, non di rimproveri. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
 ---
@@ -469,6 +485,10 @@ Moda o strategia utile? Entrambe. È una moda quando viene venduta come soluzion
 
 E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
 
+
+
+Per approfondire: [forza dell'acqua](/2023/01/23/la-forza-dell-acqua.html).
+
 Seguimi su Instagram o scrivimi, e capiamo insieme se il digiuno intermittente fa per te. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
 ---
@@ -547,6 +567,10 @@ Per tre giorni, a ogni pasto, chiediti solo: ci sono circa 25 grammi di proteine
 Dopo i 50 anni non devi mangiare come un'atleta, devi solo dare al tuo muscolo tre stimoli al giorno, a colazione, a pranzo e a cena. Il muscolo non chiede la perfezione, chiede costanza. Scegli domani la tua ancora proteica della colazione e fammi sapere come va.
 
 Ti riconosci in questa descrizione? Quante proteine mangi a colazione, la verità?
+
+
+
+Per approfondire: .
 
 Seguimi su Instagram o scrivimi: scegli la tua ancora proteica a colazione e fammi sapere come va. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -853,6 +877,10 @@ Se con questo caldo ti senti in lotta col cibo la sera, non è colpa tua. È il 
 
 Anche a te capita con questo caldo? Qual è la tua sera difficile?
 
+
+
+Per approfondire: [ciotola yogurt, pesca e mandorle](/ricette/ciotola-estiva-yogurt-pesca-mandorle/).
+
 Seguimi su Instagram o scrivimi, non è colpa tua: troviamo insieme un modo più gentile per la sera. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
 ---
@@ -901,6 +929,10 @@ Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con qu
 
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buona pasta fredda serale.
 
+
+
+Per approfondire: [insalata estiva di ceci](/ricette/insalata-estiva-ceci-cetrioli-pomodori-mais/).
+
 Seguimi su Instagram o scrivimi: sul tuo caso ci lavoriamo insieme, piano piano. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
 ---
@@ -946,6 +978,10 @@ Allora, ricapitolando: **pranzo bimbi a casa, due minuti. Legume freddo + verdur
 Anche a te capita il pranzo salva-giornata? Qual è il tuo salva-pranzo veloce con i bimbi a casa? Scrivimelo nei commenti, leggo tutto, rispondo.
 
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buon pranzo fresco.
+
+
+
+Per approfondire: [insalata di ceci, pomodorini e cetriolo](/ricette/insalata-ceci-pomodorini-cetriolo/), [pasta la sera in estate](/2026/08/02/pasta-sera-estate-carboidrati-caldo.html).
 
 Seguimi su Instagram e raccontamelo, oppure scrivimi: costruiamo insieme il tuo pranzo in due minuti. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1292,7 +1328,7 @@ Quindi possiamo dire che _se il gonfiore va oltre la norma è sicuramente un gri
 
 Continua in [seconda parte sul microbiota](/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html), dove entriamo nella flora batterica intestinale.
 
-Per la [soluzione a questo problema]({% post_url 2023-02-21-e-la-pancia-non-c-e-piu-seconda-parte %}) ci sentiamo nella seconda parte del prossimo podcast.
+Per la [soluzione a questo problema](https://dietista.it/2023/02/21/e-la-pancia-non-c-e-piu-seconda-parte.html) ci sentiamo nella seconda parte del prossimo podcast.
 
 ---
 
@@ -1348,7 +1384,7 @@ In sintesi: **almeno 1 litro d’acqua al giorno**, a sorsetti, come fosse un ve
 
 Mantenere un’idratazione ottimale è la strategia di longevità più semplice, più economica e più sottovalutata che abbiamo. Niente integratori miracolosi. Un bicchiere. Poi un altro.
 
-Io sono Mara, ci sentiamo alla prossima. Il tema sarà [il famigerato gonfiore della pancia]({% post_url 2023-02-07-e-la-pancia-non-c-e-piu-prima-parte %}). Buona acqua.
+Io sono Mara, ci sentiamo alla prossima. Il tema sarà [il famigerato gonfiore della pancia](https://dietista.it/2023/02/07/e-la-pancia-non-c-e-piu-prima-parte.html). Buona acqua.
 
 Bevi meno di un litro al giorno? Raccontami quanta acqua bevi davvero: seguimi su Instagram o scrivimi, senza giudizio, e costruiamo insieme la tua idratazione giusta. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1382,7 +1418,7 @@ Dovete sapere che utilizzando alimenti senza glutine, e soprattutto senza una mo
 
 Quindi, perdonatemi se mi ripeto, **per chi non è realmente intollerante al glutine e non ha dimestichezza con questo tipo di dieta, evitarlo diventa solo un boomerang, specie se lo si fa per ritrovare la propria forma fisica.**
 
-Il nostro incontro termina qui ci sentiamo alla prossima, il tema sarà [l’acqua e l’idratazione]({% post_url 2023-01-23-la-forza-dell-acqua %}).
+Il nostro incontro termina qui ci sentiamo alla prossima, il tema sarà [l’acqua e l’idratazione](https://dietista.it/2023/01/23/la-forza-dell-acqua.html).
 
 Ti ritrovi a evitare il glutine senza una diagnosi? Seguimi su Instagram, oppure scrivimi e vediamo insieme se ha senso per te. È un'informazione generale e non sostituisce il parere del medico: per il tuo caso personale, allergie, intolleranze o terapie in corso serve una valutazione individuale. Se hai patologie, segui terapie o hai dubbi, parlane con il tuo medico prima di cambiare l'alimentazione.
 
@@ -1418,7 +1454,7 @@ Perciò possiamo aiutarci, migliorando la qualità del sonno con **prodotti natu
 
 Oppure possiamo aiutarci migliorando la qualità del giorno, con i **precursori naturali della serotonina, come grifonia, oppure alimenti come le ciliegie**, se fosse stagione, o qualche pezzetto di banana. In ogni caso **è buona abitudine fare una cena di facile digestione, evitare il caffè, e anche gli alcolici.**
 
-Bene, questo primo incontro termina qui. Sono felice di essere stata in vostra compagnia e per il prossimo argomento, cosa ne dite se [facciamo un po’ di chiarezza sul tema glutine]({% post_url 2023-01-08-glutine-facciamo-un-po-di-chiarezza %})?
+Bene, questo primo incontro termina qui. Sono felice di essere stata in vostra compagnia e per il prossimo argomento, cosa ne dite se [facciamo un po’ di chiarezza sul tema glutine](https://dietista.it/2023/01/08/glutine-facciamo-un-po-di-chiarezza.html)?
 
 A presto,
 Mara.
@@ -1437,6 +1473,8 @@ Argomenti: estate, pranzo freddo, panzanella, pomodoro, caldo
 
 Pane, pomodoro e cetriolo: il pranzo freddo che ti salva quando a mezzogiorno con 36 gradi non vuoi accendere nulla ma solo anguria non basta.
 
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](/2026/08/09/gelato-sera-caldo-fame-emotiva.html).
+
 ---
 
 ### Yogurt greco con pesche e mandorle – spuntino fresco 2 min
@@ -1446,6 +1484,8 @@ Data: 2026-08-09
 Argomenti: estate, yogurt, pesca, fame serale, snack
 
 Ciotola fresca di 2 minuti, perfetta quando con 36 gradi hai voglia di fresco ma vuoi restare leggera senza picco di zuccheri.
+
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](/2026/08/09/gelato-sera-caldo-fame-emotiva.html).
 
 ---
 
@@ -1457,6 +1497,8 @@ Argomenti: bimbi, ceci, senza glutine, pappa, estate
 
 Variante morbida per bimbi che rifiutano i legumi interi: crema rustica di ceci e mais, pronta in 5 minuti.
 
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti](/blog/bimbi-a-casa-pranzo-in-10-minuti/).
+
 ---
 
 ### Insalata ceci, pomodorini e cetriolo – pranzo bimbi 10 minuti
@@ -1466,6 +1508,8 @@ Data: 2026-07-20
 Argomenti: pranzo veloce, bimbi, estate, ceci, meal prep, senza fornelli
 
 Il salva-pranzo di luglio firmato Mara Micolucci: ceci, pomodorini veneti, cetriolo. Zero fornelli, 10 minuti, bimbi sazi senza picco glicemico. Dal podcast “Bimbi a casa, pranzo in 10 minuti”.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).
 
 ---
 
@@ -1477,6 +1521,8 @@ Argomenti: pranzo veloce, bimbi, estate, fagioli, senza fornelli
 
 Variante neutra del salva-pranzo Mara Micolucci: cannellini al posto dei ceci, menta fresca. Perfetta per bimbi che non amano i ceci.
 
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).
+
 ---
 
 ### Insalata lenticchie, carota e limone
@@ -1487,6 +1533,8 @@ Argomenti: pranzo veloce, bimbi, estate, lenticchie, senza fornelli
 
 Terza variante salva-pranzo Mara Micolucci: lenticchie rosse + carota julienne + limone. Sempre freddo, sempre 10 minuti, sempre senza fornelli.
 
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).
+
 ---
 
 ### Acqua sale e limone – idratazione intelligente serale
@@ -1496,6 +1544,8 @@ Data: 2026-07-18
 Argomenti: idratazione, estate, fame serale, sonno, acqua
 
 Il primo passo serale quando arriva la fame nervosa con il caldo: idratazione intelligente. Acqua, sale, limone. Dieci minuti di attesa. Poi decidi se mangiare davvero.
+
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
 
 ---
 
@@ -1509,6 +1559,8 @@ Una ciotola fresca, cremosa, dolce al punto giusto — la soluzione serale che u
 
 Non è mancanza di forza di volontà. È disidratazione, sonno spezzato, cervello stanco. Questa ciotola aiuta tutti e tre i meccanismi, in meno di due minuti.
 
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
+
 ---
 
 ### Insalata estiva ceci, cetrioli, pomodori e mais
@@ -1518,5 +1570,7 @@ Data: 2026-07-18
 Argomenti: pranzo, estate, ceci, senza fornelli, meal prep
 
 Citata nel post fame serale 18 luglio: “Meglio un piatto freddo a pranzo: insalata di cetrioli, pomodori, ceci, mais, un filo d’olio e limone”. Ecco la scheda completa.
+
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).
 
 ---

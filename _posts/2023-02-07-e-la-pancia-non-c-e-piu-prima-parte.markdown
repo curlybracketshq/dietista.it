@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-prima-2023.jpg
+image_alt: "Pasto leggero con verdure cotte, riso e tisana"
 layout: post
 title: ... e la Pancia non c'è più! (Prima Parte)
 seo_title: "Pancia gonfia: perché succede davvero"

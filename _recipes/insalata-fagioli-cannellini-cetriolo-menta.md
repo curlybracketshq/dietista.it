@@ -38,3 +38,5 @@ seo_title: "Fagioli cannellini cetriolo menta – insalata bimbi"
 ---
 
 Variante neutra del salva-pranzo Mara Micolucci: cannellini al posto dei ceci, menta fresca. Perfetta per bimbi che non amano i ceci.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).

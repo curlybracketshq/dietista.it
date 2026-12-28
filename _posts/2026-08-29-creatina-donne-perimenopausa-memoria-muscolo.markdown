@@ -2,9 +2,9 @@
 layout: post
 title: "Creatina per donne 45+: memoria, nebbia mentale e muscolo in perimenopausa — cosa dice davvero la scienza"
 seo_title: "Creatina donne 45+ perimenopausa: memoria, nebbia mentale e muscolo"
-description: "Creatina per donne in perimenopausa: cosa dice davvero la scienza su memoria, fatica mentale e massa magra, cosa non fa, e come parlarne con il medico in modo sicuro. Con 2 azioni semplici <2 min."
-image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
-image_alt: "Yogurt greco con pesche e mandorle – proteine distribuite per supporto muscolo e sazietà in perimenopausa"
+description: "Creatina per donne in perimenopausa: muscolo, memoria e stanchezza. Cosa dice la ricerca e come usarla con criterio."
+image: /assets/images/posts/creatina-2026.jpg
+image_alt: "Allenamento con manubri a casa e bicchiere d acqua"
 episode_id: 2FVIaUNUMViTM7JUtAeqsJ
 author: Mara Micolucci
 keywords: "creatina donne, perimenopausa, memoria, nebbia mentale, massa magra, sarcopenia femminile, integrazione consapevole, proteine distribuite, forza leggera, dietista Musile di Piave"

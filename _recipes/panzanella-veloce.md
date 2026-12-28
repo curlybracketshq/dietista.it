@@ -35,3 +35,5 @@ seo_title: "Panzanella veloce pomodoro cetriolo – pranzo freddo estivo"
 ---
 
 Pane, pomodoro e cetriolo: il pranzo freddo che ti salva quando a mezzogiorno con 36 gradi non vuoi accendere nulla ma solo anguria non basta.
+
+Articolo collegato: [Gelato la sera con 36 gradi: fame, caldo o senso di colpa?](/2026/08/09/gelato-sera-caldo-fame-emotiva.html).

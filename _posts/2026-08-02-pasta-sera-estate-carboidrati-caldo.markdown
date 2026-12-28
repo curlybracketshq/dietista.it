@@ -3,8 +3,8 @@ layout: post
 title: "Pasta la sera d'estate: perché toglierla ti stanca"
 seo_title: "Pasta sera estate: carboidrati, caldo, mal di testa"
 description: "Con questo caldo togliere pane e pasta la sera può spiegare mal di testa e stanchezza estiva. Glicogeno, sali, sonno e la pasta fredda da 70 grammi."
-image: /assets/images/recipes/insalata-ceci-pomodorini-cetriolo.jpg
-image_alt: "Pasta fredda estiva con pomodorini, cetriolo e olio – piatto serale veloce"
+image: /assets/images/posts/pasta-sera-2026.jpg
+image_alt: "Piatto di pasta con pomodori e basilico la sera"
 episode_id: 3G9rHd5KST3FUnu57xevBR
 author: Mara Micolucci
 keywords: "pasta sera, carboidrati estivi, mal di testa caldo, glicogeno, dietista Musile di Piave"
@@ -64,5 +64,9 @@ Allora, ricapitolando: **togliere pane e pasta la sera d'estate può spiegare ma
 Anche a te capita? Da quanto hai tolto i carboidrati la sera, e come stai con questo caldo?
 
 Io sono Mara Micolucci, dietista.it. Ci sentiamo la prossima settimana. Buona estate, e buona pasta fredda serale.
+
+
+
+Per approfondire: [insalata estiva di ceci](/ricette/insalata-estiva-ceci-cetrioli-pomodori-mais/).
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi: sul tuo caso ci lavoriamo insieme, piano piano." %}

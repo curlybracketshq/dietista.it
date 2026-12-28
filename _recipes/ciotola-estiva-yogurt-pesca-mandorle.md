@@ -37,3 +37,5 @@ seo_title: "Ciotola estiva yogurt e pesca – ricetta anti fame serale"
 Una ciotola fresca, cremosa, dolce al punto giusto — la soluzione serale che uso tantissimo a luglio con le pazienti a Musile di Piave quando arrivano le notti tropicali.
 
 Non è mancanza di forza di volontà. È disidratazione, sonno spezzato, cervello stanco. Questa ciotola aiuta tutti e tre i meccanismi, in meno di due minuti.
+
+Articolo collegato: [Caldo, insonnia e fame serale: non è forza di volontà](/2026/07/18/caldo-insonnia-fame-serale-non-e-forza-di-volonta.html).

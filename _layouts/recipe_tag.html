@@ -20,7 +20,7 @@ layout: default
             <p class="muted" style="margin:0">{{ r.description }}</p>
           </div>
           {% if r.image %}
-          <a href="{{ r.url | relative_url }}"><img src="{{ r.image | relative_url }}" alt="" style="width:120px;height:90px;object-fit:cover;border-radius:10px"></a>
+          <a href="{{ r.url | relative_url }}"><img loading="lazy" decoding="async" width="120" height="90" src="{{ r.image | relative_url }}" alt="" style="width:120px;height:90px;object-fit:cover;border-radius:10px"></a>
           {% endif %}
         </div>
         {% if r.source_post_url %}

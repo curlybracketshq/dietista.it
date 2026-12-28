@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/glutine-2023.jpg
+image_alt: "Pane e cereali senza glutine su tavolo di legno"
 layout: post
 title: Glutine, facciamo un po’ di chiarezza...
 seo_title: "Glutine: quando eliminarlo davvero?"

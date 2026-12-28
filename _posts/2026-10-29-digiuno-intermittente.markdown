@@ -3,8 +3,8 @@ layout: post
 title: "Digiuno Intermittente: pro e contro, cosa dice davvero la ricerca"
 seo_title: "Digiuno intermittente: pro e contro, 16:8 e 12:12, cosa dice la ricerca"
 description: "Digiuno intermittente, pro e contro: la revisione BMJ 2025 su quasi 100 studi, e come iniziare dal 12:12 senza stress."
-image: /assets/images/recipes/yogurt-pesche-mandorle.jpg
-image_alt: "Yogurt greco con pesche e mandorle, esempio di pasto completo per rompere il digiuno con calma"
+image: /assets/images/posts/digiuno-2026.jpg
+image_alt: "Colazione del mattino dopo il digiuno intermittente"
 episode_id: 7yALOCa0Hdl5bmzTlZtetL
 author: Mara Micolucci
 keywords: "digiuno intermittente, 16:8, 12:12, 5:2, dimagrire digiuno, pro e contro digiuno, British Medical Journal, proteine donne over 45"
@@ -93,6 +93,10 @@ Se vuoi provare, comincia dal 12:12, il più gentile: finisci di cenare alle 20 
 Moda o strategia utile? Entrambe. È una moda quando viene venduta come soluzione magica. È una strategia utile quando si adatta a te, ai tuoi orari, alla tua salute e al tuo rapporto con il cibo.
 
 E tu, hai mai provato il digiuno intermittente? Come ti sei trovata?
+
+
+
+Per approfondire: [forza dell'acqua](/2023/01/23/la-forza-dell-acqua.html).
 
 {% include cta-post.html message="Seguimi su Instagram o scrivimi, e capiamo insieme se il digiuno intermittente fa per te." %}
 

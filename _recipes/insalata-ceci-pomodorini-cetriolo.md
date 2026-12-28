@@ -48,3 +48,5 @@ seo_title: "Insalata ceci pomodorini cetriolo – pranzo bimbi 10 min"
 ---
 
 Il salva-pranzo di luglio firmato Mara Micolucci: ceci, pomodorini veneti, cetriolo. Zero fornelli, 10 minuti, bimbi sazi senza picco glicemico. Dal podcast “Bimbi a casa, pranzo in 10 minuti”.
+
+Articolo collegato: [Bimbi a casa, pranzo in 10 minuti — in arrivo](/blog/).

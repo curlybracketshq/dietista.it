@@ -1,4 +1,6 @@
 ---
+image: /assets/images/posts/pancia-seconda-2023.jpg
+image_alt: "Alimenti fermentati, kefir e yogurt in vasetti"
 layout: post
 title: ... e la Pancia non c'è più! (Seconda Parte)
 seo_title: "Microbiota intestinale: cos’è, eubiosi e disbiosi"
