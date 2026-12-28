@@ -9,7 +9,7 @@ layout: default
       {% assign tagged_recipes = site.recipes | where_exp: "r", "r.tags contains page.tag" %}
       <p class="lead muted">{{ tagged_recipes.size }} {% if tagged_recipes.size == 1 %}ricetta{% else %}ricette{% endif %} con questo tag</p>
     </header>
-    <div class="recipe-list" style="display:grid;gap:16px">
+    <div class="recipe-list list-stack">
       {% assign sorted_recipes = tagged_recipes | sort: "date" | reverse %}
       {% for r in sorted_recipes %}
       <article class="card" style="padding:18px;border:1px solid #DDE8E3;border-radius:16px;background:#fff">

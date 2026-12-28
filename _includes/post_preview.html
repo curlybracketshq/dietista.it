@@ -1,9 +1,11 @@
-<article class="post-preview">
+<article class="post-preview{% if include.layout == 'row' %} post-preview--row{% endif %}">
   {% if include.post.image %}
   {% assign _webp = include.post.image | replace: ".jpg", ".webp" %}
   <a class="post-thumb" href="{{ include.post.url | relative_url }}" aria-hidden="true" tabindex="-1"><picture><source srcset="{{ _webp | relative_url }}" type="image/webp"><img src="{{ include.post.image | relative_url }}" alt="{{ include.post.image_alt | default: include.post.title | escape }}" width="1200" height="675" loading="lazy" decoding="async"></picture></a>
   {% endif %}
+  <div class="post-preview-body">
   <h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h3>
   <p>{{ include.post.description | default: include.post.excerpt | strip_html | truncate: 160 }}</p>
   <div class="post-meta">{% if include.post.date %}{% include date_it.html date=include.post.date %}{% endif %}</div>
+  </div>
 </article>
