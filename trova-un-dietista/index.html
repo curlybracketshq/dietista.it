@@ -27,52 +27,11 @@ description: Lista d'attesa per trovare un dietista in Italia, in presenza o onl
   <p>Il servizio non è ancora attivo. Lascia i tuoi dati nella lista d'attesa: ti scriveremo solo se e quando sarà possibile prenotare, senza impegno.</p>
 
   <div class="card">
-    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST" novalidate>
-      <input type="hidden" name="_subject" value="Lista d'attesa pazienti dietista.it">
-      <input type="hidden" name="tipo" value="paziente">
-      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="muted small"><span class="required" aria-hidden="true">*</span> Campi obbligatori</p>
-
-      <label for="nome">Nome <span class="required" aria-hidden="true">*</span></label>
-      <input id="nome" type="text" name="nome" autocomplete="name" required>
-
-      <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
-      <input id="email" type="email" name="email" autocomplete="email" required>
-
-      <label for="citta">Città <span class="required" aria-hidden="true">*</span></label>
-      <input id="citta" type="text" name="citta" autocomplete="address-level2" placeholder="Es. Treviso" required>
-
-      <label for="modalita">Come preferisci la consulenza?</label>
-      <select id="modalita" name="modalita">
-        <option value="in presenza">In presenza</option>
-        <option value="online">Online</option>
-        <option value="indifferente" selected>Indifferente</option>
-      </select>
-
-      <label for="obiettivo">Obiettivo principale</label>
-      <select id="obiettivo" name="obiettivo">
-        <option value="perdita di peso">Perdita di peso</option>
-        <option value="alimentazione e salute">Alimentazione e salute</option>
-        <option value="sport">Sport e performance</option>
-        <option value="gravidanza e allattamento">Gravidanza e allattamento</option>
-        <option value="bambini e ragazzi">Bambini e ragazzi</option>
-        <option value="altro">Altro</option>
-      </select>
-
-      <label for="messaggio">Vuoi aggiungere qualcosa? <span class="muted small">(facoltativo)</span></label>
-      <textarea id="messaggio" name="messaggio" rows="3"></textarea>
-
-      <label class="consent">
-        <input id="consenso" type="checkbox" name="consenso" value="sì" required>
-        <span>Acconsento a essere ricontattato via email per la lista d'attesa di dietista.it. Ho letto la <a href="/privacy/">privacy</a>. <span class="required" aria-hidden="true">*</span></span>
-      </label>
-
-      <button class="btn btn-primary" type="submit">Iscrivimi alla lista d'attesa</button>
-      <p class="status" id="form-status" role="status" aria-live="polite"></p>
-    </form>
+    <p><a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeAR6GhfFGsd_dQ1pqQCtmFHG6Vhe7ZJywy3pa7ZM1AfmIpMw/viewform" target="_blank" rel="noopener">Iscrivimi alla lista d’attesa</a></p>
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeAR6GhfFGsd_dQ1pqQCtmFHG6Vhe7ZJywy3pa7ZM1AfmIpMw/viewform?embedded=true" width="100%" height="1100" frameborder="0" marginheight="0" marginwidth="0" title="Iscrivimi alla lista d’attesa" loading="lazy">Caricamento…</iframe>
+    <p class="muted small">Il modulo è ospitato da Google Forms. Se non si carica, <a href="https://docs.google.com/forms/d/e/1FAIpQLSeAR6GhfFGsd_dQ1pqQCtmFHG6Vhe7ZJywy3pa7ZM1AfmIpMw/viewform" target="_blank" rel="noopener">aprilo in una nuova scheda</a>.</p>
   </div>
 
   <p class="muted small" style="margin-top:20px">Sei un dietista? <a href="/per-dietisti/">Candidati come dietista fondatore</a>.</p>
 </div></div>
 
-{% include waitlist-form-script.html success="Grazie, sei in lista d’attesa. Ti scriveremo quando il servizio sarà attivo." mailto="mailto:info@dietista.it?subject=Lista%20d%27attesa%20pazienti" %}

@@ -70,51 +70,11 @@ description: Dietista in Italia? Candidati gratis come dietista fondatore su die
   <p class="muted small">Prezzi di lancio indicativi. I dietisti fondatori usano il piano Pro gratis per i primi 12 mesi dal lancio, poi pagano il prezzo normale se decidono di restare. Nessun addebito automatico.</p>
 
   <div class="card">
-    <form id="waitlist-form" action="https://formsubmit.co/info@dietista.it" method="POST" novalidate>
-      <input type="hidden" name="_subject" value="Candidatura dietista fondatore dietista.it">
-      <input type="hidden" name="tipo" value="dietista">
-      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="muted small"><span class="required" aria-hidden="true">*</span> Campi obbligatori</p>
-
-      <label for="nome">Nome e cognome <span class="required" aria-hidden="true">*</span></label>
-      <input id="nome" type="text" name="nome" autocomplete="name" required>
-
-      <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
-      <input id="email" type="email" name="email" autocomplete="email" required>
-
-      <label for="citta">Città e provincia dello studio <span class="required" aria-hidden="true">*</span></label>
-      <input id="citta" type="text" name="citta" placeholder="Es. Treviso (TV)" required>
-
-      <label for="albo">Iscrizione all'albo <span class="required" aria-hidden="true">*</span></label>
-      <input id="albo" type="text" name="albo" placeholder="Es. Ordine TSRM e PSTRP, n. iscrizione" required>
-
-      <label for="specializzazioni">Specializzazioni <span class="required" aria-hidden="true">*</span></label>
-      <input id="specializzazioni" type="text" name="specializzazioni" placeholder="Es. perdita di peso, sport, gravidanza" required>
-
-      <label for="modalita">Consulenze online?</label>
-      <select id="modalita" name="modalita">
-        <option value="presenza e online">Sì, in presenza e online</option>
-        <option value="solo presenza">Solo in presenza</option>
-        <option value="solo online">Solo online</option>
-      </select>
-
-      <label for="sito">Sito web o Instagram <span class="muted small">(facoltativo)</span></label>
-      <input id="sito" type="text" name="sito" placeholder="Es. instagram.com/nome">
-
-      <label for="messaggio">Vuoi aggiungere qualcosa? <span class="muted small">(facoltativo)</span></label>
-      <textarea id="messaggio" name="messaggio" rows="3"></textarea>
-
-      <label class="consent">
-        <input id="consenso" type="checkbox" name="consenso" value="sì" required>
-        <span>Acconsento a essere ricontattato via email per la candidatura a dietista.it. Ho letto la <a href="/privacy/">privacy</a>. <span class="required" aria-hidden="true">*</span></span>
-      </label>
-
-      <button class="btn btn-primary" type="submit">Candidati gratis</button>
-      <p class="status" id="form-status" role="status" aria-live="polite"></p>
-    </form>
+    <p><a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe_tFli8dTCAs_1ARfXggH4vHZu55ywz1eSDCoRUjjZe6YUSQ/viewform" target="_blank" rel="noopener">Candidati gratis</a></p>
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe_tFli8dTCAs_1ARfXggH4vHZu55ywz1eSDCoRUjjZe6YUSQ/viewform?embedded=true" width="100%" height="1100" frameborder="0" marginheight="0" marginwidth="0" title="Candidati gratis" loading="lazy">Caricamento…</iframe>
+    <p class="muted small">Il modulo è ospitato da Google Forms. Se non si carica, <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_tFli8dTCAs_1ARfXggH4vHZu55ywz1eSDCoRUjjZe6YUSQ/viewform" target="_blank" rel="noopener">aprilo in una nuova scheda</a>.</p>
   </div>
 
   <p class="muted small" style="margin-top:20px">Cerchi un dietista? <a href="/trova-un-dietista/">Iscriviti alla lista d'attesa pazienti</a>.</p>
 </div></div>
 
-{% include waitlist-form-script.html success="Grazie per la candidatura. Ti ricontatteremo via email." mailto="mailto:info@dietista.it?subject=Candidatura%20dietista%20fondatore" %}
